@@ -1,8 +1,10 @@
 # Rollo’s World — Integrated Heritage Archive
 
+**Ateisha Rollason’s archive · Teish the Bird Publications**
+
 **Preserving creative history. Recognising lived knowledge. Restoring narrative sovereignty.**
 
-An accessible digital cultural heritage initiative developed through **Margins and Voices**, with technical and accessibility support from **EduLinked**.
+**Rollo’s World is Ateisha Rollason’s heritage archive, under Teish the Bird Publications.** It is developed through **Margins and Voices**, with technical and accessibility support from **EduLinked**. EduLinked hosts this GitHub repository as an infrastructure partner; repository hosting does not imply ownership of the archive.
 
 ## About the archive
 
@@ -10,19 +12,19 @@ Rollo’s World brings together the creative history, music, artwork, photograph
 
 The archive preserves both creative works and the human stories, relationships and cultural experiences that give those works meaning. Cultural knowledge exists beyond formal institutions, academic publications and established digital collections.
 
-## Archival authorship and recognition
+## Archive ownership, publishing identity and creative attribution
 
-**Ateisha Rollason (Teisha) — archival knowledge contributor and co-curator**
+**Archive: Rollo’s World — Integrated Heritage Archive**  
+**Archive owner and lead: Ateisha Rollason (Teish)**  
+**Publishing identity: Teish the Bird Publications**
 
-Ateisha Rollason’s knowledge, memories, contextual understanding and contributions inform the preservation, interpretation and reconnection of the creative history represented in this archive. Her intellectual contributions deserve recognition independently of her ability to operate digital technologies. The scope of formal authorship for particular publications or releases must reflect the underlying contributions and evidence; technical activity must not be falsely attributed to her.
+This is **Ateisha Rollason’s archive**. Her archival direction, historical knowledge, curation and narrative authority are central to Rollo’s World. Neither GitHub access nor technical literacy is a condition of that recognition.
 
-**Rollo and associated creative contributors — original creative authorship**
+**Original creative works:** Rollo and other creators retain credit for their respective music, art, images, writing and other works. Ownership of the archive does not erase or transfer those individual rights.
 
-Original works, artistic identities and individual creative contributions retain their appropriate authorship and rights attribution.
+**Margins and Voices:** the project framework through which this archive is supported and made accessible.
 
-**EduLinked — accessibility, technical enablement and preservation partner**
-
-EduLinked supports accessible digital infrastructure, AI-assisted research, archival organisation, technical implementation and preservation. Providing infrastructure does not transfer intellectual authorship or creative ownership to EduLinked.
+**EduLinked:** technical, accessibility and preservation support, including repository hosting. EduLinked is **not the archive owner or publisher**. Git commits and software administration record technical activity, not ownership of the cultural archive.
 
 ## Margins and Voices
 
@@ -30,7 +32,7 @@ Rollo’s World is an applied cultural heritage initiative within **Margins and 
 
 Margins and Voices addresses systemic barriers that prevent people and communities from preserving, communicating and receiving recognition for their knowledge, experiences and creative contributions.
 
-Digital literacy, disability, technological complexity and unequal access to institutional resources should not determine whose stories are preserved or whose contributions are recognised.
+Digital literacy, disability, technological complexity and unequal access to institutional resources SHALL not determine whose stories are preserved or whose contributions are recognised.
 
 The project separates **human authority** from **technical operation**. People can contribute knowledge, correct the historical record and guide how they are represented without needing to learn GitHub or archival software.
 
@@ -81,7 +83,7 @@ Existing Rollo’s World work is organised around ten cumulative registers. They
 | RW-REG-09 | Website and archive integration |
 | RW-REG-10 | Preservation initiatives |
 
-**Repository status:** This README establishes the public introduction. The registers and source materials are not claimed to be uploaded merely because they are listed here. Later additions should reuse existing verified records, stable identifiers and source provenance rather than recreate parallel registers.
+**Repository status:** This README establishes the public introduction. The registers and source materials are not claimed to be uploaded merely because they are listed here. Later additions SHALL reuse existing verified records, stable identifiers and source provenance rather than recreate parallel registers.
 
 ## Human-led AI and narrative sovereignty
 
@@ -93,21 +95,21 @@ Where AI helps identify relationships, reconstruct timelines or describe artefac
 
 The project supports responsible open access to **authorised** archival metadata, research documentation and technical resources.
 
-Original music, recordings, artwork, photographs, posters, publications and personal materials may have different owners, permissions and restrictions. **A public repository is not a blanket open-content licence.** No rights over third-party works are granted by this README. Materials requiring permission, privacy review or cultural consultation should remain unpublished until cleared.
+Original music, recordings, artwork, photographs, posters, publications and personal materials may have different owners, permissions and restrictions. **A public repository is not a blanket open-content licence.** No rights over third-party works are granted by this README. Materials requiring permission, privacy review or cultural consultation SHALL remain unpublished until cleared.
 
 ## Research, citation and recognition
 
 This archive is intended to support cultural heritage research, music history, community-led archiving, accessible digital humanities and the study of narrative sovereignty.
 
-Future citation metadata should credit the individuals responsible for the specific archival research, curation or authored resources being cited. Original creators should be credited for their works. A repository commit author or technical administrator should not automatically be presented as the intellectual author of historical material.
+**Archive-level credit:** Ateisha Rollason, *Rollo’s World — Integrated Heritage Archive*, Teish the Bird Publications.
 
-Ateisha Rollason is identified here by her full name. Formal citation records for particular releases should reflect documented contributions and accurately confirmed affiliations and roles.
+For a specific original work, also credit its creator and follow the applicable rights and source information. A repository commit author or technical administrator is not automatically the author or owner of the cultural material. Do not replace Ateisha’s archive-level credit with EduLinked’s hosting identity.
 
 ## Accessibility and participation
 
 Accessibility is foundational. The project aims to support clear language, accessible navigation, meaningful alternative formats and participation that does not depend on technical expertise.
 
-People should be able to review descriptions, provide corrections and make representation decisions through accessible, non-GitHub pathways supported by the project team.
+People SHALL be able to review descriptions, provide corrections and make representation decisions through accessible, non-GitHub pathways supported by the project team.
 
 ## A living archive
 
@@ -117,4 +119,4 @@ Rollo’s World is an evolving cultural heritage collection. Its public presenta
 
 **Cultural knowledge belongs in history, regardless of the technological capabilities of the people who hold it.**
 
-*Rollo’s World — a Margins and Voices initiative, enabled by EduLinked.*
+*Rollo’s World — Ateisha Rollason · Teish the Bird Publications. Supported through Margins and Voices, with technical enablement from EduLinked.*
