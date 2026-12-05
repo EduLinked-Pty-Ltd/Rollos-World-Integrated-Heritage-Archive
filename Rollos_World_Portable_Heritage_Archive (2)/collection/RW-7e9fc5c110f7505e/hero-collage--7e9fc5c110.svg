@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title>Hero collage – punk edition</title>
+  <desc>Large-scale collage of city lights, flyers, and abstract punk shapes.</desc>
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#020007" />
+      <stop offset="50%" stop-color="#1a0037" />
+      <stop offset="100%" stop-color="#35005b" />
+    </linearGradient>
+    <pattern id="heroGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M0 0 H40" stroke="#39ff14" stroke-width="2" opacity="0.2" />
+      <path d="M0 20 H40" stroke="#ff0099" stroke-width="2" opacity="0.2" />
+      <path d="M0 0 V40" stroke="#39ff14" stroke-width="2" opacity="0.2" />
+      <path d="M20 0 V40" stroke="#ff0099" stroke-width="2" opacity="0.2" />
+    </pattern>
+  </defs>
+  <rect width="1440" height="900" fill="url(#heroBg)" />
+  <rect width="1440" height="900" fill="url(#heroGrid)" opacity="0.3" />
+  <g opacity="0.9">
+    <polygon points="80,140 620,60 580,420 40,460" fill="#ff0099" opacity="0.75" />
+    <polygon points="360,220 1180,120 1120,560 320,520" fill="#00f0ff" opacity="0.6" />
+    <polygon points="180,500 960,420 920,820 120,820" fill="#39ff14" opacity="0.65" />
+    <polygon points="780,200 1360,160 1320,600 760,580" fill="#ffef0a" opacity="0.5" />
+  </g>
+  <g fill="#020007" opacity="0.85">
+    <rect x="200" y="220" width="220" height="120" />
+    <rect x="500" y="180" width="260" height="140" />
+    <rect x="840" y="220" width="200" height="120" />
+    <rect x="240" y="520" width="260" height="180" />
+    <rect x="620" y="520" width="280" height="180" />
+    <rect x="980" y="480" width="260" height="200" />
+  </g>
+  <g stroke="#ff5f1f" stroke-width="16" stroke-linecap="round">
+    <line x1="180" y1="120" x2="120" y2="40" />
+    <line x1="640" y1="100" x2="580" y2="20" />
+    <line x1="1120" y1="140" x2="1180" y2="40" />
+  </g>
+  <g fill="none" stroke="#ff0099" stroke-width="12" stroke-dasharray="30 20">
+    <path d="M180 660 c180 -160 380 120 560 -60" />
+    <path d="M680 720 c160 -140 320 100 480 -40" />
+  </g>
+</svg>

@@ -1,0 +1,1 @@
+22 poster crops from 22 scanned PDF pages. Cropped at native scan resolution; no upscaling or restoration. Page 2 year 1987 is uncertain in source. Dates and venues are source-derived; filenames use descriptive normalized titles. Rights not assessed. The PDF lists other events without images; these are not exported.

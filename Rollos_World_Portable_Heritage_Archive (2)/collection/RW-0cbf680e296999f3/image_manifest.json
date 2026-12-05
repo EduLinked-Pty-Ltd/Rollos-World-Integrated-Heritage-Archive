@@ -1,0 +1,2282 @@
+[
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p01_page-scan_cover.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p01_page-scan_cover.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 1,
+    "asset_type": "page-scan",
+    "description": "cover",
+    "crop_box_pixels": [
+      0,
+      0,
+      632,
+      894
+    ],
+    "width": 632,
+    "height": 894,
+    "sha256": "2f6e807e0bff972a581bc2988cd41ad26ab93956fd8d58369c470fe93289f9cd",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p01_visual-crop_masthead.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p01_visual-crop_masthead.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 1,
+    "asset_type": "visual-crop",
+    "description": "masthead",
+    "crop_box_pixels": [
+      10,
+      44,
+      611,
+      262
+    ],
+    "width": 601,
+    "height": 218,
+    "sha256": "580973a489738849910be47bd46a7b6082b389a72989f8165021698581bfc43c",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p01_visual-crop_cover-cartoon.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p01_visual-crop_cover-cartoon.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 1,
+    "asset_type": "visual-crop",
+    "description": "cover cartoon",
+    "crop_box_pixels": [
+      117,
+      381,
+      615,
+      856
+    ],
+    "width": 498,
+    "height": 475,
+    "sha256": "6c46579735ac37aa299a7241c4b0b5f66341a77e8e8fbc4ea64bcec28f48a68f",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p02_page-scan_contents.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p02_page-scan_contents.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 2,
+    "asset_type": "page-scan",
+    "description": "contents",
+    "crop_box_pixels": [
+      0,
+      0,
+      632,
+      894
+    ],
+    "width": 632,
+    "height": 894,
+    "sha256": "0e8f6244c35b5efd82baa5f01a2bc1c8e46c533cb9f2ec9b4d071e956ede1e91",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p02_visual-crop_conventional-wisdom-car-ad.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p02_visual-crop_conventional-wisdom-car-ad.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 2,
+    "asset_type": "visual-crop",
+    "description": "conventional wisdom car ad",
+    "crop_box_pixels": [
+      98,
+      506,
+      307,
+      814
+    ],
+    "width": 209,
+    "height": 308,
+    "sha256": "c9ed5ca76585a579a64f1e50f7ed3a4bf3bd0750b8ef6ef8f2bdac950263c727",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p03_page-scan_market-day.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p03_page-scan_market-day.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 3,
+    "asset_type": "page-scan",
+    "description": "market day",
+    "crop_box_pixels": [
+      0,
+      0,
+      632,
+      894
+    ],
+    "width": 632,
+    "height": 894,
+    "sha256": "695e00e9cf9ac6f8f0f33625923f17a3d9c3909c201bb3ca89cc894e0ce0a2ee",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p03_visual-crop_captain-pyromania-wanted-cartoon.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p03_visual-crop_captain-pyromania-wanted-cartoon.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 3,
+    "asset_type": "visual-crop",
+    "description": "captain pyromania wanted cartoon",
+    "crop_box_pixels": [
+      154,
+      227,
+      475,
+      615
+    ],
+    "width": 321,
+    "height": 388,
+    "sha256": "f746bf9fa159f74b7b9574df373c0fef147d1343de6f7313dbd411ab7d77cfc3",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p04_page-scan_market-day-cont.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p04_page-scan_market-day-cont.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 4,
+    "asset_type": "page-scan",
+    "description": "market day cont",
+    "crop_box_pixels": [
+      0,
+      0,
+      632,
+      894
+    ],
+    "width": 632,
+    "height": 894,
+    "sha256": "ac5659ec9d49ce8af82f61229ac06f8c01dad91a14dd0ad47e65ac91d1bfecfc",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p04_visual-crop_market-day-illustration.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p04_visual-crop_market-day-illustration.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 4,
+    "asset_type": "visual-crop",
+    "description": "market day illustration",
+    "crop_box_pixels": [
+      236,
+      365,
+      416,
+      471
+    ],
+    "width": 180,
+    "height": 106,
+    "sha256": "c5b67bb1e667b5138bc66645d26d45ae6351d9826fa51c10ceec33e5b9b4bea1",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p05_page-scan_market-day-cont.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p05_page-scan_market-day-cont.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 5,
+    "asset_type": "page-scan",
+    "description": "market day cont",
+    "crop_box_pixels": [
+      0,
+      0,
+      632,
+      894
+    ],
+    "width": 632,
+    "height": 894,
+    "sha256": "e5c3baffda9ffc65b31c63587c7eccc8c7c023445c8042320aeca2b3f4e5860c",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p05_visual-crop_market-day-illustration.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p05_visual-crop_market-day-illustration.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 5,
+    "asset_type": "visual-crop",
+    "description": "market day illustration",
+    "crop_box_pixels": [
+      232,
+      365,
+      417,
+      475
+    ],
+    "width": 185,
+    "height": 110,
+    "sha256": "7f90f8b6b6397da34af9e8b15153006aa8ab07b3ade2c7ec33f1f3e6325bba98",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p06_page-scan_block-shows.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p06_page-scan_block-shows.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 6,
+    "asset_type": "page-scan",
+    "description": "block shows",
+    "crop_box_pixels": [
+      0,
+      0,
+      632,
+      894
+    ],
+    "width": 632,
+    "height": 894,
+    "sha256": "47b9cb00accf6f31d8747772ffd2c046d2c7f8e28b4bd664941a99b75906dd1c",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p06_visual-crop_block-heading.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p06_visual-crop_block-heading.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 6,
+    "asset_type": "visual-crop",
+    "description": "block heading",
+    "crop_box_pixels": [
+      86,
+      100,
+      553,
+      190
+    ],
+    "width": 467,
+    "height": 90,
+    "sha256": "f1c204025bb578ffa5ee1c80bbf0a29c50d0e6e11699ca96c1712019da8e764d",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p07_page-scan_block-shows-cont.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p07_page-scan_block-shows-cont.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 7,
+    "asset_type": "page-scan",
+    "description": "block shows cont",
+    "crop_box_pixels": [
+      0,
+      0,
+      632,
+      894
+    ],
+    "width": 632,
+    "height": 894,
+    "sha256": "27d7853df84ccb5697451f8f5b18634145854a8aa7c94ca2faedb882124379d7",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p07_visual-crop_shows-heading.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p07_visual-crop_shows-heading.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 7,
+    "asset_type": "visual-crop",
+    "description": "shows heading",
+    "crop_box_pixels": [
+      91,
+      100,
+      552,
+      190
+    ],
+    "width": 461,
+    "height": 90,
+    "sha256": "9bb6016512b157b2e7f3cb31c29fe705846324a34809ec1d3d6c8e77df0afdd0",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p08_page-scan_programme-guide.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p08_page-scan_programme-guide.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 8,
+    "asset_type": "page-scan",
+    "description": "programme guide",
+    "crop_box_pixels": [
+      0,
+      0,
+      632,
+      894
+    ],
+    "width": 632,
+    "height": 894,
+    "sha256": "6ca91bb24843d667d0cfdaba23236af5bf2c6242ae0bed0ef0d46e0243ca8021",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p08_visual-crop_programme-grid.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p08_visual-crop_programme-grid.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 8,
+    "asset_type": "visual-crop",
+    "description": "programme grid",
+    "crop_box_pixels": [
+      256,
+      129,
+      625,
+      789
+    ],
+    "width": 369,
+    "height": 660,
+    "sha256": "b71c1305c8681f0cf1506f18af87dda433fa53e88d2083f8c316a1fce6e2750e",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p08_visual-crop_4zzz-logo.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p08_visual-crop_4zzz-logo.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 8,
+    "asset_type": "visual-crop",
+    "description": "4zzz logo",
+    "crop_box_pixels": [
+      168,
+      623,
+      237,
+      786
+    ],
+    "width": 69,
+    "height": 163,
+    "sha256": "2659b1bca64b417895bcbfceb1cc385272248c14dfd73edeb16a24b72254503a",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p09_page-scan_corrections-forum.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p09_page-scan_corrections-forum.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 9,
+    "asset_type": "page-scan",
+    "description": "corrections forum",
+    "crop_box_pixels": [
+      0,
+      0,
+      632,
+      894
+    ],
+    "width": 632,
+    "height": 894,
+    "sha256": "dac1ac0ab4e8e0f57de903505120501794bf79bacbbf02cd5ce8b9dffb8e8761",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p09_visual-crop_prison-cartoon.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p09_visual-crop_prison-cartoon.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 9,
+    "asset_type": "visual-crop",
+    "description": "prison cartoon",
+    "crop_box_pixels": [
+      137,
+      482,
+      386,
+      650
+    ],
+    "width": 249,
+    "height": 168,
+    "sha256": "2f4b361d819921a5e366fc0a8b81dbd75c505559710c012ca16bb7922d311f3a",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p10_page-scan_corrections-forum-cont.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p10_page-scan_corrections-forum-cont.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 10,
+    "asset_type": "page-scan",
+    "description": "corrections forum cont",
+    "crop_box_pixels": [
+      0,
+      0,
+      632,
+      894
+    ],
+    "width": 632,
+    "height": 894,
+    "sha256": "c385959eb2e5594a9247d3a3d41deba97e58bacdda52a762ca6e91290db2494b",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p10_visual-crop_prison-cage-cartoon.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p10_visual-crop_prison-cage-cartoon.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 10,
+    "asset_type": "visual-crop",
+    "description": "prison cage cartoon",
+    "crop_box_pixels": [
+      221,
+      237,
+      451,
+      444
+    ],
+    "width": 230,
+    "height": 207,
+    "sha256": "284b0345235da812f45efcad388680650966cd8abeaea61a825db107cbafb4e4",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p11_page-scan_resubscribe.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p11_page-scan_resubscribe.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 11,
+    "asset_type": "page-scan",
+    "description": "resubscribe",
+    "crop_box_pixels": [
+      0,
+      0,
+      632,
+      894
+    ],
+    "width": 632,
+    "height": 894,
+    "sha256": "8ea713b28b5e42c529406a5a60cf697e982d80cb638e9ee6d26decbecb134804",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p11_visual-crop_volunteer-cartoon.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p11_visual-crop_volunteer-cartoon.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 11,
+    "asset_type": "visual-crop",
+    "description": "volunteer cartoon",
+    "crop_box_pixels": [
+      394,
+      203,
+      555,
+      444
+    ],
+    "width": 161,
+    "height": 241,
+    "sha256": "2acfe3e5c058b910e35854f54c8812af24f6395bf2eae50b9d1d01d8f2f2b809",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p11_visual-crop_resubscription-form.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p11_visual-crop_resubscription-form.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 11,
+    "asset_type": "visual-crop",
+    "description": "resubscription form",
+    "crop_box_pixels": [
+      93,
+      578,
+      564,
+      831
+    ],
+    "width": 471,
+    "height": 253,
+    "sha256": "acc47e819bd70bb8f955a63bccc08a9966c57827bdb017e7597010a3a51a56d7",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p12_page-scan_hey-kids.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p12_page-scan_hey-kids.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 12,
+    "asset_type": "page-scan",
+    "description": "hey kids",
+    "crop_box_pixels": [
+      0,
+      0,
+      632,
+      894
+    ],
+    "width": 632,
+    "height": 894,
+    "sha256": "bd408e7761843d00a899774d133abc86e77dd7c2c69a31226ebceba9b8a593c5",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p12_visual-crop_youth-illustration.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p12_visual-crop_youth-illustration.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 12,
+    "asset_type": "visual-crop",
+    "description": "youth illustration",
+    "crop_box_pixels": [
+      209,
+      154,
+      415,
+      433
+    ],
+    "width": 206,
+    "height": 279,
+    "sha256": "feabb14ab4d7b0049671f0d2d5ed695ae7417f43191b4e59266e6514f59d06d5",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p12_visual-crop_merchandise-order-table.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p12_visual-crop_merchandise-order-table.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 12,
+    "asset_type": "visual-crop",
+    "description": "merchandise order table",
+    "crop_box_pixels": [
+      80,
+      627,
+      544,
+      828
+    ],
+    "width": 464,
+    "height": 201,
+    "sha256": "8aa081c0e306e9bf31fe77097a72b73cd96350006dbbdaac647d04b6a4543f95",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p13_page-scan_market-day-police.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p13_page-scan_market-day-police.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 13,
+    "asset_type": "page-scan",
+    "description": "market day police",
+    "crop_box_pixels": [
+      0,
+      0,
+      632,
+      894
+    ],
+    "width": 632,
+    "height": 894,
+    "sha256": "c4d8c7a137c02f06941707809f289151a7ac082d5535736f6e04de42d51b6280",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p13_visual-crop_market-day-police-illustration.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p13_visual-crop_market-day-police-illustration.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 13,
+    "asset_type": "visual-crop",
+    "description": "market day police illustration",
+    "crop_box_pixels": [
+      88,
+      93,
+      555,
+      230
+    ],
+    "width": 467,
+    "height": 137,
+    "sha256": "d4f9a9496c05a8471d228a51794194240fe639c041a7afda0c9221218f34aaa9",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p14_page-scan_annual-general-meeting.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p14_page-scan_annual-general-meeting.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 14,
+    "asset_type": "page-scan",
+    "description": "annual general meeting",
+    "crop_box_pixels": [
+      0,
+      0,
+      632,
+      894
+    ],
+    "width": 632,
+    "height": 894,
+    "sha256": "5c22aa483aeeabb38738363716d1d3b99b52d5cde66f530d1a2b0c391796abf9",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p14_visual-crop_proxy-voting-form.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p14_visual-crop_proxy-voting-form.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 14,
+    "asset_type": "visual-crop",
+    "description": "proxy voting form",
+    "crop_box_pixels": [
+      75,
+      515,
+      306,
+      829
+    ],
+    "width": 231,
+    "height": 314,
+    "sha256": "31134f2730f8ac03feeb477259aca810396a5e1e04e172767b0e2fa834167413",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p14_visual-crop_committee-nomination-form.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p14_visual-crop_committee-nomination-form.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 14,
+    "asset_type": "visual-crop",
+    "description": "committee nomination form",
+    "crop_box_pixels": [
+      314,
+      515,
+      543,
+      829
+    ],
+    "width": 229,
+    "height": 314,
+    "sha256": "09a765b921ffd40d6ce8b52b05b0da183d22bd701c4fc6a30afee8174e94a5b9",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1996-1997-summer_p15_page-scan_back-cover.png",
+    "relative_path": "1996-1997-summer/4zzz_radio-times_1996-1997-summer_p15_page-scan_back-cover.png",
+    "source_pdf": "RTsummer96.pdf",
+    "issue": "1996-1997-summer",
+    "pdf_page": 15,
+    "asset_type": "page-scan",
+    "description": "back cover",
+    "crop_box_pixels": [
+      0,
+      0,
+      632,
+      894
+    ],
+    "width": 632,
+    "height": 894,
+    "sha256": "aed1bd3617744bb26d1c825e8181d730b9e44ea668094dfbd81c0fcd11f23fa1",
+    "privacy_review": "recommended"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p01_page-scan_cover.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p01_page-scan_cover.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 1,
+    "asset_type": "page-scan",
+    "description": "cover",
+    "crop_box_pixels": [
+      0,
+      0,
+      774,
+      1095
+    ],
+    "width": 774,
+    "height": 1095,
+    "sha256": "214da20885afdb4e03b7c7be68ab379b079add41a37b55e08d4628a4fb10693f",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p01_visual-crop_masthead.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p01_visual-crop_masthead.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 1,
+    "asset_type": "visual-crop",
+    "description": "masthead",
+    "crop_box_pixels": [
+      6,
+      51,
+      680,
+      299
+    ],
+    "width": 674,
+    "height": 248,
+    "sha256": "aed0dd350d619a30392a05d5ba95690a610a17247b09dc24f2f2ef6c351e705c",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p01_visual-crop_cover-cartoon.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p01_visual-crop_cover-cartoon.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 1,
+    "asset_type": "visual-crop",
+    "description": "cover cartoon",
+    "crop_box_pixels": [
+      6,
+      312,
+      717,
+      909
+    ],
+    "width": 711,
+    "height": 597,
+    "sha256": "696125be0f6fd1d58139862a01a162bf00614e49e629073899b9e3f47df9c7df",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p02_page-scan_editorial-contents.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p02_page-scan_editorial-contents.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 2,
+    "asset_type": "page-scan",
+    "description": "editorial contents",
+    "crop_box_pixels": [
+      0,
+      0,
+      774,
+      1095
+    ],
+    "width": 774,
+    "height": 1095,
+    "sha256": "63220941f29bdce796dd675dd99770b892451bcb64dbc6f086b5b217bcbba5c3",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p03_page-scan_may-day.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p03_page-scan_may-day.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 3,
+    "asset_type": "page-scan",
+    "description": "may day",
+    "crop_box_pixels": [
+      0,
+      0,
+      774,
+      1095
+    ],
+    "width": 774,
+    "height": 1095,
+    "sha256": "85880748ff718bde5733e59de35cec62dea3b0b473569421ae7b0a53c8401a65",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p03_visual-crop_may-day-typography.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p03_visual-crop_may-day-typography.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 3,
+    "asset_type": "visual-crop",
+    "description": "may day typography",
+    "crop_box_pixels": [
+      15,
+      391,
+      671,
+      712
+    ],
+    "width": 656,
+    "height": 321,
+    "sha256": "70cae2f75ce40d49f78aeb8e25ecb94013c9caa9079049841483ff998cee8075",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p04_page-scan_radiothon.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p04_page-scan_radiothon.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 4,
+    "asset_type": "page-scan",
+    "description": "radiothon",
+    "crop_box_pixels": [
+      0,
+      0,
+      774,
+      1095
+    ],
+    "width": 774,
+    "height": 1095,
+    "sha256": "4e1526e1796b80e4493575b6cfd984e9074339810378c87850acfe3e9ef83c84",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p04_visual-crop_dancing-figures.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p04_visual-crop_dancing-figures.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 4,
+    "asset_type": "visual-crop",
+    "description": "dancing figures",
+    "crop_box_pixels": [
+      51,
+      135,
+      269,
+      231
+    ],
+    "width": 218,
+    "height": 96,
+    "sha256": "ff134238bb7acc4718ef42a6518937e4ec6931f8be3a67af6ead0c393d595d87",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p04_visual-crop_radiothon-figure.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p04_visual-crop_radiothon-figure.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 4,
+    "asset_type": "visual-crop",
+    "description": "radiothon figure",
+    "crop_box_pixels": [
+      317,
+      526,
+      488,
+      734
+    ],
+    "width": 171,
+    "height": 208,
+    "sha256": "811cee2547981659386e7e2313c4efe11546bd4f6890601b1a446768f7baf74a",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p04_visual-crop_dark-printed-graphic.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p04_visual-crop_dark-printed-graphic.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 4,
+    "asset_type": "visual-crop",
+    "description": "dark printed graphic",
+    "crop_box_pixels": [
+      500,
+      449,
+      704,
+      937
+    ],
+    "width": 204,
+    "height": 488,
+    "sha256": "fdd798f10aea854100492cef671a1ab1b8c1561b22a1f43ba41277a1ef8f8e44",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p05_page-scan_sugarcubes.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p05_page-scan_sugarcubes.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 5,
+    "asset_type": "page-scan",
+    "description": "sugarcubes",
+    "crop_box_pixels": [
+      0,
+      0,
+      774,
+      1095
+    ],
+    "width": 774,
+    "height": 1095,
+    "sha256": "932fff4fdea24516f08632cdb627b4f681ddf8c426a33a981b1f4890d531077f",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p05_visual-crop_sugarcubes-logo.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p05_visual-crop_sugarcubes-logo.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 5,
+    "asset_type": "visual-crop",
+    "description": "sugarcubes logo",
+    "crop_box_pixels": [
+      62,
+      64,
+      626,
+      325
+    ],
+    "width": 564,
+    "height": 261,
+    "sha256": "6890f6c4eea5b30ea8c409e3d0f7636a01f1520be2bb7a9058eda28638e89818",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p05_visual-crop_faded-article-image.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p05_visual-crop_faded-article-image.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 5,
+    "asset_type": "visual-crop",
+    "description": "faded article image",
+    "crop_box_pixels": [
+      457,
+      383,
+      676,
+      973
+    ],
+    "width": 219,
+    "height": 590,
+    "sha256": "23ae588d8f789090e131f0c6e0e9fb4500755f2e5744d6515f7be06e0eaf8d0f",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p06_page-scan_gnus.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p06_page-scan_gnus.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 6,
+    "asset_type": "page-scan",
+    "description": "gnus",
+    "crop_box_pixels": [
+      0,
+      0,
+      774,
+      1095
+    ],
+    "width": 774,
+    "height": 1095,
+    "sha256": "d4e6c8c26289649647500294c580163dae8d1400ff2333e134015aaa5d293590",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p06_visual-crop_environment-public-radio-poster.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p06_visual-crop_environment-public-radio-poster.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 6,
+    "asset_type": "visual-crop",
+    "description": "environment public radio poster",
+    "crop_box_pixels": [
+      38,
+      468,
+      479,
+      962
+    ],
+    "width": 441,
+    "height": 494,
+    "sha256": "7f28e52db684704c2f74d0722d5c7da2f8a6d8755f8c06075f17d6377ef6b3d2",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p06_visual-crop_eyes-illustration.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p06_visual-crop_eyes-illustration.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 6,
+    "asset_type": "visual-crop",
+    "description": "eyes illustration",
+    "crop_box_pixels": [
+      491,
+      740,
+      686,
+      928
+    ],
+    "width": 195,
+    "height": 188,
+    "sha256": "4717f87facb26945fc08a0a02141b76c9719dd4f8c0b434253fed40e3c8f2ba6",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p07_page-scan_bris-fm.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p07_page-scan_bris-fm.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 7,
+    "asset_type": "page-scan",
+    "description": "bris fm",
+    "crop_box_pixels": [
+      0,
+      0,
+      774,
+      1095
+    ],
+    "width": 774,
+    "height": 1095,
+    "sha256": "81084e658e362d56b342510adac2d40169bf93379eed53294617b2a7cb3b4bbd",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p07_visual-crop_bris-fm-heading.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p07_visual-crop_bris-fm-heading.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 7,
+    "asset_type": "visual-crop",
+    "description": "bris fm heading",
+    "crop_box_pixels": [
+      6,
+      60,
+      670,
+      263
+    ],
+    "width": 664,
+    "height": 203,
+    "sha256": "66ac7855bc9a5a5e05539d6f6e763d6b54c42d952113ad8fb63b5e8dece20a99",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p08_page-scan_talkback.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p08_page-scan_talkback.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 8,
+    "asset_type": "page-scan",
+    "description": "talkback",
+    "crop_box_pixels": [
+      0,
+      0,
+      774,
+      1095
+    ],
+    "width": 774,
+    "height": 1095,
+    "sha256": "9b34448ec4edb566c73624ea1dc773a24cfafeccf3fb1d65195cb18ccbb4f0d3",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p08_visual-crop_talkback-heading.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p08_visual-crop_talkback-heading.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 8,
+    "asset_type": "visual-crop",
+    "description": "talkback heading",
+    "crop_box_pixels": [
+      278,
+      47,
+      759,
+      252
+    ],
+    "width": 481,
+    "height": 205,
+    "sha256": "b31b7c53622bacf0e0f569cf194a3c394165743503f977e8fb2eba21c86eb356",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p09_page-scan_skolars.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p09_page-scan_skolars.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 9,
+    "asset_type": "page-scan",
+    "description": "skolars",
+    "crop_box_pixels": [
+      0,
+      0,
+      774,
+      1095
+    ],
+    "width": 774,
+    "height": 1095,
+    "sha256": "4bf220147966964f45cd53616ae9067a9ccfd588c623b2e28a212df0b1c2ce2b",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p09_visual-crop_skolars-heading.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p09_visual-crop_skolars-heading.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 9,
+    "asset_type": "visual-crop",
+    "description": "skolars heading",
+    "crop_box_pixels": [
+      20,
+      32,
+      754,
+      246
+    ],
+    "width": 734,
+    "height": 214,
+    "sha256": "a598cfb0b2f849182edf8d926ae7f5bbb38d6ce0d45d69f06844fd9ccbf67c17",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p10_page-scan_hot-100.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p10_page-scan_hot-100.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 10,
+    "asset_type": "page-scan",
+    "description": "hot 100",
+    "crop_box_pixels": [
+      0,
+      0,
+      774,
+      1095
+    ],
+    "width": 774,
+    "height": 1095,
+    "sha256": "f235cdcae6d270435c07d85279953daebdb3c5f3e1b0607848b0d02135918f8e",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p10_visual-crop_hot-100-heading.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p10_visual-crop_hot-100-heading.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 10,
+    "asset_type": "visual-crop",
+    "description": "hot 100 heading",
+    "crop_box_pixels": [
+      124,
+      75,
+      692,
+      396
+    ],
+    "width": 568,
+    "height": 321,
+    "sha256": "334217919aaab444a2c616bb4bf2817bebd0da15874ac3deaa28511b765de845",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p11_page-scan_hot-100-cont.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p11_page-scan_hot-100-cont.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 11,
+    "asset_type": "page-scan",
+    "description": "hot 100 cont",
+    "crop_box_pixels": [
+      0,
+      0,
+      774,
+      1095
+    ],
+    "width": 774,
+    "height": 1095,
+    "sha256": "d8645ab8190ba8f9cdf2f9c0f8a5b2d15bc91311c6857b5d35179bc95a6260d9",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p11_visual-crop_smiling-cartoon-figure.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p11_visual-crop_smiling-cartoon-figure.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 11,
+    "asset_type": "visual-crop",
+    "description": "smiling cartoon figure",
+    "crop_box_pixels": [
+      369,
+      618,
+      606,
+      1020
+    ],
+    "width": 237,
+    "height": 402,
+    "sha256": "008813741681274c221a196465cb9d9afb9d532b49f5500ae723b99cbbd2d322",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p12_page-scan_mudhoney.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p12_page-scan_mudhoney.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 12,
+    "asset_type": "page-scan",
+    "description": "mudhoney",
+    "crop_box_pixels": [
+      0,
+      0,
+      774,
+      1095
+    ],
+    "width": 774,
+    "height": 1095,
+    "sha256": "dea178cd87c419bbcb9fbb73961890b5142e36f9d84902fc8754f90c771a4c1d",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p12_visual-crop_mudhoney-heading.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p12_visual-crop_mudhoney-heading.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 12,
+    "asset_type": "visual-crop",
+    "description": "mudhoney heading",
+    "crop_box_pixels": [
+      80,
+      38,
+      762,
+      255
+    ],
+    "width": 682,
+    "height": 217,
+    "sha256": "f75e76f379726b03a515e683fbdb5f3fc04f017f660d954ae527e47fbfb78ecd",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p13_page-scan_bailter-space.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p13_page-scan_bailter-space.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 13,
+    "asset_type": "page-scan",
+    "description": "bailter space",
+    "crop_box_pixels": [
+      0,
+      0,
+      825,
+      1136
+    ],
+    "width": 825,
+    "height": 1136,
+    "sha256": "f045539dd465d62efc1752db085caf945e4330443312264eeff0a04de37cf72a",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p13_visual-crop_bailter-space-heading.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p13_visual-crop_bailter-space-heading.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 13,
+    "asset_type": "visual-crop",
+    "description": "bailter space heading",
+    "crop_box_pixels": [
+      66,
+      67,
+      728,
+      300
+    ],
+    "width": 662,
+    "height": 233,
+    "sha256": "c6e83869f5e096d550c988aef64cf0cd4c4f247de6285d3d304ccae2ef1ef90f",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p13_visual-crop_abstract-article-graphic.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p13_visual-crop_abstract-article-graphic.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 13,
+    "asset_type": "visual-crop",
+    "description": "abstract article graphic",
+    "crop_box_pixels": [
+      131,
+      519,
+      479,
+      630
+    ],
+    "width": 348,
+    "height": 111,
+    "sha256": "175d4a90a1bb1b45854337b33b06c7881002363608f387fd18909aa8ab46b8b9",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p13_visual-crop_band-article-photograph.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p13_visual-crop_band-article-photograph.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 13,
+    "asset_type": "visual-crop",
+    "description": "band article photograph",
+    "crop_box_pixels": [
+      491,
+      785,
+      725,
+      994
+    ],
+    "width": 234,
+    "height": 209,
+    "sha256": "93bae3da1fc88422dee973053c4862c818b0d3a6d77ac9628003c9bbbe88e597",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p14_page-scan_record-reviews.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p14_page-scan_record-reviews.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 14,
+    "asset_type": "page-scan",
+    "description": "record reviews",
+    "crop_box_pixels": [
+      0,
+      0,
+      774,
+      1095
+    ],
+    "width": 774,
+    "height": 1095,
+    "sha256": "7c480030c0864b51c6cf0cf027581206e8ee0e260aa7bca6742e21a8f88a8637",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p14_visual-crop_nine-inch-nails-logo.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p14_visual-crop_nine-inch-nails-logo.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 14,
+    "asset_type": "visual-crop",
+    "description": "nine inch nails logo",
+    "crop_box_pixels": [
+      79,
+      302,
+      281,
+      417
+    ],
+    "width": 202,
+    "height": 115,
+    "sha256": "cf948b67af916df61dca34d33bbcf338ae269a48378b424ae4b139c0e6c335c2",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p14_visual-crop_headless-chickens-record-art.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p14_visual-crop_headless-chickens-record-art.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 14,
+    "asset_type": "visual-crop",
+    "description": "headless chickens record art",
+    "crop_box_pixels": [
+      352,
+      744,
+      460,
+      838
+    ],
+    "width": 108,
+    "height": 94,
+    "sha256": "31ccf7d32f22796da05a14a928beede5063c5b19def1c2c2d7f3a01b21b9fa25",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p14_visual-crop_4zzz-graphic.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p14_visual-crop_4zzz-graphic.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 14,
+    "asset_type": "visual-crop",
+    "description": "4zzz graphic",
+    "crop_box_pixels": [
+      508,
+      753,
+      727,
+      997
+    ],
+    "width": 219,
+    "height": 244,
+    "sha256": "8ee92f2751ad5de2f8f5f958df8ebf323401f591d839c5694a5cc82cd16372fc",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p15_page-scan_interviews-programme-guide.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p15_page-scan_interviews-programme-guide.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 15,
+    "asset_type": "page-scan",
+    "description": "interviews programme guide",
+    "crop_box_pixels": [
+      0,
+      0,
+      774,
+      1095
+    ],
+    "width": 774,
+    "height": 1095,
+    "sha256": "d946b2b84633d60a23a95077943e5bb7ffcdbe361145b2989dc3ed4638aa8f54",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p15_visual-crop_handwritten-programme-grid.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p15_visual-crop_handwritten-programme-grid.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 15,
+    "asset_type": "visual-crop",
+    "description": "handwritten programme grid",
+    "crop_box_pixels": [
+      73,
+      466,
+      741,
+      973
+    ],
+    "width": 668,
+    "height": 507,
+    "sha256": "2bc499db73628a92811d86b236ee858e77357e4f58240c659c82ab8f763e9706",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p16_page-scan_thou-shalt-party-blackbeat.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p16_page-scan_thou-shalt-party-blackbeat.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 16,
+    "asset_type": "page-scan",
+    "description": "thou shalt party blackbeat",
+    "crop_box_pixels": [
+      0,
+      0,
+      774,
+      1095
+    ],
+    "width": 774,
+    "height": 1095,
+    "sha256": "9ec3e40d8ab5338c8fa815a149eb44a2ce19b98a6e2ddc19316d0210b458c393",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p16_visual-crop_flower-illustration.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p16_visual-crop_flower-illustration.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 16,
+    "asset_type": "visual-crop",
+    "description": "flower illustration",
+    "crop_box_pixels": [
+      30,
+      92,
+      228,
+      178
+    ],
+    "width": 198,
+    "height": 86,
+    "sha256": "dd71e6b2bc568aab7a6d0cc2485d0f5a06d62d07911d33814511b09c5c0ad810",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p16_visual-crop_thou-shalt-party-heading.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p16_visual-crop_thou-shalt-party-heading.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 16,
+    "asset_type": "visual-crop",
+    "description": "thou shalt party heading",
+    "crop_box_pixels": [
+      249,
+      111,
+      698,
+      678
+    ],
+    "width": 449,
+    "height": 567,
+    "sha256": "c41780c57c38967c01480d760ce08cdab287e58067950cdd1587e08975b384d4",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p16_visual-crop_blackbeat-dancing-figures.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p16_visual-crop_blackbeat-dancing-figures.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 16,
+    "asset_type": "visual-crop",
+    "description": "blackbeat dancing figures",
+    "crop_box_pixels": [
+      11,
+      798,
+      206,
+      877
+    ],
+    "width": 195,
+    "height": 79,
+    "sha256": "a446a9f0a66eff588859148a82377013def5649fba4603c478caa48cba81fefa",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p16_visual-crop_blackbeat-article-photograph.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p16_visual-crop_blackbeat-article-photograph.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 16,
+    "asset_type": "visual-crop",
+    "description": "blackbeat article photograph",
+    "crop_box_pixels": [
+      461,
+      791,
+      667,
+      1016
+    ],
+    "width": 206,
+    "height": 225,
+    "sha256": "9816a645c910a6e17a029f2b1017baca46f978799315c6f2ffb6ccba2c62a3e4",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p17_page-scan_outside-volunteers.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p17_page-scan_outside-volunteers.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 17,
+    "asset_type": "page-scan",
+    "description": "outside volunteers",
+    "crop_box_pixels": [
+      0,
+      0,
+      774,
+      1095
+    ],
+    "width": 774,
+    "height": 1095,
+    "sha256": "32e8a3d19970387e0abcd1af23f1ef4c8c63d52c874e6506835f3ed735faf15f",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p17_visual-crop_outside-volunteers-photograph.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p17_visual-crop_outside-volunteers-photograph.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 17,
+    "asset_type": "visual-crop",
+    "description": "outside volunteers photograph",
+    "crop_box_pixels": [
+      541,
+      605,
+      750,
+      997
+    ],
+    "width": 209,
+    "height": 392,
+    "sha256": "87d7ed2cb5179ba59204b79cc59d5563d3d0f14ee8843a07c076b3c0eb68f4b6",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p18_page-scan_merchandise.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p18_page-scan_merchandise.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 18,
+    "asset_type": "page-scan",
+    "description": "merchandise",
+    "crop_box_pixels": [
+      0,
+      0,
+      774,
+      1095
+    ],
+    "width": 774,
+    "height": 1095,
+    "sha256": "00f386199823833034c40498fc29e519982c6482f0897c6c9e978a7ef3a2eea1",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p18_visual-crop_merchandise-102-1-graphic.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p18_visual-crop_merchandise-102-1-graphic.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 18,
+    "asset_type": "visual-crop",
+    "description": "merchandise 102 1 graphic",
+    "crop_box_pixels": [
+      8,
+      639,
+      642,
+      977
+    ],
+    "width": 634,
+    "height": 338,
+    "sha256": "e999df555ad9db300326dc6ef98118262d38852b5aa0ed897274cf97197e0411",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p19_page-scan_subscription-back-cover.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p19_page-scan_subscription-back-cover.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 19,
+    "asset_type": "page-scan",
+    "description": "subscription back cover",
+    "crop_box_pixels": [
+      0,
+      0,
+      774,
+      1095
+    ],
+    "width": 774,
+    "height": 1095,
+    "sha256": "22e2a6d5f5bbca2148cd16a65d04a65f38bd09b60c03772057cf19255e048733",
+    "privacy_review": "recommended"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p19_visual-crop_department-of-transport-style-subscription-form.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p19_visual-crop_department-of-transport-style-subscription-form.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 19,
+    "asset_type": "visual-crop",
+    "description": "department of transport style subscription form",
+    "crop_box_pixels": [
+      27,
+      56,
+      389,
+      1014
+    ],
+    "width": 362,
+    "height": 958,
+    "sha256": "b4c88f62b6cb936383e25903399e1b059e797adf923f5bad3b8d644ab2b122e1",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1990-05_p19_visual-crop_coat-of-arms-graphic.png",
+    "relative_path": "1990-05/4zzz_radio-times_1990-05_p19_visual-crop_coat-of-arms-graphic.png",
+    "source_pdf": "RTmay90.pdf",
+    "issue": "1990-05",
+    "pdf_page": 19,
+    "asset_type": "visual-crop",
+    "description": "coat of arms graphic",
+    "crop_box_pixels": [
+      422,
+      41,
+      528,
+      148
+    ],
+    "width": 106,
+    "height": 107,
+    "sha256": "3d0a13980a7783e15150159cdc5a0521962ad19f2531ba1dc122111b21ffcef1",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p01_page-scan_cover.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p01_page-scan_cover.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 1,
+    "asset_type": "page-scan",
+    "description": "cover",
+    "crop_box_pixels": [
+      0,
+      0,
+      894,
+      1264
+    ],
+    "width": 894,
+    "height": 1264,
+    "sha256": "2f9a97ebf54849c03753c0ca5407ecd619c598e93eaea61462220bd36985b2ba",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p01_visual-crop_masthead.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p01_visual-crop_masthead.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 1,
+    "asset_type": "visual-crop",
+    "description": "masthead",
+    "crop_box_pixels": [
+      17,
+      10,
+      878,
+      299
+    ],
+    "width": 861,
+    "height": 289,
+    "sha256": "1327618704d7cd3c7635e071465ba74bb8531ca1cfd518b31aebc48dda71edaa",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p01_visual-crop_triple-zed-breaks-free-cover-art.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p01_visual-crop_triple-zed-breaks-free-cover-art.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 1,
+    "asset_type": "visual-crop",
+    "description": "triple zed breaks free cover art",
+    "crop_box_pixels": [
+      91,
+      346,
+      808,
+      1064
+    ],
+    "width": 717,
+    "height": 718,
+    "sha256": "3c6e29c883aeb2c115fbea89f80bcce0dffc5a8df6f329c1758b40673e6f4ea8",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p02_page-scan_editorial-contents.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p02_page-scan_editorial-contents.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 2,
+    "asset_type": "page-scan",
+    "description": "editorial contents",
+    "crop_box_pixels": [
+      0,
+      0,
+      894,
+      1264
+    ],
+    "width": 894,
+    "height": 1264,
+    "sha256": "78219affa090b2e0d65c165496329388b52ec48d7691a745b36cc562609db4eb",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p02_visual-crop_quiet-one-at-home-satirical-ad.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p02_visual-crop_quiet-one-at-home-satirical-ad.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 2,
+    "asset_type": "visual-crop",
+    "description": "quiet one at home satirical ad",
+    "crop_box_pixels": [
+      70,
+      570,
+      433,
+      1185
+    ],
+    "width": 363,
+    "height": 615,
+    "sha256": "0d46ffbbedbdb4f580b0848a16a8cc4a760e2b0cb3e0d381d9bcc3838123cca4",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p02_visual-crop_rosas-bookstore-ad.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p02_visual-crop_rosas-bookstore-ad.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 2,
+    "asset_type": "visual-crop",
+    "description": "rosas bookstore ad",
+    "crop_box_pixels": [
+      440,
+      617,
+      847,
+      1158
+    ],
+    "width": 407,
+    "height": 541,
+    "sha256": "f546700bc2718329cf46a9d3864d25022e674a14c43287f038153053af8cfde4",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p03_page-scan_anniversary.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p03_page-scan_anniversary.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 3,
+    "asset_type": "page-scan",
+    "description": "anniversary",
+    "crop_box_pixels": [
+      0,
+      0,
+      894,
+      1264
+    ],
+    "width": 894,
+    "height": 1264,
+    "sha256": "88bc3414a630bd976757138c4fec6b06eb6b0626f4b349dbeee5f8b42bb49a7e",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p03_visual-crop_subscribe-cartoon.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p03_visual-crop_subscribe-cartoon.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 3,
+    "asset_type": "visual-crop",
+    "description": "subscribe cartoon",
+    "crop_box_pixels": [
+      480,
+      49,
+      838,
+      1175
+    ],
+    "width": 358,
+    "height": 1126,
+    "sha256": "459fd396a6639e82781a28fb8528d6672a914afeb7c5b4a9fadf5b37c0080cdb",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p04_page-scan_china.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p04_page-scan_china.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 4,
+    "asset_type": "page-scan",
+    "description": "china",
+    "crop_box_pixels": [
+      0,
+      0,
+      894,
+      1264
+    ],
+    "width": 894,
+    "height": 1264,
+    "sha256": "ad0e5707e890dc92d70b6facb66af9ed08c54e29731ef17acfcac38f3e8b2ed8",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p04_visual-crop_radio-turntables-illustration.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p04_visual-crop_radio-turntables-illustration.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 4,
+    "asset_type": "visual-crop",
+    "description": "radio turntables illustration",
+    "crop_box_pixels": [
+      79,
+      1049,
+      445,
+      1180
+    ],
+    "width": 366,
+    "height": 131,
+    "sha256": "58e7bad3afce0a94dbaa4c405f4ad2134ef5e1e8b0a212ad2a48e776ca2ed4a6",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p04_visual-crop_skinnys-records-ad.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p04_visual-crop_skinnys-records-ad.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 4,
+    "asset_type": "visual-crop",
+    "description": "skinnys records ad",
+    "crop_box_pixels": [
+      464,
+      600,
+      842,
+      1183
+    ],
+    "width": 378,
+    "height": 583,
+    "sha256": "04927f5582c497ecfbd98926e5fa5b566b52cd10bf089e8ecbc298340688baad",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p05_page-scan_pirate-radio.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p05_page-scan_pirate-radio.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 5,
+    "asset_type": "page-scan",
+    "description": "pirate radio",
+    "crop_box_pixels": [
+      0,
+      0,
+      894,
+      1264
+    ],
+    "width": 894,
+    "height": 1264,
+    "sha256": "7fa8ab67056682b3c7ed000a5422ac372e16956d1dcdade1cfb7d1dd4f67fcf6",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p05_visual-crop_pirate-radio-notebook-panels.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p05_visual-crop_pirate-radio-notebook-panels.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 5,
+    "asset_type": "visual-crop",
+    "description": "pirate radio notebook panels",
+    "crop_box_pixels": [
+      361,
+      118,
+      819,
+      1183
+    ],
+    "width": 458,
+    "height": 1065,
+    "sha256": "18a5d2007fdafb7372cc057c0da722cfe09253438e0ad5341586f41011cf4589",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p06_page-scan_pirate-radio-cont.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p06_page-scan_pirate-radio-cont.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 6,
+    "asset_type": "page-scan",
+    "description": "pirate radio cont",
+    "crop_box_pixels": [
+      0,
+      0,
+      894,
+      1264
+    ],
+    "width": 894,
+    "height": 1264,
+    "sha256": "bd5773d0fd42faee7e8bf1f70c9b906e74c2b2725e59587addc6068bced50ec0",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p06_visual-crop_pirate-radio-notebook-panels.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p06_visual-crop_pirate-radio-notebook-panels.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 6,
+    "asset_type": "visual-crop",
+    "description": "pirate radio notebook panels",
+    "crop_box_pixels": [
+      91,
+      35,
+      810,
+      753
+    ],
+    "width": 719,
+    "height": 718,
+    "sha256": "3e2484bfbfca2ebf1834e0b5292aa20cf9f617e3503f77adb5bbcf1bba034a6e",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p06_visual-crop_resubscribe-detective-cartoon-ad.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p06_visual-crop_resubscribe-detective-cartoon-ad.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 6,
+    "asset_type": "visual-crop",
+    "description": "resubscribe detective cartoon ad",
+    "crop_box_pixels": [
+      65,
+      755,
+      875,
+      1180
+    ],
+    "width": 810,
+    "height": 425,
+    "sha256": "f9c1346b89cb98ca6fa38a950db5d21875dd55dfff21f9df4d5a9f80ac72462b",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p07_page-scan_bits-and-pieces.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p07_page-scan_bits-and-pieces.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 7,
+    "asset_type": "page-scan",
+    "description": "bits and pieces",
+    "crop_box_pixels": [
+      0,
+      0,
+      894,
+      1264
+    ],
+    "width": 894,
+    "height": 1264,
+    "sha256": "530c9df2110c77f1434ed7d339c634f4ebf97c261698626db4c490c3ebb23abc",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p07_visual-crop_banana-illustration.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p07_visual-crop_banana-illustration.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 7,
+    "asset_type": "visual-crop",
+    "description": "banana illustration",
+    "crop_box_pixels": [
+      648,
+      91,
+      838,
+      244
+    ],
+    "width": 190,
+    "height": 153,
+    "sha256": "0cc003b71b847d6580ea57f0b4d36eeac1cde694449505b18cd313c7a58c5139",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p07_visual-crop_birthday-cake-illustration.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p07_visual-crop_birthday-cake-illustration.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 7,
+    "asset_type": "visual-crop",
+    "description": "birthday cake illustration",
+    "crop_box_pixels": [
+      618,
+      827,
+      828,
+      1106
+    ],
+    "width": 210,
+    "height": 279,
+    "sha256": "5b2b581ed42ba6b7ffcbd78e1552e0396a1a6afe0e4394b66b722ed7c6d8cca2",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p08_page-scan_import-records.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p08_page-scan_import-records.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 8,
+    "asset_type": "page-scan",
+    "description": "import records",
+    "crop_box_pixels": [
+      0,
+      0,
+      894,
+      1264
+    ],
+    "width": 894,
+    "height": 1264,
+    "sha256": "693dfe11c170b0410bebffc96a734975d11fed580ee65398f55176d8aacb36bc",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p08_visual-crop_bend-a-banana-ad.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p08_visual-crop_bend-a-banana-ad.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 8,
+    "asset_type": "visual-crop",
+    "description": "bend a banana ad",
+    "crop_box_pixels": [
+      457,
+      995,
+      843,
+      1143
+    ],
+    "width": 386,
+    "height": 148,
+    "sha256": "b84105c11e6487d5be87acc383e16482cad2a8afe7382ea59c1ffd0f7dfe1847",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p09_page-scan_programme-guide.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p09_page-scan_programme-guide.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 9,
+    "asset_type": "page-scan",
+    "description": "programme guide",
+    "crop_box_pixels": [
+      0,
+      0,
+      894,
+      1264
+    ],
+    "width": 894,
+    "height": 1264,
+    "sha256": "5b33ad3219284e0df6e937292c46d44b5af10f42e3db1f4b42b9dfae0ba703e7",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p09_visual-crop_illustrated-programme-guide.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p09_visual-crop_illustrated-programme-guide.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 9,
+    "asset_type": "visual-crop",
+    "description": "illustrated programme guide",
+    "crop_box_pixels": [
+      54,
+      79,
+      852,
+      1123
+    ],
+    "width": 798,
+    "height": 1044,
+    "sha256": "f1d43ba3a485bb435a16ec404465f90cf692d98c939a5ac677ed32ac0ed44070",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p10_page-scan_gay-march-squid.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p10_page-scan_gay-march-squid.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 10,
+    "asset_type": "page-scan",
+    "description": "gay march squid",
+    "crop_box_pixels": [
+      0,
+      0,
+      894,
+      1264
+    ],
+    "width": 894,
+    "height": 1264,
+    "sha256": "4c98c847503c211cd170160ffe0b5800892814a0717b5d8ef59b217fd5a3bcc2",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p10_visual-crop_kern-brisbane-building-illustration.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p10_visual-crop_kern-brisbane-building-illustration.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 10,
+    "asset_type": "visual-crop",
+    "description": "kern brisbane building illustration",
+    "crop_box_pixels": [
+      42,
+      590,
+      437,
+      1158
+    ],
+    "width": 395,
+    "height": 568,
+    "sha256": "7c97ba172b89aaf2557f156aa56661f945ffedbc9cf9cb12bd45b7eec4da3512",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p11_page-scan_crossword.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p11_page-scan_crossword.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 11,
+    "asset_type": "page-scan",
+    "description": "crossword",
+    "crop_box_pixels": [
+      0,
+      0,
+      894,
+      1264
+    ],
+    "width": 894,
+    "height": 1264,
+    "sha256": "47257c226e0a0a56874e9133c049d105f10be1ff10050de1c5c5ba67d0159708",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p11_visual-crop_crossword-grid.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p11_visual-crop_crossword-grid.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 11,
+    "asset_type": "visual-crop",
+    "description": "crossword grid",
+    "crop_box_pixels": [
+      82,
+      146,
+      435,
+      605
+    ],
+    "width": 353,
+    "height": 459,
+    "sha256": "379212c92e13c4c7f51d2dedbfc96981e3bbd20951f78a285cdec1f686ec6ed8",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p11_visual-crop_university-bike-shop-ad.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p11_visual-crop_university-bike-shop-ad.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 11,
+    "asset_type": "visual-crop",
+    "description": "university bike shop ad",
+    "crop_box_pixels": [
+      82,
+      627,
+      450,
+      1187
+    ],
+    "width": 368,
+    "height": 560,
+    "sha256": "db7c05d157a6bc74961262c2c5ef8cedbb158a31278baa49eccdf59d54f210ec",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p11_visual-crop_zephyrs-records-ad.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p11_visual-crop_zephyrs-records-ad.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 11,
+    "asset_type": "visual-crop",
+    "description": "zephyrs records ad",
+    "crop_box_pixels": [
+      466,
+      627,
+      840,
+      1187
+    ],
+    "width": 374,
+    "height": 560,
+    "sha256": "44e976f7655205b16d238c60965fe6c0b16bcbb92cfda0988f588405cf81f4c8",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p12_page-scan_reviews.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p12_page-scan_reviews.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 12,
+    "asset_type": "page-scan",
+    "description": "reviews",
+    "crop_box_pixels": [
+      0,
+      0,
+      894,
+      1264
+    ],
+    "width": 894,
+    "height": 1264,
+    "sha256": "ec6cfd009c7b7d183e19920670f21feb43a664d604f12b7940121f51ed9a1e13",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p13_page-scan_promotions.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p13_page-scan_promotions.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 13,
+    "asset_type": "page-scan",
+    "description": "promotions",
+    "crop_box_pixels": [
+      0,
+      0,
+      894,
+      1264
+    ],
+    "width": 894,
+    "height": 1264,
+    "sha256": "8130c80fadd8b48021cb186188bacc718f1e994484cbe6544de3bb29c378473b",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p13_visual-crop_dancing-figures-strip.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p13_visual-crop_dancing-figures-strip.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 13,
+    "asset_type": "visual-crop",
+    "description": "dancing figures strip",
+    "crop_box_pixels": [
+      470,
+      652,
+      826,
+      721
+    ],
+    "width": 356,
+    "height": 69,
+    "sha256": "2095d26ec6b3d58fcf9b877e2d668cb549d17b00028ee7fe692c85d82687d685",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p13_visual-crop_hot-100-voting-promotion.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p13_visual-crop_hot-100-voting-promotion.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 13,
+    "asset_type": "visual-crop",
+    "description": "hot 100 voting promotion",
+    "crop_box_pixels": [
+      468,
+      736,
+      826,
+      1185
+    ],
+    "width": 358,
+    "height": 449,
+    "sha256": "baa4d07943ecd32a87df0d32d9ff64b942811e175f88cb39181bd0a926e831af",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p14_page-scan_my-aim-is-iv.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p14_page-scan_my-aim-is-iv.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 14,
+    "asset_type": "page-scan",
+    "description": "my aim is iv",
+    "crop_box_pixels": [
+      0,
+      0,
+      894,
+      1264
+    ],
+    "width": 894,
+    "height": 1264,
+    "sha256": "bbbda83d36b01fa182027ba2bf10b8ab9a2bc7ba33e4ec9406b53d267692a85e",
+    "privacy_review": "not assessed"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p15_page-scan_back-cover.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p15_page-scan_back-cover.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 15,
+    "asset_type": "page-scan",
+    "description": "back cover",
+    "crop_box_pixels": [
+      0,
+      0,
+      894,
+      1264
+    ],
+    "width": 894,
+    "height": 1264,
+    "sha256": "832ee3070c4f77f6cb2e99fb9acb91eff52af337fd05cb83ff74fd7417849f4d",
+    "privacy_review": "recommended"
+  },
+  {
+    "filename": "4zzz_radio-times_1989-12_p15_visual-crop_illustrated-letter-hand-pen.png",
+    "relative_path": "1989-12/4zzz_radio-times_1989-12_p15_visual-crop_illustrated-letter-hand-pen.png",
+    "source_pdf": "RTdecember89.pdf",
+    "issue": "1989-12",
+    "pdf_page": 15,
+    "asset_type": "visual-crop",
+    "description": "illustrated letter hand pen",
+    "crop_box_pixels": [
+      126,
+      74,
+      843,
+      849
+    ],
+    "width": 717,
+    "height": 775,
+    "sha256": "f4aa17bb4ef16374dc075e0cbfbe7d0f314434311284f7862d2b815dc7ff832c",
+    "privacy_review": "not assessed"
+  }
+]

@@ -1,0 +1,4401 @@
+[
+  {
+    "asset_id": "RW-0019dfc4b32d63c1",
+    "path": "media/rollo-library/photographs/unidentified/archival-photo-1555946767340--0019dfc4b3.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollo/1555946767340.jpg",
+      "media/website_pages/rollo-archive/rollos-world/1555946767340.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/1555946767340.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/1555946767340.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/thank-you-page/1555946767340.jpg",
+      "media/website_pages/rollo-archive/timeline/1555946767340.jpg"
+    ],
+    "sha256": "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5",
+    "bytes": 9,
+    "dimensions": null,
+    "role": "source-file",
+    "label": "archival-photo-1555946767340",
+    "classification_basis": "source filename and path",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [
+      "Brisbane Times thumbnail"
+    ],
+    "referenced_pages": [
+      "/rollo-archive/rollo/"
+    ],
+    "retrieval_title": "archival photo 1555946767340",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "",
+    "visual_review_status": "non-image or unreadable image",
+    "suggested_alt_text": "",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "invalid image: cannot identify image file <_io.BytesIO object at 0x7f5dbd1e88b0>"
+  },
+  {
+    "asset_id": "RW-008ca3793e9ac97a",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-blowtorch-1994-260x260a--008ca3793e.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-blowtorch-1994_260x260a.jpg"
+    ],
+    "sha256": "008ca3793e9ac97a67e195f88969144a856986efb729b9d93aef43c87200227d",
+    "bytes": 29910,
+    "dimensions": [
+      260,
+      260
+    ],
+    "role": "derivative",
+    "label": "blowhard-blowtorch-1994-260x260a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-04437af7c42d87fd",
+    "path": "media/rollo-library/derivatives/music/boogie-monsters/boogie-monsters-1991-520x520a--04437af7c4.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/boogie-monsters-1991_520x520a.jpg"
+    ],
+    "sha256": "04437af7c42d87fd8e6ebcd639d54f56f5909a6aa07bc62a7fd6ec47718460c8",
+    "bytes": 144207,
+    "dimensions": [
+      520,
+      520
+    ],
+    "role": "derivative",
+    "label": "boogie-monsters-1991-520x520a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-07b61768545f357c",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-hey-taxi-1990-2-260x261a--07b6176854.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-hey-taxi-1990-2_260x261a.jpg"
+    ],
+    "sha256": "07b61768545f357c5f1b71517d8e26383d1d99df2902d6c451780fddc1c3719f",
+    "bytes": 39950,
+    "dimensions": [
+      260,
+      261
+    ],
+    "role": "derivative",
+    "label": "blowhard-hey-taxi-1990-2-260x261a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-0916410f565289e9",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-blow-fast-last-blow-2021-520x520a--0916410f56.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-blow-fast-last-blow-2021_520x520a.jpg"
+    ],
+    "sha256": "0916410f565289e9cb2faee797948d1e4b46fb3ed6a416acf18648839810a415",
+    "bytes": 116518,
+    "dimensions": [
+      520,
+      520
+    ],
+    "role": "derivative",
+    "label": "blowhard-blow-fast-last-blow-2021-520x520a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-0a5724e57cef24d5",
+    "path": "media/rollo-library/derivatives/music/fred-band/fred-band-country-rockers-1991-220x220a--0a5724e57c.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/fred-band-country-rockers-1991_220x220a.jpg"
+    ],
+    "sha256": "0a5724e57cef24d5ec50db42611eccaf7309583ba1df7e6364ad62dd0eed7178",
+    "bytes": 32561,
+    "dimensions": [
+      220,
+      220
+    ],
+    "role": "derivative",
+    "label": "fred-band-country-rockers-1991-220x220a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-0b6d1dd27a69bc3f",
+    "path": "media/rollo-library/derivatives/music/badronald/badronald-working-your-life-away-1988-220x220a--0b6d1dd27a.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/badronald-working-your-life-away-1988_220x220a.jpg"
+    ],
+    "sha256": "0b6d1dd27a69bc3f007a38abcffbddec22862b791d1359371d4698c6d638c888",
+    "bytes": 13149,
+    "dimensions": [
+      220,
+      220
+    ],
+    "role": "derivative",
+    "label": "badronald-working-your-life-away-1988-220x220a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-0c77898b848fc6a9",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-hey-taxi-1990-2-220x221a--0c77898b84.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-hey-taxi-1990-2_220x221a.jpg"
+    ],
+    "sha256": "0c77898b848fc6a96b4d52adf4e8faffe684aa842c3831a69d596bca2c668b07",
+    "bytes": 29614,
+    "dimensions": [
+      220,
+      221
+    ],
+    "role": "derivative",
+    "label": "blowhard-hey-taxi-1990-2-220x221a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-0db9f2afc03a4822",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-blow-fast-last-blow-2021-260x260a--0db9f2afc0.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-blow-fast-last-blow-2021_260x260a.jpg"
+    ],
+    "sha256": "0db9f2afc03a482234f1e7edacb6e6a1b1c2b85f75fb699d91222c2e70e3ad18",
+    "bytes": 35632,
+    "dimensions": [
+      260,
+      260
+    ],
+    "role": "derivative",
+    "label": "blowhard-blow-fast-last-blow-2021-260x260a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-13227b92ceca24d6",
+    "path": "media/rollo-library/music/blowhard/blowhard-all-the-kings-horses-2023--13227b92ce.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-all-the-kings-horses-2023.jpg"
+    ],
+    "sha256": "13227b92ceca24d65ad462408d079cae86e44987923e6451cc7b146ae990594d",
+    "bytes": 95888,
+    "dimensions": [
+      700,
+      700
+    ],
+    "role": "source-file",
+    "label": "blowhard-all-the-kings-horses-2023",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [
+      "/rollo-archive/discography/"
+    ],
+    "retrieval_title": "blowhard all the kings horses 2023",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Cover with yellow Blowhard lettering, red vertical panel and outdoor photograph of a person in a red shirt.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Cover with yellow Blowhard lettering, red vertical panel and outdoor photograph of a person in a red shirt.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-1342c6c7f3bf6e5d",
+    "path": "media/rollo-library/derivatives/music/boogie-monsters/boogie-monsters-1991-220x220a--1342c6c7f3.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/boogie-monsters-1991_220x220a.jpg"
+    ],
+    "sha256": "1342c6c7f3bf6e5da135645cb9b7f5743bc1126b338eea42119d5b71f5412fc4",
+    "bytes": 30713,
+    "dimensions": [
+      220,
+      220
+    ],
+    "role": "derivative",
+    "label": "boogie-monsters-1991-220x220a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-13a890150011bbb1",
+    "path": "media/rollo-library/derivatives/photographs/unverified/rollo-768x435-767x435a--13a8901500.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/rollo-768x435_767x435a.jpg"
+    ],
+    "sha256": "13a890150011bbb15baf4eb3f8146a1472e2420959161e587b0443bc63e2941e",
+    "bytes": 82446,
+    "dimensions": [
+      767,
+      435
+    ],
+    "role": "derivative",
+    "label": "rollo-768x435-767x435a",
+    "classification_basis": "source filename and path",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-15594d595a25fedf",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-if-you-dont-blow-2018-510x510a--15594d595a.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-if-you-dont-blow-2018_510x510a.jpg"
+    ],
+    "sha256": "15594d595a25fedf1ec19bd3499c685ebca1a9a04a5dc7bcdaadeb554649a38c",
+    "bytes": 86038,
+    "dimensions": [
+      510,
+      510
+    ],
+    "role": "derivative",
+    "label": "blowhard-if-you-dont-blow-2018-510x510a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-19dd40d39b10d223",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-all-the-kings-horses-2023--19dd40d39b.sqip",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-all-the-kings-horses-2023.sqip"
+    ],
+    "sha256": "19dd40d39b10d223de639a64c9ca5b1c130b519b47a2b50cdd8a360c44cb814e",
+    "bytes": 1714,
+    "dimensions": null,
+    "role": "derivative",
+    "label": "blowhard-all-the-kings-horses-2023",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "non-image; not image validated"
+  },
+  {
+    "asset_id": "RW-1e388e63074915ca",
+    "path": "media/rollo-library/derivatives/photographs/credited/rollo-2017-credit-tracie-tee--1e388e6307.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollo/Rollo-2017-credit-Tracie-Tee_520x346a.jpg",
+      "media/website_pages/rollo-archive/rollos-world/Rollo-2017-credit-Tracie-Tee_520x346a.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/Rollo-2017-credit-Tracie-Tee_520x346a.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/Rollo-2017-credit-Tracie-Tee_520x346a.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/thank-you-page/Rollo-2017-credit-Tracie-Tee_520x346a.jpg",
+      "media/website_pages/rollo-archive/timeline/Rollo-2017-credit-Tracie-Tee_520x346a.jpg"
+    ],
+    "sha256": "1e388e63074915cab392de7acc0acde559059995e57819ae36aafaa7bdd58fc8",
+    "bytes": 39512,
+    "dimensions": [
+      520,
+      346
+    ],
+    "role": "derivative",
+    "label": "rollo-2017-credit-tracie-tee",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-21104f62745c5b5a",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-blowin-off-1993-220x220a--21104f6274.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-blowin-off-1993_220x220a.jpg"
+    ],
+    "sha256": "21104f62745c5b5a046aa981cbc2343bc9a0e5b76a7e545c9975f002017e1ee6",
+    "bytes": 30122,
+    "dimensions": [
+      220,
+      220
+    ],
+    "role": "derivative",
+    "label": "blowhard-blowin-off-1993-220x220a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-215cb01cff162567",
+    "path": "media/rollo-library/photographs/credited/rollo-2017-credit-tracie-tee--215cb01cff.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollo/Rollo-2017-credit-Tracie-Tee.jpg",
+      "media/website_pages/rollo-archive/rollos-world/Rollo-2017-credit-Tracie-Tee.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/Rollo-2017-credit-Tracie-Tee.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/Rollo-2017-credit-Tracie-Tee.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/thank-you-page/Rollo-2017-credit-Tracie-Tee.jpg",
+      "media/website_pages/rollo-archive/timeline/Rollo-2017-credit-Tracie-Tee.jpg"
+    ],
+    "sha256": "215cb01cff16256788dc14e321a4fafd6494abd22d8726d076fcad5f9c042feb",
+    "bytes": 23710,
+    "dimensions": [
+      600,
+      400
+    ],
+    "role": "source-file",
+    "label": "rollo-2017-credit-tracie-tee",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [
+      "Rollo portrait — Scenestr"
+    ],
+    "referenced_pages": [
+      "/rollo-archive/rollo/",
+      "/rollo-archive/rollos-world/"
+    ],
+    "retrieval_title": "rollo 2017 credit tracie tee",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Close-up photograph of a performer singing into a microphone, wearing a sleeveless top.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Close-up photograph of a performer singing into a microphone, wearing a sleeveless top.",
+    "credit_evidence": "Tracie Tee (source filename attribution; not independently verified)",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-23765e89ffcfd623",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-blowin-off-1993-260x260a--23765e89ff.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-blowin-off-1993_260x260a.jpg"
+    ],
+    "sha256": "23765e89ffcfd623bb884dfea5f32eb4f390e65b8077a840216edd66284f883e",
+    "bytes": 40221,
+    "dimensions": [
+      260,
+      260
+    ],
+    "role": "derivative",
+    "label": "blowhard-blowin-off-1993-260x260a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-29a84df0a46bc465",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-hey-taxi-1990-520x524a--29a84df0a4.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-hey-taxi-1990_520x524a.jpg"
+    ],
+    "sha256": "29a84df0a46bc465d7e012f76e3682e56e4c7115180e4d1862f9f6b7f1bda9fd",
+    "bytes": 133354,
+    "dimensions": [
+      520,
+      524
+    ],
+    "role": "derivative",
+    "label": "blowhard-hey-taxi-1990-520x524a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-2b910f7c660d352d",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-hey-taxi-1990-260x262a--2b910f7c66.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-hey-taxi-1990_260x262a.jpg"
+    ],
+    "sha256": "2b910f7c660d352dcb62635429db72e57b00cf40b74cd1acf246e4d6d4b09798",
+    "bytes": 42481,
+    "dimensions": [
+      260,
+      262
+    ],
+    "role": "derivative",
+    "label": "blowhard-hey-taxi-1990-260x262a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-2be9b7063ef5886a",
+    "path": "media/rollo-library/music/blowhard/blowhard-blowtorch-1994--2be9b7063e.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-blowtorch-1994.jpg"
+    ],
+    "sha256": "2be9b7063ef5886ad6cb27a3431072c232452dc1a5fd631dc088a54bc191bc49",
+    "bytes": 123528,
+    "dimensions": [
+      700,
+      700
+    ],
+    "role": "source-file",
+    "label": "blowhard-blowtorch-1994",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "blowhard blowtorch 1994",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Blowhard Blowtorch EP cover with orange lettering and a monochrome mechanical illustration.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Blowhard Blowtorch EP cover with orange lettering and a monochrome mechanical illustration.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-2d5a9f168063c257",
+    "path": "media/rollo-library/derivatives/music/badronald/badronald-live-4zzz-1989-260x260a--2d5a9f1680.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/badronald-live-4zzz-1989_260x260a.jpg"
+    ],
+    "sha256": "2d5a9f168063c25738ac4742e51b7956daf2e6a37d8815e0475e8ac1f5a56f0c",
+    "bytes": 14862,
+    "dimensions": [
+      260,
+      260
+    ],
+    "role": "derivative",
+    "label": "badronald-live-4zzz-1989-260x260a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-2dff1b7835f5899a",
+    "path": "media/rollo-library/derivatives/photographs/credited/rollo-2017-credit-tracie-tee--2dff1b7835.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/Rollo-2017-credit-Tracie-Tee_157x105a.jpg"
+    ],
+    "sha256": "2dff1b7835f5899a343dadf9b73eaf8be0cae4d624c8a87cd15ddf9fedd27f1b",
+    "bytes": 7156,
+    "dimensions": [
+      157,
+      105
+    ],
+    "role": "derivative",
+    "label": "rollo-2017-credit-tracie-tee",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-2f34daa386e8061c",
+    "path": "media/rollo-library/music/blowhard/blowhard-whos-the-maggot-1998--2f34daa386.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-whos-the-maggot-1998.jpg"
+    ],
+    "sha256": "2f34daa386e8061cdadbf03465fe90a88f29e089a900da587bc35f6f6ee25984",
+    "bytes": 300638,
+    "dimensions": [
+      1179,
+      1200
+    ],
+    "role": "source-file",
+    "label": "blowhard-whos-the-maggot-1998",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [
+      "/rollo-archive/discography/"
+    ],
+    "retrieval_title": "blowhard whos the maggot 1998",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Yellow cover with a black and white car and colourful Blowhard lettering.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Yellow cover with a black and white car and colourful Blowhard lettering.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-30fd5298daf7d0ae",
+    "path": "media/rollo-library/derivatives/music/badronald/badronald-river-pirates-1989-1040x1052a--30fd5298da.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/badronald-river-pirates-1989_1040x1052a.jpg"
+    ],
+    "sha256": "30fd5298daf7d0ae9ea30d9f96eb0257589ba0fb5878c3a143e72aef94a42d61",
+    "bytes": 417420,
+    "dimensions": [
+      1040,
+      1052
+    ],
+    "role": "derivative",
+    "label": "badronald-river-pirates-1989-1040x1052a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-350bf49f3707748a",
+    "path": "media/rollo-library/derivatives/music/badronald/badronald-live-4zzz-1989-255x255a--350bf49f37.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/badronald-live-4zzz-1989_255x255a.jpg"
+    ],
+    "sha256": "350bf49f3707748a4880d169bd1292b4e4304bf8595dd1208bab7307a2f08c0e",
+    "bytes": 9745,
+    "dimensions": [
+      255,
+      255
+    ],
+    "role": "derivative",
+    "label": "badronald-live-4zzz-1989-255x255a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-352941b2c9567e87",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-if-you-dont-blow-2018-260x260a--352941b2c9.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-if-you-dont-blow-2018_260x260a.jpg"
+    ],
+    "sha256": "352941b2c9567e8737d8c90a74010f732c97e0c8cbe2d70ea0eb5a5a4691834d",
+    "bytes": 26938,
+    "dimensions": [
+      260,
+      260
+    ],
+    "role": "derivative",
+    "label": "blowhard-if-you-dont-blow-2018-260x260a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-35382242db327409",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-whos-the-maggot-1998-520x530a--35382242db.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-whos-the-maggot-1998_520x530a.jpg"
+    ],
+    "sha256": "35382242db327409d080c6cc4a5a999a71da1dd6f292326e472c65886c2dcd29",
+    "bytes": 65465,
+    "dimensions": [
+      520,
+      530
+    ],
+    "role": "derivative",
+    "label": "blowhard-whos-the-maggot-1998-520x530a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-35ac2e394cfd5b0a",
+    "path": "media/rollo-library/derivatives/photographs/credited/rollo-2017-credit-tracie-tee--35ac2e394c.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/Rollo-2017-credit-Tracie-Tee_104x69a.jpg"
+    ],
+    "sha256": "35ac2e394cfd5b0afe692f23956f2131615aad82bb1a4373b6d2d8bac48d8d00",
+    "bytes": 4034,
+    "dimensions": [
+      104,
+      69
+    ],
+    "role": "derivative",
+    "label": "rollo-2017-credit-tracie-tee",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-3632fc2601d1a70e",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-if-you-dont-blow-2018-640x640a--3632fc2601.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-if-you-dont-blow-2018_640x640a.jpg"
+    ],
+    "sha256": "3632fc2601d1a70ec135e4b03ad5438053d48d3cc5f8e2e81567601cf61b9669",
+    "bytes": 123290,
+    "dimensions": [
+      640,
+      640
+    ],
+    "role": "derivative",
+    "label": "blowhard-if-you-dont-blow-2018-640x640a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-37da94f9c0fecce3",
+    "path": "media/rollo-library/derivatives/photographs/unverified/rollo-768x435-762x432a--37da94f9c0.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/rollo-768x435_762x432a.jpg"
+    ],
+    "sha256": "37da94f9c0fecce38a5d521f0e928d603debc935554ee2ebb967debf92432992",
+    "bytes": 88082,
+    "dimensions": [
+      762,
+      432
+    ],
+    "role": "derivative",
+    "label": "rollo-768x435-762x432a",
+    "classification_basis": "source filename and path",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-387ee634896f0933",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-hornbag-1996-220x220a--387ee63489.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-hornbag-1996_220x220a.jpg"
+    ],
+    "sha256": "387ee634896f0933b2b834f948492daff14be73189b2eb23b0084a8db0de0eba",
+    "bytes": 20788,
+    "dimensions": [
+      220,
+      220
+    ],
+    "role": "derivative",
+    "label": "blowhard-hornbag-1996-220x220a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-38dea4caabd590b5",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-blowtorch-1994-520x520a--38dea4caab.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-blowtorch-1994_520x520a.jpg"
+    ],
+    "sha256": "38dea4caabd590b5afb1cff3d0f1c5d12b7b57efc2ec4cbb227ce8c481d5e7a3",
+    "bytes": 98498,
+    "dimensions": [
+      520,
+      520
+    ],
+    "role": "derivative",
+    "label": "blowhard-blowtorch-1994-520x520a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-396a27555a6e4aa3",
+    "path": "media/rollo-library/derivatives/photographs/unverified/rollo-768x435-382x216a--396a27555a.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/rollo-768x435_382x216a.jpg"
+    ],
+    "sha256": "396a27555a6e4aa31f66c396e4243db184a7911908fb41b948278f831b4edc86",
+    "bytes": 33029,
+    "dimensions": [
+      382,
+      216
+    ],
+    "role": "derivative",
+    "label": "rollo-768x435-382x216a",
+    "classification_basis": "source filename and path",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-3972ee83888ea071",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-five-minute-ride-2010-220x220a--3972ee8388.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-five-minute-ride-2010_220x220a.jpg"
+    ],
+    "sha256": "3972ee83888ea07193be2c8955ad11299ad639b8babe18dfd5c1b88f5a2143a8",
+    "bytes": 27324,
+    "dimensions": [
+      220,
+      220
+    ],
+    "role": "derivative",
+    "label": "blowhard-five-minute-ride-2010-220x220a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-39a5ebfef500726e",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-the-toxic-swing-2009-220x220a--39a5ebfef5.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-the-toxic-swing-2009_220x220a.jpg"
+    ],
+    "sha256": "39a5ebfef500726ecdd045d81d4fea08f3d5a4953c88724a94ace28f875c5c46",
+    "bytes": 28928,
+    "dimensions": [
+      220,
+      220
+    ],
+    "role": "derivative",
+    "label": "blowhard-the-toxic-swing-2009-220x220a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-3c04a5df7a05bc51",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-homemade-hell-1990-520x522a--3c04a5df7a.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-homemade-hell-1990_520x522a.jpg"
+    ],
+    "sha256": "3c04a5df7a05bc510a8613fb9c3afff4536698b74eb7e0c7df7df0e65e70fa2c",
+    "bytes": 130590,
+    "dimensions": [
+      520,
+      522
+    ],
+    "role": "derivative",
+    "label": "blowhard-homemade-hell-1990-520x522a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-3e2a219b5ed7e0f8",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-if-you-dont-blow-2018--3e2a219b5e.sqip",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-if-you-dont-blow-2018.sqip"
+    ],
+    "sha256": "3e2a219b5ed7e0f86ede420141f79bafd488a06d31eabbf0173dc8fc68b7388a",
+    "bytes": 1638,
+    "dimensions": null,
+    "role": "derivative",
+    "label": "blowhard-if-you-dont-blow-2018",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "non-image; not image validated"
+  },
+  {
+    "asset_id": "RW-3e3c18bc3197330c",
+    "path": "media/rollo-library/music/blowhard/blowhard-lets-blow-1990--3e3c18bc31.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-lets-blow-1990.jpg"
+    ],
+    "sha256": "3e3c18bc3197330c1c61f76506131e99baccd862bf8aeac0fa94cb78f3d46281",
+    "bytes": 183330,
+    "dimensions": [
+      590,
+      599
+    ],
+    "role": "source-file",
+    "label": "blowhard-lets-blow-1990",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [
+      "/rollo-archive/discography/"
+    ],
+    "retrieval_title": "blowhard lets blow 1990",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Dark blue illustrated cover with a yellow and red burst and white Blow Hard lettering.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Dark blue illustrated cover with a yellow and red burst and white Blow Hard lettering.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-3eab15dbf4127644",
+    "path": "media/rollo-library/website-resources/rollos-world/rollo-media--3eab15dbf4.html",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/rollo-media.html"
+    ],
+    "sha256": "3eab15dbf41276444fcb70445f67f4b966bb9eb1f70d5a48ef800fdd413689d6",
+    "bytes": 16289,
+    "dimensions": null,
+    "role": "source-file",
+    "label": "rollo-media",
+    "classification_basis": "source filename and path",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "rollo media",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "",
+    "visual_review_status": "non-image or unreadable image",
+    "suggested_alt_text": "",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "non-image; not image validated"
+  },
+  {
+    "asset_id": "RW-3ffd7d6154221ba2",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-if-you-dont-blow-2018-312x312a--3ffd7d6154.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-if-you-dont-blow-2018_312x312a.jpg"
+    ],
+    "sha256": "3ffd7d6154221ba203c0ac934c74e15dbf2fe84e02fc6ea417b51ef224f3cda8",
+    "bytes": 36683,
+    "dimensions": [
+      312,
+      312
+    ],
+    "role": "derivative",
+    "label": "blowhard-if-you-dont-blow-2018-312x312a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-4159f37a627fb92c",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-homemade-hell-1990-2-220x217a--4159f37a62.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-homemade-hell-1990-2_220x217a.jpg"
+    ],
+    "sha256": "4159f37a627fb92cd38c5cdd41fba110fdb989c636917bd7c72d9caf1543e1d1",
+    "bytes": 29682,
+    "dimensions": [
+      220,
+      217
+    ],
+    "role": "derivative",
+    "label": "blowhard-homemade-hell-1990-2-220x217a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-416b6dd4a04bf084",
+    "path": "media/rollo-library/music/blowhard/blowhard-blowin-off-1993--416b6dd4a0.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-blowin-off-1993.jpg"
+    ],
+    "sha256": "416b6dd4a04bf0843906828e8de73cfe2699899f2c736afb9237faef59b2f5b4",
+    "bytes": 143186,
+    "dimensions": [
+      700,
+      700
+    ],
+    "role": "source-file",
+    "label": "blowhard-blowin-off-1993",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "blowhard blowin off 1993",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Orange and black illustrated cover with green Blowhard lettering.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Orange and black illustrated cover with green Blowhard lettering.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-41f9e8fa8319c899",
+    "path": "media/rollo-library/derivatives/music/boogie-monsters/boogie-monsters-1991-260x260a--41f9e8fa83.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/boogie-monsters-1991_260x260a.jpg"
+    ],
+    "sha256": "41f9e8fa8319c899c33f826a828029d947985630e4750f2edc9ad0ee51f8fbd4",
+    "bytes": 41681,
+    "dimensions": [
+      260,
+      260
+    ],
+    "role": "derivative",
+    "label": "boogie-monsters-1991-260x260a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-438777eeb97f5e6e",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-blowtorch-1994-220x220a--438777eeb9.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-blowtorch-1994_220x220a.jpg"
+    ],
+    "sha256": "438777eeb97f5e6ec959b99fdf3d80478091c06a9bfe321eb756cef7d47d6914",
+    "bytes": 22937,
+    "dimensions": [
+      220,
+      220
+    ],
+    "role": "derivative",
+    "label": "blowhard-blowtorch-1994-220x220a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-44686b5ee42814c6",
+    "path": "media/rollo-library/derivatives/music/badronald/badronald-river-pirates-1989-520x526a--44686b5ee4.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/badronald-river-pirates-1989_520x526a.jpg"
+    ],
+    "sha256": "44686b5ee42814c6d0064065cb1428893ab461e60a75036d01f8daccbfc475ba",
+    "bytes": 141385,
+    "dimensions": [
+      520,
+      526
+    ],
+    "role": "derivative",
+    "label": "badronald-river-pirates-1989-520x526a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-4507ea9cb2cf39bb",
+    "path": "media/rollo-library/derivatives/music/badronald/badronald-live-4zzz-1989-220x220a--4507ea9cb2.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/badronald-live-4zzz-1989_220x220a.jpg"
+    ],
+    "sha256": "4507ea9cb2cf39bbbeb9ce499c2bfeee8a64a67c4228ea0d1f912093cb280012",
+    "bytes": 11061,
+    "dimensions": [
+      220,
+      220
+    ],
+    "role": "derivative",
+    "label": "badronald-live-4zzz-1989-220x220a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-4539e629d20b7da4",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-whos-the-maggot-1998-1040x1058a--4539e629d2.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-whos-the-maggot-1998_1040x1058a.jpg"
+    ],
+    "sha256": "4539e629d20b7da482047086dee5c1006620236382ff23b16e448461cb3bfb72",
+    "bytes": 210112,
+    "dimensions": [
+      1040,
+      1058
+    ],
+    "role": "derivative",
+    "label": "blowhard-whos-the-maggot-1998-1040x1058a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-498805a909c75f93",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-lets-blow-1990-505x513a--498805a909.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-lets-blow-1990_505x513a.jpg"
+    ],
+    "sha256": "498805a909c75f93e8acc2db4622d74724516e31a78c5159ee01a8bf016b75f3",
+    "bytes": 102512,
+    "dimensions": [
+      505,
+      513
+    ],
+    "role": "derivative",
+    "label": "blowhard-lets-blow-1990-505x513a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-4c754eb833d4c2c7",
+    "path": "media/rollo-library/music/iddy-biddy-polka-band/iddy-biddy-polka-band-2005--4c754eb833.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/iddy-biddy-polka-band-2005.jpg"
+    ],
+    "sha256": "4c754eb833d4c2c7baaf5872ba8f011f302fbf2e39d88229a71aad7ef90560d5",
+    "bytes": 140059,
+    "dimensions": [
+      700,
+      700
+    ],
+    "role": "source-file",
+    "label": "iddy-biddy-polka-band-2005",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "iddy biddy polka band 2005",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Illustrated desert scene with cacti, rocks and blue sky.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Illustrated desert scene with cacti, rocks and blue sky.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-4e577e4d801837c0",
+    "path": "media/rollo-library/music/blowhard/blowhard-homemade-hell-1990-2--4e577e4d80.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-homemade-hell-1990-2.jpg"
+    ],
+    "sha256": "4e577e4d801837c06cfccc50b19f4d3cd05fe626b011dad59f6b2aa8efb8d1b0",
+    "bytes": 244586,
+    "dimensions": [
+      600,
+      593
+    ],
+    "role": "source-file",
+    "label": "blowhard-homemade-hell-1990-2",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "blowhard homemade hell 1990 2",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Pink illustrated cover with a uniformed cartoon figure and green lettering.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Pink illustrated cover with a uniformed cartoon figure and green lettering.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-52bada70553900f1",
+    "path": "media/rollo-library/derivatives/music/fred-band/fred-band-country-rockers-1991-520x520a--52bada7055.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/fred-band-country-rockers-1991_520x520a.jpg"
+    ],
+    "sha256": "52bada70553900f1c5d5886257288d8db8821424fec0db0cc6fbd6e3e464d790",
+    "bytes": 133642,
+    "dimensions": [
+      520,
+      520
+    ],
+    "role": "derivative",
+    "label": "fred-band-country-rockers-1991-520x520a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-55e799c218caf1c0",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-all-the-kings-horses-2023-520x520a--55e799c218.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-all-the-kings-horses-2023_520x520a.jpg"
+    ],
+    "sha256": "55e799c218caf1c052e9212da09e229d7eef9420f855661266ff65e528cd2851",
+    "bytes": 82465,
+    "dimensions": [
+      520,
+      520
+    ],
+    "role": "derivative",
+    "label": "blowhard-all-the-kings-horses-2023-520x520a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-582bec4818096f27",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-hey-taxi-1990-2-520x522a--582bec4818.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-hey-taxi-1990-2_520x522a.jpg"
+    ],
+    "sha256": "582bec4818096f27f4342613d934aa12538c473e5fe34f64bb75aaa6e06a134e",
+    "bytes": 125244,
+    "dimensions": [
+      520,
+      522
+    ],
+    "role": "derivative",
+    "label": "blowhard-hey-taxi-1990-2-520x522a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-59167a41e8c68f32",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-blow-fast-last-blow-2021--59167a41e8.sqip",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-blow-fast-last-blow-2021.sqip"
+    ],
+    "sha256": "59167a41e8c68f328992b77b187cc0dc16ed55e29a2a5c16f205abab5832fe26",
+    "bytes": 1540,
+    "dimensions": null,
+    "role": "derivative",
+    "label": "blowhard-blow-fast-last-blow-2021",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "non-image; not image validated"
+  },
+  {
+    "asset_id": "RW-591847eeaa0bf64a",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-the-toxic-swing-2009--591847eeaa.sqip",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-the-toxic-swing-2009.sqip"
+    ],
+    "sha256": "591847eeaa0bf64a83c6d2d022d3e86d23dc689f095e3ba76b23f9cabafc7e0b",
+    "bytes": 1648,
+    "dimensions": null,
+    "role": "derivative",
+    "label": "blowhard-the-toxic-swing-2009",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "non-image; not image validated"
+  },
+  {
+    "asset_id": "RW-597b2d7d9895034b",
+    "path": "media/rollo-library/music/blowhard/blowhard-hornbag-1996--597b2d7d98.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-hornbag-1996.jpg"
+    ],
+    "sha256": "597b2d7d9895034bbd00ae1babcced41cf21c25df31c0f6f345a051c290b6431",
+    "bytes": 103495,
+    "dimensions": [
+      700,
+      700
+    ],
+    "role": "source-file",
+    "label": "blowhard-hornbag-1996",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [
+      "/rollo-archive/discography/"
+    ],
+    "retrieval_title": "blowhard hornbag 1996",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Blue and orange cover with cartoon figures and purple Blowhard lettering.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Blue and orange cover with cartoon figures and purple Blowhard lettering.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-5a942f87744f95f8",
+    "path": "media/rollo-library/music/badronald/badronald-river-pirates-1989--5a942f8774.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/badronald-river-pirates-1989.jpg"
+    ],
+    "sha256": "5a942f87744f95f89bc473db7eccc35ffbd52cef43987febbfb160ce94717b21",
+    "bytes": 565339,
+    "dimensions": [
+      1187,
+      1200
+    ],
+    "role": "source-file",
+    "label": "badronald-river-pirates-1989",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "badronald river pirates 1989",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Collage of drawings and photographs with red and yellow Bad Ronald lettering.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Collage of drawings and photographs with red and yellow Bad Ronald lettering.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-5be4f0b51bd138fb",
+    "path": "media/rollo-library/derivatives/music/chucknee/chucknee-beast-of-yucca-flats-2000-220x220a--5be4f0b51b.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/chucknee-beast-of-yucca-flats-2000_220x220a.jpg"
+    ],
+    "sha256": "5be4f0b51bd138fbb1938271ca2d83dc2ac1743bd46c05a679b31dd76713dd68",
+    "bytes": 17172,
+    "dimensions": [
+      220,
+      220
+    ],
+    "role": "derivative",
+    "label": "chucknee-beast-of-yucca-flats-2000-220x220a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-5cd2d724986f5ef2",
+    "path": "media/rollo-library/music/badronald/badronald-live-4zzz-1989--5cd2d72498.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/badronald-live-4zzz-1989.jpg"
+    ],
+    "sha256": "5cd2d724986f5ef2dace4d7fd03b8751d34c619383ce43f32f7ca5dba484043f",
+    "bytes": 52381,
+    "dimensions": [
+      700,
+      700
+    ],
+    "role": "source-file",
+    "label": "badronald-live-4zzz-1989",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [
+      "/rollo-archive/",
+      "/rollo-archive/biography/"
+    ],
+    "retrieval_title": "badronald live 4zzz 1989",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Red graphic with white and black 4ZZZ 102.1 FM logo.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Red graphic with white and black 4ZZZ 102.1 FM logo.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-5d51a7ca8dbce9f8",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-the-toxic-swing-2009-520x520a--5d51a7ca8d.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-the-toxic-swing-2009_520x520a.jpg"
+    ],
+    "sha256": "5d51a7ca8dbce9f8a2dc1b3e858171190e5110c25c779691ef2d53b1cb8b7833",
+    "bytes": 108198,
+    "dimensions": [
+      520,
+      520
+    ],
+    "role": "derivative",
+    "label": "blowhard-the-toxic-swing-2009-520x520a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-5f0ced53aa4a37e0",
+    "path": "media/rollo-library/music/blowhard/blowhard-hey-taxi-1990-2--5f0ced53aa.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-hey-taxi-1990-2.jpg"
+    ],
+    "sha256": "5f0ced53aa4a37e0b7068e1f733951f24982eed7e3e188b9e5e3905c7c8e7cf9",
+    "bytes": 223055,
+    "dimensions": [
+      597,
+      600
+    ],
+    "role": "source-file",
+    "label": "blowhard-hey-taxi-1990-2",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "blowhard hey taxi 1990 2",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Colourful psychedelic artwork with overlapping faces and patterns.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Colourful psychedelic artwork with overlapping faces and patterns.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-616bcfe4ec241fd0",
+    "path": "media/rollo-library/derivatives/photographs/credited/rollo-2017-credit-tracie-tee--616bcfe4ec.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/Rollo-2017-credit-Tracie-Tee_265x177a.jpg"
+    ],
+    "sha256": "616bcfe4ec241fd05c228761a27299ed0fdcf08dca767b08ef55b7fc8baf989a",
+    "bytes": 10490,
+    "dimensions": [
+      265,
+      177
+    ],
+    "role": "derivative",
+    "label": "rollo-2017-credit-tracie-tee",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-62dd5db00516fb8f",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-hey-taxi-1990-508x512a--62dd5db005.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-hey-taxi-1990_508x512a.jpg"
+    ],
+    "sha256": "62dd5db00516fb8f8de71f3fc8315f1a71640b655fd89fb301fff66d69eed225",
+    "bytes": 128966,
+    "dimensions": [
+      508,
+      512
+    ],
+    "role": "derivative",
+    "label": "blowhard-hey-taxi-1990-508x512a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-632ec750bd06ad9e",
+    "path": "media/rollo-library/derivatives/photographs/credited/rollo-2017-credit-tracie-tee--632ec750bd.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/Rollo-2017-credit-Tracie-Tee_420x280a.jpg"
+    ],
+    "sha256": "632ec750bd06ad9ebb3f5fcdd910219708904f724c1479c4e24bf510af3601ca",
+    "bytes": 29258,
+    "dimensions": [
+      420,
+      280
+    ],
+    "role": "derivative",
+    "label": "rollo-2017-credit-tracie-tee",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-6731e356d1a907c2",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-homemade-hell-1990-508x510a--6731e356d1.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-homemade-hell-1990_508x510a.jpg"
+    ],
+    "sha256": "6731e356d1a907c23dfe8808630202f9b84fee2097224cee2c7fdea95c2c0283",
+    "bytes": 125230,
+    "dimensions": [
+      508,
+      510
+    ],
+    "role": "derivative",
+    "label": "blowhard-homemade-hell-1990-508x510a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-68e5b9c1952ec62a",
+    "path": "media/rollo-library/derivatives/music/iddy-biddy-polka-band/iddy-biddy-polka-band-2005-520x520a--68e5b9c195.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/iddy-biddy-polka-band-2005_520x520a.jpg"
+    ],
+    "sha256": "68e5b9c1952ec62ae3c1f1017f509b079aff3dfb47179cccfb490f58f9a16e0f",
+    "bytes": 103071,
+    "dimensions": [
+      520,
+      520
+    ],
+    "role": "derivative",
+    "label": "iddy-biddy-polka-band-2005-520x520a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-6ad789e36c643588",
+    "path": "media/rollo-library/music/blowhard/blowhard-five-minute-ride-2010--6ad789e36c.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-five-minute-ride-2010.jpg"
+    ],
+    "sha256": "6ad789e36c643588fbf5610ba580921cfc39d4567bf627993651d758e738dc0c",
+    "bytes": 131765,
+    "dimensions": [
+      700,
+      700
+    ],
+    "role": "source-file",
+    "label": "blowhard-five-minute-ride-2010",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [
+      "/rollo-archive/discography/"
+    ],
+    "retrieval_title": "blowhard five minute ride 2010",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Dark illustrated cover with white Blowhard lettering and red ornamental details.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Dark illustrated cover with white Blowhard lettering and red ornamental details.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-6c8bc4ff71269a7b",
+    "path": "media/rollo-library/derivatives/music/badronald/badronald-live-4zzz-1989-360x360a--6c8bc4ff71.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/badronald-live-4zzz-1989_360x360a.jpg"
+    ],
+    "sha256": "6c8bc4ff71269a7be2970e598ca9ddfa8489d8aa924d7999c796fb3364fa0cdd",
+    "bytes": 24852,
+    "dimensions": [
+      360,
+      360
+    ],
+    "role": "derivative",
+    "label": "badronald-live-4zzz-1989-360x360a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-6cc71e0d95377733",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-homemade-hell-1990-220x221a--6cc71e0d95.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-homemade-hell-1990_220x221a.jpg"
+    ],
+    "sha256": "6cc71e0d95377733bbe33f2078dfe2f8e089497eadbd33a3a95c1b77947d2bb9",
+    "bytes": 28168,
+    "dimensions": [
+      220,
+      221
+    ],
+    "role": "derivative",
+    "label": "blowhard-homemade-hell-1990-220x221a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-6d22b43fee533da3",
+    "path": "media/rollo-library/derivatives/photographs/credited/rollo-2017-credit-tracie-tee--6d22b43fee.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollo/Rollo-2017-credit-Tracie-Tee_220x147a.jpg",
+      "media/website_pages/rollo-archive/rollos-world/Rollo-2017-credit-Tracie-Tee_220x147a.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/Rollo-2017-credit-Tracie-Tee_220x147a.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/Rollo-2017-credit-Tracie-Tee_220x147a.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/thank-you-page/Rollo-2017-credit-Tracie-Tee_220x147a.jpg",
+      "media/website_pages/rollo-archive/timeline/Rollo-2017-credit-Tracie-Tee_220x147a.jpg"
+    ],
+    "sha256": "6d22b43fee533da31654581df31d1e38d53061ce87e49dceb0f52d9e4b39639f",
+    "bytes": 11716,
+    "dimensions": [
+      220,
+      147
+    ],
+    "role": "derivative",
+    "label": "rollo-2017-credit-tracie-tee",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-6f02f10ffe282eeb",
+    "path": "media/rollo-library/derivatives/photographs/credited/rollo-2017-credit-tracie-tee--6f02f10ffe.sqip",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/Rollo-2017-credit-Tracie-Tee.sqip"
+    ],
+    "sha256": "6f02f10ffe282eeb5f45e527299e7f85fd894d9511482a1e1d86173bea853952",
+    "bytes": 1935,
+    "dimensions": null,
+    "role": "derivative",
+    "label": "rollo-2017-credit-tracie-tee",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "non-image; not image validated"
+  },
+  {
+    "asset_id": "RW-6fb644a6b7bbf44b",
+    "path": "media/rollo-library/derivatives/music/badronald/badronald-live-4zzz-1989-312x312a--6fb644a6b7.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/badronald-live-4zzz-1989_312x312a.jpg"
+    ],
+    "sha256": "6fb644a6b7bbf44b18d987b95a2771610869b77464a0047b3cf1f98efe7abd5a",
+    "bytes": 19590,
+    "dimensions": [
+      312,
+      312
+    ],
+    "role": "derivative",
+    "label": "badronald-live-4zzz-1989-312x312a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-714d80493d2a3a17",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-five-minute-ride-2010-312x312a--714d80493d.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-five-minute-ride-2010_312x312a.jpg"
+    ],
+    "sha256": "714d80493d2a3a17d053c021c7432295844ae4faa7f360275d1b763b85f2b9b8",
+    "bytes": 48679,
+    "dimensions": [
+      312,
+      312
+    ],
+    "role": "derivative",
+    "label": "blowhard-five-minute-ride-2010-312x312a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-72e9cd8c30509df2",
+    "path": "media/rollo-library/derivatives/photographs/credited/rollo-2017-credit-tracie-tee--72e9cd8c30.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollo/Rollo-2017-credit-Tracie-Tee_599x400a.jpg",
+      "media/website_pages/rollo-archive/rollos-world/Rollo-2017-credit-Tracie-Tee_599x400a.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/Rollo-2017-credit-Tracie-Tee_599x400a.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/Rollo-2017-credit-Tracie-Tee_599x400a.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/thank-you-page/Rollo-2017-credit-Tracie-Tee_599x400a.jpg",
+      "media/website_pages/rollo-archive/timeline/Rollo-2017-credit-Tracie-Tee_599x400a.jpg"
+    ],
+    "sha256": "72e9cd8c30509df260c21d12708da7c8451786da7f054976dad0f6cce773c079",
+    "bytes": 43110,
+    "dimensions": [
+      599,
+      400
+    ],
+    "role": "derivative",
+    "label": "rollo-2017-credit-tracie-tee",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-743eb27ee4b67c3c",
+    "path": "media/rollo-library/derivatives/photographs/unverified/rollo-768x435-203x115a--743eb27ee4.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/rollo-768x435_203x115a.jpg"
+    ],
+    "sha256": "743eb27ee4b67c3c62bb9e552bfc8337b3be2b46ae6c6ed627bec1ec0d07295d",
+    "bytes": 13104,
+    "dimensions": [
+      203,
+      115
+    ],
+    "role": "derivative",
+    "label": "rollo-768x435-203x115a",
+    "classification_basis": "source filename and path",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-76bb6020b7c745d0",
+    "path": "media/rollo-library/derivatives/music/badronald/badronald-live-4zzz-1989-376x398c--76bb6020b7.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/badronald-live-4zzz-1989_376x398c.jpg"
+    ],
+    "sha256": "76bb6020b7c745d0514cd565b6a1c3897e1283abf1da013266957c6c45f73c70",
+    "bytes": 28596,
+    "dimensions": [
+      376,
+      398
+    ],
+    "role": "derivative",
+    "label": "badronald-live-4zzz-1989-376x398c",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-7bdd2228c3650a5c",
+    "path": "media/rollo-library/music/blowhard/blowhard-the-toxic-swing-2009--7bdd2228c3.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-the-toxic-swing-2009.jpg"
+    ],
+    "sha256": "7bdd2228c3650a5c234169f2ee582d0b5a1ded80a89a9f8e61c0c8428f1b48d8",
+    "bytes": 128281,
+    "dimensions": [
+      700,
+      700
+    ],
+    "role": "source-file",
+    "label": "blowhard-the-toxic-swing-2009",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [
+      "/rollo-archive/discography/"
+    ],
+    "retrieval_title": "blowhard the toxic swing 2009",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Colourful cartoon interior scene with orange Blowhard lettering.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Colourful cartoon interior scene with orange Blowhard lettering.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-7ea0406f8cf283fa",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-whos-the-maggot-1998-309x315a--7ea0406f8c.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-whos-the-maggot-1998_309x315a.jpg"
+    ],
+    "sha256": "7ea0406f8cf283faa001d690f6be6679fc342b84a95eaeacb07a26f75dad0acb",
+    "bytes": 29176,
+    "dimensions": [
+      309,
+      315
+    ],
+    "role": "derivative",
+    "label": "blowhard-whos-the-maggot-1998-309x315a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-80a62790b5bb28d8",
+    "path": "media/rollo-library/derivatives/photographs/unverified/rollo-768x435-220x125a--80a62790b5.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/rollo-768x435_220x125a.jpg"
+    ],
+    "sha256": "80a62790b5bb28d8d200ab42312877f531c6b3024190b82a099e6ade1b50a74e",
+    "bytes": 14692,
+    "dimensions": [
+      220,
+      125
+    ],
+    "role": "derivative",
+    "label": "rollo-768x435-220x125a",
+    "classification_basis": "source filename and path",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-80e245a29e48dce6",
+    "path": "media/rollo-library/music/chucknee/chucknee-beast-of-yucca-flats-2000--80e245a29e.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/chucknee-beast-of-yucca-flats-2000.jpg"
+    ],
+    "sha256": "80e245a29e48dce6ea2ad2fc56a492403ecf0ac21bf6bc2eb9206c5c76086bc1",
+    "bytes": 48354,
+    "dimensions": [
+      700,
+      700
+    ],
+    "role": "source-file",
+    "label": "chucknee-beast-of-yucca-flats-2000",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "chucknee beast of yucca flats 2000",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Black and white high-contrast portrait illustration with Chucknee lettering.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Black and white high-contrast portrait illustration with Chucknee lettering.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-83067e30cfb92ea1",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-lets-blow-1990-220x223a--83067e30cf.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-lets-blow-1990_220x223a.jpg"
+    ],
+    "sha256": "83067e30cfb92ea12aed7074babd0b2bf3cb57a3dd1c063f9f498cb34c5dbd20",
+    "bytes": 25903,
+    "dimensions": [
+      220,
+      223
+    ],
+    "role": "derivative",
+    "label": "blowhard-lets-blow-1990-220x223a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-8542a924c2bab011",
+    "path": "media/rollo-library/derivatives/music/iddy-biddy-polka-band/iddy-biddy-polka-band-2005-220x220a--8542a924c2.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/iddy-biddy-polka-band-2005_220x220a.jpg"
+    ],
+    "sha256": "8542a924c2bab0116bcac62391aa8c4849191dfa6f7661ce101af7ca3d1f6362",
+    "bytes": 23112,
+    "dimensions": [
+      220,
+      220
+    ],
+    "role": "derivative",
+    "label": "iddy-biddy-polka-band-2005-220x220a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-85a57289be6d14e8",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-whos-the-maggot-1998-505x514a--85a57289be.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-whos-the-maggot-1998_505x514a.jpg"
+    ],
+    "sha256": "85a57289be6d14e831dee4a7d28026f79973064caf45001132da00527a9fb2d1",
+    "bytes": 62516,
+    "dimensions": [
+      505,
+      514
+    ],
+    "role": "derivative",
+    "label": "blowhard-whos-the-maggot-1998-505x514a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-869da71cb19f31f5",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-five-minute-ride-2010-510x510a--869da71cb1.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-five-minute-ride-2010_510x510a.jpg"
+    ],
+    "sha256": "869da71cb19f31f538d6dc1e58d3094eeb1d3b0a5cece72d5ea064a3e3cbaf46",
+    "bytes": 108572,
+    "dimensions": [
+      510,
+      510
+    ],
+    "role": "derivative",
+    "label": "blowhard-five-minute-ride-2010-510x510a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-86b805f38e9b045d",
+    "path": "media/rollo-library/derivatives/photographs/credited/rollo-2017-credit-tracie-tee--86b805f38e.sqip",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollo/Rollo-2017-credit-Tracie-Tee.sqip",
+      "media/website_pages/rollo-archive/submit-a-tribute/Rollo-2017-credit-Tracie-Tee.sqip",
+      "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/Rollo-2017-credit-Tracie-Tee.sqip",
+      "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/thank-you-page/Rollo-2017-credit-Tracie-Tee.sqip",
+      "media/website_pages/rollo-archive/timeline/Rollo-2017-credit-Tracie-Tee.sqip"
+    ],
+    "sha256": "86b805f38e9b045d98fdf7041cadf6fcf83a55e63b007c26fefb90bbec2962c0",
+    "bytes": 1692,
+    "dimensions": null,
+    "role": "derivative",
+    "label": "rollo-2017-credit-tracie-tee",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "non-image; not image validated"
+  },
+  {
+    "asset_id": "RW-8764e13ee01f1005",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-hey-taxi-1990-311x314a--8764e13ee0.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-hey-taxi-1990_311x314a.jpg"
+    ],
+    "sha256": "8764e13ee01f10058b32325e005472c39058977e29c03716e96f2211b9b7dba0",
+    "bytes": 58051,
+    "dimensions": [
+      311,
+      314
+    ],
+    "role": "derivative",
+    "label": "blowhard-hey-taxi-1990-311x314a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-8a1c417a2c461144",
+    "path": "media/rollo-library/derivatives/music/fred-band/fred-band-country-rockers-1991-260x260a--8a1c417a2c.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/fred-band-country-rockers-1991_260x260a.jpg"
+    ],
+    "sha256": "8a1c417a2c4611443e84aae81fa3a4edf0c117abb77809cd0062e8dcec9b3aa8",
+    "bytes": 43970,
+    "dimensions": [
+      260,
+      260
+    ],
+    "role": "derivative",
+    "label": "fred-band-country-rockers-1991-260x260a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-8b0b2b10406518ce",
+    "path": "media/rollo-library/derivatives/photographs/credited/rollo-2017-credit-tracie-tee--8b0b2b1040.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/Rollo-2017-credit-Tracie-Tee_187x125a.jpg"
+    ],
+    "sha256": "8b0b2b10406518cec1499c227974c6dbd1238eff44377202948bc390968c2a21",
+    "bytes": 9136,
+    "dimensions": [
+      187,
+      125
+    ],
+    "role": "derivative",
+    "label": "rollo-2017-credit-tracie-tee",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-8b4293503bc8928e",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-lets-blow-1990-520x528a--8b4293503b.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-lets-blow-1990_520x528a.jpg"
+    ],
+    "sha256": "8b4293503bc8928e20e3063d588dc7c0206dc80d416f5ec5d1d5675c3a937fc5",
+    "bytes": 106232,
+    "dimensions": [
+      520,
+      528
+    ],
+    "role": "derivative",
+    "label": "blowhard-lets-blow-1990-520x528a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-8d5ff002f4ea6eb3",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-whos-the-maggot-1998-260x265a--8d5ff002f4.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-whos-the-maggot-1998_260x265a.jpg"
+    ],
+    "sha256": "8d5ff002f4ea6eb3050c6b5b2936c24903e45ff148635c810233a794f1d63fd6",
+    "bytes": 22582,
+    "dimensions": [
+      260,
+      265
+    ],
+    "role": "derivative",
+    "label": "blowhard-whos-the-maggot-1998-260x265a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-935e8dd8f53c54cf",
+    "path": "media/rollo-library/derivatives/photographs/unverified/rollo-768x435-636x360a--935e8dd8f5.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/rollo-768x435_636x360a.jpg"
+    ],
+    "sha256": "935e8dd8f53c54cfa2711769832d31c8e0d2b9e9074052ed155efda1b363853a",
+    "bytes": 68722,
+    "dimensions": [
+      636,
+      360
+    ],
+    "role": "derivative",
+    "label": "rollo-768x435-636x360a",
+    "classification_basis": "source filename and path",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-9513986d796d5804",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-all-the-kings-horses-2023-312x312a--9513986d79.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-all-the-kings-horses-2023_312x312a.jpg"
+    ],
+    "sha256": "9513986d796d58047a9adc43c7d0c063a439c085aa65bb9d65d50c61793b2688",
+    "bytes": 37740,
+    "dimensions": [
+      312,
+      312
+    ],
+    "role": "derivative",
+    "label": "blowhard-all-the-kings-horses-2023-312x312a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-95c51ac9062829f0",
+    "path": "media/rollo-library/derivatives/photographs/unverified/rollo-768x435-520x294a--95c51ac906.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/rollo-768x435_520x294a.jpg"
+    ],
+    "sha256": "95c51ac9062829f03146c9dcaa30f97e122c58e847207e39b8b42bcb61937e4b",
+    "bytes": 51785,
+    "dimensions": [
+      520,
+      294
+    ],
+    "role": "derivative",
+    "label": "rollo-768x435-520x294a",
+    "classification_basis": "source filename and path",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-9911eb1e58cfb66f",
+    "path": "media/rollo-library/derivatives/music/badronald/badronald-live-4zzz-1989-520x520a--9911eb1e58.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/badronald-live-4zzz-1989_520x520a.jpg"
+    ],
+    "sha256": "9911eb1e58cfb66fd6210944d7693695bba09b4e3dd981590005e0f071d2349a",
+    "bytes": 43763,
+    "dimensions": [
+      520,
+      520
+    ],
+    "role": "derivative",
+    "label": "badronald-live-4zzz-1989-520x520a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-9ad039ea2e9bfeea",
+    "path": "media/rollo-library/music/blowhard/blowhard-hey-taxi-1990--9ad039ea2e.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-hey-taxi-1990.jpg"
+    ],
+    "sha256": "9ad039ea2e9bfeea89b61856a3965ac71bea7fb2d44e1774247e8bca81e5f34d",
+    "bytes": 230137,
+    "dimensions": [
+      595,
+      600
+    ],
+    "role": "source-file",
+    "label": "blowhard-hey-taxi-1990",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [
+      "/rollo-archive/discography/"
+    ],
+    "retrieval_title": "blowhard hey taxi 1990",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Yellow and red Blowhard Hey Taxi cover with a dense cartoon street scene.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Yellow and red Blowhard Hey Taxi cover with a dense cartoon street scene.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-9d7f99ed963a4d88",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-homemade-hell-1990-260x261a--9d7f99ed96.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-homemade-hell-1990_260x261a.jpg"
+    ],
+    "sha256": "9d7f99ed963a4d889d5b305e0013aa2ad840fc04c760a44893c57d40b103b8ef",
+    "bytes": 38065,
+    "dimensions": [
+      260,
+      261
+    ],
+    "role": "derivative",
+    "label": "blowhard-homemade-hell-1990-260x261a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-9ec128221ccc802c",
+    "path": "media/rollo-library/website-resources/rollo-tributes/rollo-downloads--9ec128221c.html",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollo-tributes/rollo-downloads.html"
+    ],
+    "sha256": "9ec128221ccc802cdc04d00e2eb3417de680b87ae2214e0657d40315349fb06b",
+    "bytes": 15681,
+    "dimensions": null,
+    "role": "source-file",
+    "label": "rollo-downloads",
+    "classification_basis": "source filename and path",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "rollo downloads",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "",
+    "visual_review_status": "non-image or unreadable image",
+    "suggested_alt_text": "",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "non-image; not image validated"
+  },
+  {
+    "asset_id": "RW-9f370836845c1bf5",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-five-minute-ride-2010-260x260a--9f37083684.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-five-minute-ride-2010_260x260a.jpg"
+    ],
+    "sha256": "9f370836845c1bf5d8326026ded56d4bda680952e7c095b953fce4aa64df91eb",
+    "bytes": 36502,
+    "dimensions": [
+      260,
+      260
+    ],
+    "role": "derivative",
+    "label": "blowhard-five-minute-ride-2010-260x260a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-a0354de08cb6cd88",
+    "path": "media/rollo-library/derivatives/photographs/credited/rollo-2017-credit-tracie-tee--a0354de08c.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollo/Rollo-2017-credit-Tracie-Tee_382x255a.jpg"
+    ],
+    "sha256": "a0354de08cb6cd8865b698aeec062d2bbee4399051bee5f9d34a6cbbb7795dba",
+    "bytes": 25324,
+    "dimensions": [
+      382,
+      255
+    ],
+    "role": "derivative",
+    "label": "rollo-2017-credit-tracie-tee",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-a03784d3191d782d",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-all-the-kings-horses-2023-624x624a--a03784d319.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-all-the-kings-horses-2023_624x624a.jpg"
+    ],
+    "sha256": "a03784d3191d782db7f51573903e3bbebbfb2332faa69864a1bf775156458dc4",
+    "bytes": 107694,
+    "dimensions": [
+      624,
+      624
+    ],
+    "role": "derivative",
+    "label": "blowhard-all-the-kings-horses-2023-624x624a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-a17afa44800e0d39",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-five-minute-ride-2010--a17afa4480.sqip",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-five-minute-ride-2010.sqip"
+    ],
+    "sha256": "a17afa44800e0d39245a890f32dc3a5f8da428f01ee98d9832204f97f73140db",
+    "bytes": 1827,
+    "dimensions": null,
+    "role": "derivative",
+    "label": "blowhard-five-minute-ride-2010",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "non-image; not image validated"
+  },
+  {
+    "asset_id": "RW-a3b37c96cb9c91e6",
+    "path": "media/rollo-library/derivatives/music/iddy-biddy-polka-band/iddy-biddy-polka-band-2005-260x260a--a3b37c96cb.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/iddy-biddy-polka-band-2005_260x260a.jpg"
+    ],
+    "sha256": "a3b37c96cb9c91e623e01a5cfdc23e4ee6e9f4ce601ea52568edec4eced8f2c6",
+    "bytes": 30838,
+    "dimensions": [
+      260,
+      260
+    ],
+    "role": "derivative",
+    "label": "iddy-biddy-polka-band-2005-260x260a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-a5842896390d9a5e",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-hornbag-1996-640x640a--a584289639.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-hornbag-1996_640x640a.jpg"
+    ],
+    "sha256": "a5842896390d9a5e88086c897ebb1d8dd16b200bfff8bd0d8222d3e4b3ba75ad",
+    "bytes": 113638,
+    "dimensions": [
+      640,
+      640
+    ],
+    "role": "derivative",
+    "label": "blowhard-hornbag-1996-640x640a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-a680027881cd7750",
+    "path": "media/rollo-library/derivatives/music/badronald/badronald-working-your-life-away-1988-520x520a--a680027881.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/badronald-working-your-life-away-1988_520x520a.jpg"
+    ],
+    "sha256": "a680027881cd7750a98bbe3d96bcc93dcf0c679592b333d955a431821c490f33",
+    "bytes": 52188,
+    "dimensions": [
+      520,
+      520
+    ],
+    "role": "derivative",
+    "label": "badronald-working-your-life-away-1988-520x520a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-a8701f0d9c869306",
+    "path": "media/rollo-library/music/blowhard/blowhard-homemade-hell-1990--a8701f0d9c.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-homemade-hell-1990.jpg"
+    ],
+    "sha256": "a8701f0d9c869306b91d538d99fbc7e2be099610f3b6f43078f684e5fb0a0b74",
+    "bytes": 196367,
+    "dimensions": [
+      598,
+      600
+    ],
+    "role": "source-file",
+    "label": "blowhard-homemade-hell-1990",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [
+      "/rollo-archive/discography/"
+    ],
+    "retrieval_title": "blowhard homemade hell 1990",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Pink and green illustrated cover with a cartoon figure and city buildings.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Pink and green illustrated cover with a cartoon figure and city buildings.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-ab25b519bb8a4650",
+    "path": "media/rollo-library/derivatives/photographs/unverified/rollo-768x435-308x174a--ab25b519bb.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/rollo-768x435_308x174a.jpg"
+    ],
+    "sha256": "ab25b519bb8a4650395102650db11b000696450fdf7aa135e301ca87b45c7715",
+    "bytes": 24248,
+    "dimensions": [
+      308,
+      174
+    ],
+    "role": "derivative",
+    "label": "rollo-768x435-308x174a",
+    "classification_basis": "source filename and path",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-ab4b0ac2324785dc",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-lets-blow-1990-84x85a--ab4b0ac232.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-lets-blow-1990_84x85a.jpg"
+    ],
+    "sha256": "ab4b0ac2324785dc98871e816ad1c95b8a4d92872985f1162484fd1b3629101f",
+    "bytes": 5216,
+    "dimensions": [
+      84,
+      85
+    ],
+    "role": "derivative",
+    "label": "blowhard-lets-blow-1990-84x85a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-ae9884fe06c197ea",
+    "path": "media/rollo-library/derivatives/music/badronald/badronald-river-pirates-1989-260x263a--ae9884fe06.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/badronald-river-pirates-1989_260x263a.jpg"
+    ],
+    "sha256": "ae9884fe06c197eaad45a878e91895b03979496f64fa207e0c6cc04809cf6938",
+    "bytes": 43630,
+    "dimensions": [
+      260,
+      263
+    ],
+    "role": "derivative",
+    "label": "badronald-river-pirates-1989-260x263a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-aeb47583fd2ead58",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-whos-the-maggot-1998-640x652a--aeb47583fd.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-whos-the-maggot-1998_640x652a.jpg"
+    ],
+    "sha256": "aeb47583fd2ead58f3ec94e88ef84b6b4358184ad57f000ccbf573bcca4db93b",
+    "bytes": 92292,
+    "dimensions": [
+      640,
+      652
+    ],
+    "role": "derivative",
+    "label": "blowhard-whos-the-maggot-1998-640x652a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-aeec19de69312a72",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-the-toxic-swing-2009-260x260a--aeec19de69.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-the-toxic-swing-2009_260x260a.jpg"
+    ],
+    "sha256": "aeec19de69312a72ab6f6d62ac4a8b3ccb3872f4cb9f5c3ce2bdbbdb4e646e66",
+    "bytes": 37767,
+    "dimensions": [
+      260,
+      260
+    ],
+    "role": "derivative",
+    "label": "blowhard-the-toxic-swing-2009-260x260a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-b05f65cb3416fe8c",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-homemade-hell-1990-2-520x514a--b05f65cb34.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-homemade-hell-1990-2_520x514a.jpg"
+    ],
+    "sha256": "b05f65cb3416fe8c3d5f6da74ed445528d16e113c07deb357a45ecd65b79392d",
+    "bytes": 149613,
+    "dimensions": [
+      520,
+      514
+    ],
+    "role": "derivative",
+    "label": "blowhard-homemade-hell-1990-2-520x514a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-b336163c46301e7e",
+    "path": "media/rollo-library/derivatives/photographs/credited/rollo-2017-credit-tracie-tee--b336163c46.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollo/Rollo-2017-credit-Tracie-Tee_103x69a.jpg",
+      "media/website_pages/rollo-archive/rollos-world/Rollo-2017-credit-Tracie-Tee_103x69a.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/Rollo-2017-credit-Tracie-Tee_103x69a.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/Rollo-2017-credit-Tracie-Tee_103x69a.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/thank-you-page/Rollo-2017-credit-Tracie-Tee_103x69a.jpg",
+      "media/website_pages/rollo-archive/timeline/Rollo-2017-credit-Tracie-Tee_103x69a.jpg"
+    ],
+    "sha256": "b336163c46301e7e297ae6f756d8ac1792c1a42c51dd95c20a8ea3c52dad1c9a",
+    "bytes": 3982,
+    "dimensions": [
+      103,
+      69
+    ],
+    "role": "derivative",
+    "label": "rollo-2017-credit-tracie-tee",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-b3a8953887d3cbaf",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-all-the-kings-horses-2023-220x220a--b3a8953887.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-all-the-kings-horses-2023_220x220a.jpg"
+    ],
+    "sha256": "b3a8953887d3cbaf41b92f5805994874a64f0d9cb86c71337c6236f2a6ca6d63",
+    "bytes": 21966,
+    "dimensions": [
+      220,
+      220
+    ],
+    "role": "derivative",
+    "label": "blowhard-all-the-kings-horses-2023-220x220a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-b3f74466931727f4",
+    "path": "media/rollo-library/derivatives/photographs/credited/rollo-2017-credit-tracie-tee--b3f7446693.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollo/Rollo-2017-credit-Tracie-Tee_260x173a.jpg",
+      "media/website_pages/rollo-archive/rollos-world/Rollo-2017-credit-Tracie-Tee_260x173a.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/Rollo-2017-credit-Tracie-Tee_260x173a.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/Rollo-2017-credit-Tracie-Tee_260x173a.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/thank-you-page/Rollo-2017-credit-Tracie-Tee_260x173a.jpg",
+      "media/website_pages/rollo-archive/timeline/Rollo-2017-credit-Tracie-Tee_260x173a.jpg"
+    ],
+    "sha256": "b3f74466931727f4939faefc1944f8cf3a90e5d2776df01e4395ffb8978e541f",
+    "bytes": 14653,
+    "dimensions": [
+      260,
+      173
+    ],
+    "role": "derivative",
+    "label": "rollo-2017-credit-tracie-tee",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-b549c42e71d45d5f",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-lets-blow-1990-310x315a--b549c42e71.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-lets-blow-1990_310x315a.jpg"
+    ],
+    "sha256": "b549c42e71d45d5f06f2b6fbf8cd321a889b0cd641f85befc344d0c14f2b8cbf",
+    "bytes": 46430,
+    "dimensions": [
+      310,
+      315
+    ],
+    "role": "derivative",
+    "label": "blowhard-lets-blow-1990-310x315a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-b5d990495d0da67b",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-whos-the-maggot-1998--b5d990495d.sqip",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-whos-the-maggot-1998.sqip"
+    ],
+    "sha256": "b5d990495d0da67bb5b36bf4b0739438c9546a2385020b492b66fa3509043d6a",
+    "bytes": 1793,
+    "dimensions": null,
+    "role": "derivative",
+    "label": "blowhard-whos-the-maggot-1998",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "non-image; not image validated"
+  },
+  {
+    "asset_id": "RW-b6eac1789eaf2a89",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-homemade-hell-1990--b6eac1789e.sqip",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-homemade-hell-1990.sqip"
+    ],
+    "sha256": "b6eac1789eaf2a89c7f5cb17ff77940cdd0803ad919f9e101f799fba166a198f",
+    "bytes": 1626,
+    "dimensions": null,
+    "role": "derivative",
+    "label": "blowhard-homemade-hell-1990",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "non-image; not image validated"
+  },
+  {
+    "asset_id": "RW-b712f6117e5d3226",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-hornbag-1996-520x520a--b712f6117e.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-hornbag-1996_520x520a.jpg"
+    ],
+    "sha256": "b712f6117e5d3226cf77f55fddab0735e41fdbc1ffdf6ce273b66ded83fc6e4d",
+    "bytes": 81758,
+    "dimensions": [
+      520,
+      520
+    ],
+    "role": "derivative",
+    "label": "blowhard-hornbag-1996-520x520a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-b7f17fbeb55dd8c6",
+    "path": "media/rollo-library/derivatives/photographs/credited/rollo-2017-credit-tracie-tee--b7f17fbeb5.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/Rollo-2017-credit-Tracie-Tee_382x255a.jpg"
+    ],
+    "sha256": "b7f17fbeb55dd8c601038dc880bb3ec2418c27338a64258a0c1ec830d3128379",
+    "bytes": 17121,
+    "dimensions": [
+      382,
+      255
+    ],
+    "role": "derivative",
+    "label": "rollo-2017-credit-tracie-tee",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-ba03de96e2aa52b0",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-snag-1993-260x260a--ba03de96e2.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-snag-1993_260x260a.jpg"
+    ],
+    "sha256": "ba03de96e2aa52b0f60820cc20fa382a12d667beec5df11f0381488491d8b549",
+    "bytes": 24944,
+    "dimensions": [
+      260,
+      260
+    ],
+    "role": "derivative",
+    "label": "blowhard-snag-1993-260x260a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-ba96cfe63c1ed460",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-if-you-dont-blow-2018-220x220a--ba96cfe63c.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-if-you-dont-blow-2018_220x220a.jpg"
+    ],
+    "sha256": "ba96cfe63c1ed460b336c796c237af62db4fce76505e8eccd7ffd4a04ffa09d0",
+    "bytes": 19815,
+    "dimensions": [
+      220,
+      220
+    ],
+    "role": "derivative",
+    "label": "blowhard-if-you-dont-blow-2018-220x220a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-ba984eaaa6a6e435",
+    "path": "media/rollo-library/derivatives/music/chucknee/chucknee-beast-of-yucca-flats-2000-260x260a--ba984eaaa6.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/chucknee-beast-of-yucca-flats-2000_260x260a.jpg"
+    ],
+    "sha256": "ba984eaaa6a6e4353ddbd95bc91822e5fce4a9864f59d346a16979ece6df6d39",
+    "bytes": 21541,
+    "dimensions": [
+      260,
+      260
+    ],
+    "role": "derivative",
+    "label": "chucknee-beast-of-yucca-flats-2000-260x260a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-bbc0db59105c84b2",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-lets-blow-1990-520x520c--bbc0db5910.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-lets-blow-1990_520x520c.jpg"
+    ],
+    "sha256": "bbc0db59105c84b228820b5c31d3d740909512c687969b74285d59909102c191",
+    "bytes": 105111,
+    "dimensions": [
+      520,
+      520
+    ],
+    "role": "derivative",
+    "label": "blowhard-lets-blow-1990-520x520c",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-bc32bb75063c6c14",
+    "path": "media/rollo-library/derivatives/music/badronald/badronald-live-4zzz-1989-188x199c--bc32bb7506.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/badronald-live-4zzz-1989_188x199c.jpg"
+    ],
+    "sha256": "bc32bb75063c6c14f609e9096c63b2a96566e65abf32a8b6367f0abc3a695282",
+    "bytes": 9728,
+    "dimensions": [
+      188,
+      199
+    ],
+    "role": "derivative",
+    "label": "badronald-live-4zzz-1989-188x199c",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-bc6ea4ecf2becf08",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-five-minute-ride-2010-520x520a--bc6ea4ecf2.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-five-minute-ride-2010_520x520a.jpg"
+    ],
+    "sha256": "bc6ea4ecf2becf086adc4087a57752e960b2bb5146ee069ffe3ef62148c5cc41",
+    "bytes": 111602,
+    "dimensions": [
+      520,
+      520
+    ],
+    "role": "derivative",
+    "label": "blowhard-five-minute-ride-2010-520x520a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-bc8e63271d2f07e8",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-hey-taxi-1990--bc8e63271d.sqip",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-hey-taxi-1990.sqip"
+    ],
+    "sha256": "bc8e63271d2f07e83fa2262ee4abc20b227101dd24125f411770fdd7ea8624cf",
+    "bytes": 1484,
+    "dimensions": null,
+    "role": "derivative",
+    "label": "blowhard-hey-taxi-1990",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "non-image; not image validated"
+  },
+  {
+    "asset_id": "RW-be34051a2070cdf6",
+    "path": "media/rollo-library/music/blowhard/blowhard-if-you-dont-blow-2018--be34051a20.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-if-you-dont-blow-2018.jpg"
+    ],
+    "sha256": "be34051a2070cdf6f4997ba019899dc540a6b925b75ced3ee3b8b31afb5d8a24",
+    "bytes": 110081,
+    "dimensions": [
+      700,
+      700
+    ],
+    "role": "source-file",
+    "label": "blowhard-if-you-dont-blow-2018",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [
+      "/rollo-archive/discography/"
+    ],
+    "retrieval_title": "blowhard if you dont blow 2018",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Dark textured cover with orange curved detail and white Blowhard lettering.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Dark textured cover with orange curved detail and white Blowhard lettering.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-bece926ebfc8e16e",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-the-toxic-swing-2009-312x312a--bece926ebf.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-the-toxic-swing-2009_312x312a.jpg"
+    ],
+    "sha256": "bece926ebfc8e16e4f9a37ee28ed043668214b8b8a4b79a12fd323ed8289296c",
+    "bytes": 49777,
+    "dimensions": [
+      312,
+      312
+    ],
+    "role": "derivative",
+    "label": "blowhard-the-toxic-swing-2009-312x312a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-bf85e5d3c0653df8",
+    "path": "media/rollo-library/music/blowhard/blowhard-blow-fast-last-blow-2021--bf85e5d3c0.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-blow-fast-last-blow-2021.jpg"
+    ],
+    "sha256": "bf85e5d3c0653df88167774adc9927a9709c3011d0438d8d57b487633e517519",
+    "bytes": 153904,
+    "dimensions": [
+      700,
+      700
+    ],
+    "role": "source-file",
+    "label": "blowhard-blow-fast-last-blow-2021",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [
+      "/rollo-archive/discography/"
+    ],
+    "retrieval_title": "blowhard blow fast last blow 2021",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Bright illustrated cover with a seated figure and yellow Blowhard lettering.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Bright illustrated cover with a seated figure and yellow Blowhard lettering.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-c0216a0a6333e262",
+    "path": "media/rollo-library/derivatives/photographs/unverified/rollo-768x435--c0216a0a63.sqip",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/rollo-768x435.sqip"
+    ],
+    "sha256": "c0216a0a6333e262ca2b5cc69accad246d9eb0710dbf86c0902cae85ae30baa4",
+    "bytes": 1631,
+    "dimensions": null,
+    "role": "derivative",
+    "label": "rollo-768x435",
+    "classification_basis": "source filename and path",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "non-image; not image validated"
+  },
+  {
+    "asset_id": "RW-c4b7022c23b360f2",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-hornbag-1996-260x260a--c4b7022c23.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-hornbag-1996_260x260a.jpg"
+    ],
+    "sha256": "c4b7022c23b360f2330976561ed4782d31ef4fc8f163bf6b983cef5b86cec95c",
+    "bytes": 27143,
+    "dimensions": [
+      260,
+      260
+    ],
+    "role": "derivative",
+    "label": "blowhard-hornbag-1996-260x260a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-ca3482f68e51777b",
+    "path": "media/rollo-library/derivatives/music/badronald/badronald-live-4zzz-1989-440x440a--ca3482f68e.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/badronald-live-4zzz-1989_440x440a.jpg"
+    ],
+    "sha256": "ca3482f68e51777bfb27f0bd0083af7970ae4a5ae1b4d591ebba2cd26ba7f1f7",
+    "bytes": 33411,
+    "dimensions": [
+      440,
+      440
+    ],
+    "role": "derivative",
+    "label": "badronald-live-4zzz-1989-440x440a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-ca836e3bf1a3bc9c",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-hornbag-1996--ca836e3bf1.sqip",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-hornbag-1996.sqip"
+    ],
+    "sha256": "ca836e3bf1a3bc9cd6ddfebeb61b4101192b312993170a83b7b2fa13bcdda6dd",
+    "bytes": 1632,
+    "dimensions": null,
+    "role": "derivative",
+    "label": "blowhard-hornbag-1996",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "non-image; not image validated"
+  },
+  {
+    "asset_id": "RW-cad87126cd6866c0",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-hey-taxi-1990-594x600a--cad87126cd.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-hey-taxi-1990_594x600a.jpg"
+    ],
+    "sha256": "cad87126cd6866c0fba3662ed27fd4ca5a97e874b926e8937059c2eb3d3e1501",
+    "bytes": 173304,
+    "dimensions": [
+      594,
+      600
+    ],
+    "role": "derivative",
+    "label": "blowhard-hey-taxi-1990-594x600a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-cb3ae79b62488953",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-lets-blow-1990-260x260c--cb3ae79b62.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-lets-blow-1990_260x260c.jpg"
+    ],
+    "sha256": "cb3ae79b624889530949c13bbc563514c3b788242b859f7e184e80fcc54aa58d",
+    "bytes": 34209,
+    "dimensions": [
+      260,
+      260
+    ],
+    "role": "derivative",
+    "label": "blowhard-lets-blow-1990-260x260c",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-cc0bb8d9a9489928",
+    "path": "media/rollo-library/website-resources/rollo-tributes/readme--cc0bb8d9a9.md",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollo-tributes/README.md"
+    ],
+    "sha256": "cc0bb8d9a9489928ccba01b5a7b00c5e8897a68d23464d44f7c027b72ef47eba",
+    "bytes": 14975,
+    "dimensions": null,
+    "role": "source-file",
+    "label": "readme",
+    "classification_basis": "source filename and path",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "readme",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "",
+    "visual_review_status": "non-image or unreadable image",
+    "suggested_alt_text": "",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "non-image; not image validated"
+  },
+  {
+    "asset_id": "RW-cd01f8939602881d",
+    "path": "media/rollo-library/website-resources/rollo-tributes/download-rollo-tributes--cd01f89396.html",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollo-tributes/download_rollo_tributes.html"
+    ],
+    "sha256": "cd01f8939602881d1e219c8e83dd297720f50a7386eefdc549c2c65b010ae575",
+    "bytes": 8552,
+    "dimensions": null,
+    "role": "source-file",
+    "label": "download-rollo-tributes",
+    "classification_basis": "source filename and path",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "download rollo tributes",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "",
+    "visual_review_status": "non-image or unreadable image",
+    "suggested_alt_text": "",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "non-image; not image validated"
+  },
+  {
+    "asset_id": "RW-ce3c2c5caf41cb9c",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-the-toxic-swing-2009-510x510a--ce3c2c5caf.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-the-toxic-swing-2009_510x510a.jpg"
+    ],
+    "sha256": "ce3c2c5caf41cb9c6f48efb4ccdcd924a6f37eee543d7e3f218f48b7767fb7f0",
+    "bytes": 105091,
+    "dimensions": [
+      510,
+      510
+    ],
+    "role": "derivative",
+    "label": "blowhard-the-toxic-swing-2009-510x510a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-ceec78e4362f002e",
+    "path": "media/rollo-library/derivatives/photographs/unverified/rollo-768x435-170x96a--ceec78e436.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/rollo-768x435_170x96a.jpg"
+    ],
+    "sha256": "ceec78e4362f002eae9e756e3199b9c416099a5f47e86ec7c021ffe4fcc07f63",
+    "bytes": 9656,
+    "dimensions": [
+      170,
+      96
+    ],
+    "role": "derivative",
+    "label": "rollo-768x435-170x96a",
+    "classification_basis": "source filename and path",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-d3365921588cbd0b",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-whos-the-maggot-1998-1179x1199a--d336592158.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-whos-the-maggot-1998_1179x1199a.jpg"
+    ],
+    "sha256": "d3365921588cbd0b48742cf6313a3ca5ecc536512c267d343848c0bb09f33c7e",
+    "bytes": 266362,
+    "dimensions": [
+      1179,
+      1199
+    ],
+    "role": "derivative",
+    "label": "blowhard-whos-the-maggot-1998-1179x1199a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-d641e042e872c2e5",
+    "path": "media/rollo-library/derivatives/music/badronald/badronald-river-pirates-1989-220x222a--d641e042e8.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/badronald-river-pirates-1989_220x222a.jpg"
+    ],
+    "sha256": "d641e042e872c2e528f4a9a03a2752e9a4ddd281fd0a9c1a33013a419756123a",
+    "bytes": 32699,
+    "dimensions": [
+      220,
+      222
+    ],
+    "role": "derivative",
+    "label": "badronald-river-pirates-1989-220x222a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-d7817a2ea08e0c6c",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-homemade-hell-1990-312x313a--d7817a2ea0.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-homemade-hell-1990_312x313a.jpg"
+    ],
+    "sha256": "d7817a2ea08e0c6c4f7aa732730341198305684eece8f121e1b831c86da01f5b",
+    "bytes": 52191,
+    "dimensions": [
+      312,
+      313
+    ],
+    "role": "derivative",
+    "label": "blowhard-homemade-hell-1990-312x313a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-d92c48c8e201f7b4",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-snag-1993-520x520a--d92c48c8e2.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-snag-1993_520x520a.jpg"
+    ],
+    "sha256": "d92c48c8e201f7b46276ede9a10c8d18434dce3aadc3117bc515f561e90e841e",
+    "bytes": 73326,
+    "dimensions": [
+      520,
+      520
+    ],
+    "role": "derivative",
+    "label": "blowhard-snag-1993-520x520a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-da3dc08c11954345",
+    "path": "media/rollo-library/music/boogie-monsters/boogie-monsters-1991--da3dc08c11.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/boogie-monsters-1991.jpg"
+    ],
+    "sha256": "da3dc08c11954345821bb3b2af9f7ae4daadd1faf88f35d1c8b07df7dbde04e5",
+    "bytes": 203569,
+    "dimensions": [
+      700,
+      700
+    ],
+    "role": "source-file",
+    "label": "boogie-monsters-1991",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "boogie monsters 1991",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Yellow cover filled with black cartoon drawings and lettering.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Yellow cover filled with black cartoon drawings and lettering.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-db6f085a0a79ab6e",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-hey-taxi-1990-220x222a--db6f085a0a.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-hey-taxi-1990_220x222a.jpg"
+    ],
+    "sha256": "db6f085a0a79ab6ec028ca20dfd114da4aa3bcfa01b7ba70504ddb162c351acb",
+    "bytes": 31732,
+    "dimensions": [
+      220,
+      222
+    ],
+    "role": "derivative",
+    "label": "blowhard-hey-taxi-1990-220x222a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-db7028e61eac852a",
+    "path": "media/rollo-library/music/badronald/badronald-working-your-life-away-1988--db7028e61e.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/badronald-working-your-life-away-1988.jpg"
+    ],
+    "sha256": "db7028e61eac852ae5ec045891ab23c296b509fb358b2c7c49297c13a8612b00",
+    "bytes": 55661,
+    "dimensions": [
+      700,
+      700
+    ],
+    "role": "source-file",
+    "label": "badronald-working-your-life-away-1988",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "badronald working your life away 1988",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Green cover with angular red Bad Ronald lettering.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Green cover with angular red Bad Ronald lettering.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-dde18a7f316bba4a",
+    "path": "media/rollo-library/photographs/unverified/rollo-768x435--dde18a7f31.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/rollo-768x435.jpg"
+    ],
+    "sha256": "dde18a7f316bba4aad52c31f7a5f5391ba7a8852cc3d7967e2caadcc534fb907",
+    "bytes": 57325,
+    "dimensions": [
+      768,
+      435
+    ],
+    "role": "source-file",
+    "label": "rollo-768x435",
+    "classification_basis": "source filename and path",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [
+      "/rollo-archive/rollos-world/"
+    ],
+    "retrieval_title": "rollo 768x435",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Live band photograph showing several performers on a stage under coloured lights.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Live band photograph showing several performers on a stage under coloured lights.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-def9c7fffd456648",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-all-the-kings-horses-2023-510x510a--def9c7fffd.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-all-the-kings-horses-2023_510x510a.jpg"
+    ],
+    "sha256": "def9c7fffd4566481b4ecfe470eeee25601c1cd18a5c229d968702d8cd9ecb9c",
+    "bytes": 80228,
+    "dimensions": [
+      510,
+      510
+    ],
+    "role": "derivative",
+    "label": "blowhard-all-the-kings-horses-2023-510x510a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-e0870c8f2a6e9d58",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-lets-blow-1990-260x264a--e0870c8f2a.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-lets-blow-1990_260x264a.jpg"
+    ],
+    "sha256": "e0870c8f2a6e9d58daa25887f1d367f916a04f7569d1300cda1bcdd503dc7456",
+    "bytes": 34528,
+    "dimensions": [
+      260,
+      264
+    ],
+    "role": "derivative",
+    "label": "blowhard-lets-blow-1990-260x264a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-e0f560cc1e1f390a",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-blow-fast-last-blow-2021-640x640a--e0f560cc1e.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-blow-fast-last-blow-2021_640x640a.jpg"
+    ],
+    "sha256": "e0f560cc1e1f390ac9bafdf4c2fd941cd9b876d30b6c47eed21950098fd83fdf",
+    "bytes": 162972,
+    "dimensions": [
+      640,
+      640
+    ],
+    "role": "derivative",
+    "label": "blowhard-blow-fast-last-blow-2021-640x640a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-e330594afb223389",
+    "path": "media/rollo-library/derivatives/photographs/unverified/rollo-768x435-112x63a--e330594afb.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/rollo-768x435_112x63a.jpg"
+    ],
+    "sha256": "e330594afb223389b4035571f29695edefc7ffeac8777ac5ea881de16eb0f242",
+    "bytes": 4970,
+    "dimensions": [
+      112,
+      63
+    ],
+    "role": "derivative",
+    "label": "rollo-768x435-112x63a",
+    "classification_basis": "source filename and path",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-e342229d841fd0d7",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-snag-1993-220x220a--e342229d84.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-snag-1993_220x220a.jpg"
+    ],
+    "sha256": "e342229d841fd0d7ff90c59be64711af854469f4cbf81541938040fdcaba7b36",
+    "bytes": 19103,
+    "dimensions": [
+      220,
+      220
+    ],
+    "role": "derivative",
+    "label": "blowhard-snag-1993-220x220a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-e3959ef23111c6ce",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-all-the-kings-horses-2023-260x260a--e3959ef231.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-all-the-kings-horses-2023_260x260a.jpg"
+    ],
+    "sha256": "e3959ef23111c6ce9f9506d5dd87c5ab1e52639579e936fa0d2b396ee54cb95d",
+    "bytes": 28498,
+    "dimensions": [
+      260,
+      260
+    ],
+    "role": "derivative",
+    "label": "blowhard-all-the-kings-horses-2023-260x260a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-e3e8c5f93fb9f2fb",
+    "path": "media/rollo-library/music/fred-band/fred-band-country-rockers-1991--e3e8c5f93f.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/fred-band-country-rockers-1991.jpg"
+    ],
+    "sha256": "e3e8c5f93fb9f2fb8f97f27f1249a448ef460b1f1f87593ebb3445dcac0488b2",
+    "bytes": 200867,
+    "dimensions": [
+      700,
+      700
+    ],
+    "role": "source-file",
+    "label": "fred-band-country-rockers-1991",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "fred band country rockers 1991",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Black and white illustrated cover with text reading The Fred Band and Country Rockers And Proud.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Black and white illustrated cover with text reading The Fred Band and Country Rockers And Proud.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-e704a4cd5076077a",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-hornbag-1996-312x312a--e704a4cd50.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-hornbag-1996_312x312a.jpg"
+    ],
+    "sha256": "e704a4cd5076077a461d5ee61ab9d63919628a5d170f05cf852446e7119ed111",
+    "bytes": 36503,
+    "dimensions": [
+      312,
+      312
+    ],
+    "role": "derivative",
+    "label": "blowhard-hornbag-1996-312x312a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-e78835ced8ae973d",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-blow-fast-last-blow-2021-220x220a--e78835ced8.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-blow-fast-last-blow-2021_220x220a.jpg"
+    ],
+    "sha256": "e78835ced8ae973d500c04ba5b1126eb59ce77d31db8a8a01ce2763ac3f974ca",
+    "bytes": 26402,
+    "dimensions": [
+      220,
+      220
+    ],
+    "role": "derivative",
+    "label": "blowhard-blow-fast-last-blow-2021-220x220a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-e803ed7dd5023c0b",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-homemade-hell-1990-2-260x257a--e803ed7dd5.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-homemade-hell-1990-2_260x257a.jpg"
+    ],
+    "sha256": "e803ed7dd5023c0be979acad0c3716f79e1eefc36995c07a9e6f9af713a3f961",
+    "bytes": 41418,
+    "dimensions": [
+      260,
+      257
+    ],
+    "role": "derivative",
+    "label": "blowhard-homemade-hell-1990-2-260x257a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-e8a89a014165dc8d",
+    "path": "media/rollo-library/music/blowhard/blowhard-snag-1993--e8a89a0141.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-snag-1993.jpg"
+    ],
+    "sha256": "e8a89a014165dc8d71caaebb2b2f36db973350ebe607345446af7f80f4668408",
+    "bytes": 83721,
+    "dimensions": [
+      700,
+      700
+    ],
+    "role": "source-file",
+    "label": "blowhard-snag-1993",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "blowhard snag 1993",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "Brown textured artwork with metal chain, padlock and scattered objects.",
+    "visual_review_status": "thumbnail visually inspected",
+    "suggested_alt_text": "Brown textured artwork with metal chain, padlock and scattered objects.",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-e99b5380458679b8",
+    "path": "media/rollo-library/website-resources/rollos-world/rollos-world--e99b538045.html",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/rollos-world.html"
+    ],
+    "sha256": "e99b5380458679b81ca0fe959997ab3acc6593bb53e99ec024c2fc81d90a68ff",
+    "bytes": 23402,
+    "dimensions": null,
+    "role": "source-file",
+    "label": "rollos-world",
+    "classification_basis": "source filename and path",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [
+      "/rollo-archive/rollos-world/"
+    ],
+    "retrieval_title": "rollos world",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "",
+    "visual_review_status": "non-image or unreadable image",
+    "suggested_alt_text": "",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "non-image; not image validated"
+  },
+  {
+    "asset_id": "RW-e9d4f5acbfbcc6fd",
+    "path": "media/rollo-library/derivatives/music/badronald/badronald-live-4zzz-1989--e9d4f5acbf.sqip",
+    "original_paths": [
+      "media/website_pages/rollo-archive/badronald-live-4zzz-1989.sqip"
+    ],
+    "sha256": "e9d4f5acbfbcc6fd33bd7dbc70237b677419f08cca65500237366a2bffc5920d",
+    "bytes": 1348,
+    "dimensions": null,
+    "role": "derivative",
+    "label": "badronald-live-4zzz-1989",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "non-image; not image validated"
+  },
+  {
+    "asset_id": "RW-eaf507bb3397eeaa",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-the-toxic-swing-2009-640x640a--eaf507bb33.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-the-toxic-swing-2009_640x640a.jpg"
+    ],
+    "sha256": "eaf507bb3397eeaa3f9a657bdc9e89f710f3c667144b8721a0d85703f17b65e3",
+    "bytes": 145694,
+    "dimensions": [
+      640,
+      640
+    ],
+    "role": "derivative",
+    "label": "blowhard-the-toxic-swing-2009-640x640a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-ec1160006ae6fd3f",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-lets-blow-1990--ec1160006a.sqip",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-lets-blow-1990.sqip"
+    ],
+    "sha256": "ec1160006ae6fd3fdee6d070303b1177fafe1927c87ba4ae5cca6ee39e492745",
+    "bytes": 1789,
+    "dimensions": null,
+    "role": "derivative",
+    "label": "blowhard-lets-blow-1990",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "non-image; not image validated"
+  },
+  {
+    "asset_id": "RW-ef18126a2fab21c3",
+    "path": "media/rollo-library/press/tonedeaf/rollo-tonedeaf--ef18126a2f.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollo/rollo-tonedeaf.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/rollo-tonedeaf.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/rollo-tonedeaf.jpg",
+      "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/thank-you-page/rollo-tonedeaf.jpg",
+      "media/website_pages/rollo-archive/timeline/rollo-tonedeaf.jpg"
+    ],
+    "sha256": "ef18126a2fab21c36af4606a11956f031ad33aa5859f023ebf75b61d7842bf60",
+    "bytes": 308,
+    "dimensions": null,
+    "role": "source-file",
+    "label": "rollo-tonedeaf",
+    "classification_basis": "source filename and path",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "rollo tonedeaf",
+    "identity_basis": "Existing source filename; not independently authenticated",
+    "visual_description": "",
+    "visual_review_status": "non-image or unreadable image",
+    "suggested_alt_text": "",
+    "credit_evidence": "",
+    "historical_identity_status": "source-labelled, not independently verified",
+    "integrity_status": "invalid image: cannot identify image file <_io.BytesIO object at 0x7f5dbd1e88b0>"
+  },
+  {
+    "asset_id": "RW-ef84fd8e3f114dee",
+    "path": "media/rollo-library/derivatives/music/chucknee/chucknee-beast-of-yucca-flats-2000-520x520a--ef84fd8e3f.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/chucknee-beast-of-yucca-flats-2000_520x520a.jpg"
+    ],
+    "sha256": "ef84fd8e3f114dee5c0d2050a254c92196ba6dcd93a1a9789c4df0aeff7bb8b2",
+    "bytes": 51750,
+    "dimensions": [
+      520,
+      520
+    ],
+    "role": "derivative",
+    "label": "chucknee-beast-of-yucca-flats-2000-520x520a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-f05843990dbed878",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-blowin-off-1993-520x520a--f05843990d.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-blowin-off-1993_520x520a.jpg"
+    ],
+    "sha256": "f05843990dbed87893aa9100a77f0fef2089efc94ee449a0a61a34c6df4a630a",
+    "bytes": 119638,
+    "dimensions": [
+      520,
+      520
+    ],
+    "role": "derivative",
+    "label": "blowhard-blowin-off-1993-520x520a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-f098f2cce79163b1",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-hornbag-1996-510x510a--f098f2cce7.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-hornbag-1996_510x510a.jpg"
+    ],
+    "sha256": "f098f2cce79163b15746ee2a7bfdfe9c76e6ec47cd1e13cc4352eb40bc90895a",
+    "bytes": 79208,
+    "dimensions": [
+      510,
+      510
+    ],
+    "role": "derivative",
+    "label": "blowhard-hornbag-1996-510x510a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-f31fc15c794208c2",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-all-the-kings-horses-2023-640x640a--f31fc15c79.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-all-the-kings-horses-2023_640x640a.jpg"
+    ],
+    "sha256": "f31fc15c794208c245a630dfeea2b5917641e883a14e6827373c28abe092538a",
+    "bytes": 111501,
+    "dimensions": [
+      640,
+      640
+    ],
+    "role": "derivative",
+    "label": "blowhard-all-the-kings-horses-2023-640x640a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-f3c5fef7684e93f6",
+    "path": "media/rollo-library/derivatives/music/badronald/badronald-working-your-life-away-1988-260x260a--f3c5fef768.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/badronald-working-your-life-away-1988_260x260a.jpg"
+    ],
+    "sha256": "f3c5fef7684e93f624bad7edf523c57ccf27ded26c61b3aa2e15a21f12641a15",
+    "bytes": 17143,
+    "dimensions": [
+      260,
+      260
+    ],
+    "role": "derivative",
+    "label": "badronald-working-your-life-away-1988-260x260a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-f51c6990b84eb6b6",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-blow-fast-last-blow-2021-510x510a--f51c6990b8.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-blow-fast-last-blow-2021_510x510a.jpg"
+    ],
+    "sha256": "f51c6990b84eb6b60ec802c1b053d4e40f2641055b61dd36bdfcb59e49e83d9e",
+    "bytes": 112897,
+    "dimensions": [
+      510,
+      510
+    ],
+    "role": "derivative",
+    "label": "blowhard-blow-fast-last-blow-2021-510x510a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-f52f911c552c30d3",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-whos-the-maggot-1998-220x224a--f52f911c55.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-whos-the-maggot-1998_220x224a.jpg"
+    ],
+    "sha256": "f52f911c552c30d3ff1ff1e8728485a061a8f9349f13ce153a3d24d6f94087c8",
+    "bytes": 17351,
+    "dimensions": [
+      220,
+      224
+    ],
+    "role": "derivative",
+    "label": "blowhard-whos-the-maggot-1998-220x224a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-f6dd91da58c20fd7",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-five-minute-ride-2010-640x640a--f6dd91da58.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-five-minute-ride-2010_640x640a.jpg"
+    ],
+    "sha256": "f6dd91da58c20fd7b3491224d44bc54160ef86744aad01d919ad094c0c882767",
+    "bytes": 152750,
+    "dimensions": [
+      640,
+      640
+    ],
+    "role": "derivative",
+    "label": "blowhard-five-minute-ride-2010-640x640a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-f775d372d4257b55",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-if-you-dont-blow-2018-520x520a--f775d372d4.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-if-you-dont-blow-2018_520x520a.jpg"
+    ],
+    "sha256": "f775d372d4257b55afe4e797aa0a8046bdc15548fdb78dd8352c9b137f9bf5a7",
+    "bytes": 88769,
+    "dimensions": [
+      520,
+      520
+    ],
+    "role": "derivative",
+    "label": "blowhard-if-you-dont-blow-2018-520x520a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-f83b5738b7fa0d41",
+    "path": "media/rollo-library/derivatives/music/blowhard/blowhard-blow-fast-last-blow-2021-312x312a--f83b5738b7.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/blowhard-blow-fast-last-blow-2021_312x312a.jpg"
+    ],
+    "sha256": "f83b5738b7fa0d41bbd2df6e9b78c2078421b22f393c556ff3a7c6c8072f5286",
+    "bytes": 48467,
+    "dimensions": [
+      312,
+      312
+    ],
+    "role": "derivative",
+    "label": "blowhard-blow-fast-last-blow-2021-312x312a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-f89f2cdf92763135",
+    "path": "media/rollo-library/derivatives/music/badronald/badronald-live-4zzz-1989-510x510a--f89f2cdf92.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/badronald-live-4zzz-1989_510x510a.jpg"
+    ],
+    "sha256": "f89f2cdf927631356bea836ea3ba031c2a183e1a8453864bfb3ca219edde25a4",
+    "bytes": 42555,
+    "dimensions": [
+      510,
+      510
+    ],
+    "role": "derivative",
+    "label": "badronald-live-4zzz-1989-510x510a",
+    "classification_basis": "source filename and path",
+    "review_required": false,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-fc63397305c80fcc",
+    "path": "media/rollo-library/derivatives/photographs/unverified/rollo-768x435-260x147a--fc63397305.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/rollo-768x435_260x147a.jpg"
+    ],
+    "sha256": "fc63397305c80fcc66334f2a43e07c62e746b080947deafd14bc30a8133d0aba",
+    "bytes": 18919,
+    "dimensions": [
+      260,
+      147
+    ],
+    "role": "derivative",
+    "label": "rollo-768x435-260x147a",
+    "classification_basis": "source filename and path",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-fdaf052a16b0dbc7",
+    "path": "media/rollo-library/derivatives/photographs/unverified/rollo-768x435-415x235a--fdaf052a16.jpg",
+    "original_paths": [
+      "media/website_pages/rollo-archive/rollos-world/rollo-768x435_415x235a.jpg"
+    ],
+    "sha256": "fdaf052a16b0dbc7d9b045b853008369cc1b4845ec16cafaa6d95f244940c5fd",
+    "bytes": 25100,
+    "dimensions": [
+      415,
+      235
+    ],
+    "role": "derivative",
+    "label": "rollo-768x435-415x235a",
+    "classification_basis": "source filename and path",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "visual_review_status": "derivative not individually inspected",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-ee6517b458f3e9ae",
+    "path": "media/rollo-library/photographs/recovered-unverified/rollo-source-labelled-photo--ee6517b458.jpg",
+    "original_paths": [
+      "media/_site/assets/img/rollo.jpg"
+    ],
+    "sha256": "ee6517b458f3e9aeaa54f55ec09b1309b8939c808310edc66bfaf8cc212d34cc",
+    "bytes": 103343,
+    "dimensions": [
+      634,
+      768
+    ],
+    "role": "source-file",
+    "label": "rollo-source-labelled-photo",
+    "classification_basis": "original filename only",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "rollo source labelled photo",
+    "identity_basis": "original export filename; not authenticated",
+    "visual_review_status": "not visually inspected",
+    "historical_identity_status": "unverified",
+    "recovery_source": "ROLLOS WORLD.zip",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-25a872649c67a33a",
+    "path": "media/rollo-library/photographs/recovered-unverified/unidentified-archival-image-1--25a872649c.jpg",
+    "original_paths": [
+      "media/_site/assets/img/1Untitled.jpg"
+    ],
+    "sha256": "25a872649c67a33ada1671a7715f2bc3f296c7f51e7f517e1e470bdca9ae7c29",
+    "bytes": 10857,
+    "dimensions": [
+      300,
+      168
+    ],
+    "role": "source-file",
+    "label": "unidentified-archival-image-1",
+    "classification_basis": "original filename only",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "unidentified archival image 1",
+    "identity_basis": "original export filename; not authenticated",
+    "visual_review_status": "not visually inspected",
+    "historical_identity_status": "unverified",
+    "recovery_source": "ROLLOS WORLD.zip",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-6e4eeb9956225c52",
+    "path": "media/rollo-library/photographs/recovered-unverified/archival-image-filename-2021-02-23--6e4eeb9956.jpg",
+    "original_paths": [
+      "media/_site/assets/img/unnamed-2021-02-23T102936.399.jpg"
+    ],
+    "sha256": "6e4eeb9956225c5287db91d1d6a9f1d9b143baa5083edf33e7608daf71ffd599",
+    "bytes": 176638,
+    "dimensions": [
+      800,
+      533
+    ],
+    "role": "source-file",
+    "label": "archival-image-filename-2021-02-23",
+    "classification_basis": "original filename only",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "archival image filename 2021 02 23",
+    "identity_basis": "original export filename; not authenticated",
+    "visual_review_status": "not visually inspected",
+    "historical_identity_status": "unverified",
+    "recovery_source": "ROLLOS WORLD.zip",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-ebf9c262001538f1",
+    "path": "media/rollo-library/photographs/recovered-unverified/unidentified-archival-image--ebf9c26200.jpg",
+    "original_paths": [
+      "media/_site/assets/img/Untitled.jpg"
+    ],
+    "sha256": "ebf9c262001538f1c4089a714df412438db6be26d3eca9bb4d0550fceb4f8b9f",
+    "bytes": 12869,
+    "dimensions": [
+      298,
+      169
+    ],
+    "role": "source-file",
+    "label": "unidentified-archival-image",
+    "classification_basis": "original filename only",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "unidentified archival image",
+    "identity_basis": "original export filename; not authenticated",
+    "visual_review_status": "not visually inspected",
+    "historical_identity_status": "unverified",
+    "recovery_source": "ROLLOS WORLD.zip",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-a0f22e73778f7263",
+    "path": "media/rollo-library/photographs/recovered-unverified/rollo-park-source-labelled-image--a0f22e7377.png",
+    "original_paths": [
+      "media/_site/assets/img/rollo-park.png"
+    ],
+    "sha256": "a0f22e73778f7263637fc863d162a59afd2fe85e0b6d36cb2224aaded2092b5f",
+    "bytes": 1386787,
+    "dimensions": [
+      1200,
+      630
+    ],
+    "role": "source-file",
+    "label": "rollo-park-source-labelled-image",
+    "classification_basis": "original filename only",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "rollo park source labelled image",
+    "identity_basis": "original export filename; not authenticated",
+    "visual_review_status": "not visually inspected",
+    "historical_identity_status": "unverified",
+    "recovery_source": "ROLLOS WORLD.zip",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-24b87d409a50dfa4",
+    "path": "media/rollo-library/photographs/recovered-unverified/ateisha-source-labelled-image--24b87d409a.jpg",
+    "original_paths": [
+      "media/_site/assets/img/ATEISHA-IMAGE.jpg"
+    ],
+    "sha256": "24b87d409a50dfa4ce0657719b0e3ab07997f121cc4327afe1df8b63065070bc",
+    "bytes": 15598,
+    "dimensions": [
+      181,
+      279
+    ],
+    "role": "source-file",
+    "label": "ateisha-source-labelled-image",
+    "classification_basis": "original filename only",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "ateisha source labelled image",
+    "identity_basis": "original export filename; not authenticated",
+    "visual_review_status": "not visually inspected",
+    "historical_identity_status": "unverified",
+    "recovery_source": "ROLLOS WORLD.zip",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-25e981b32e5b72f2",
+    "path": "media/rollo-library/photographs/recovered-unverified/lifetime-achievement-award-source-labelled--25e981b32e.png",
+    "original_paths": [
+      "media/_site/assets/img/lifetime-acheivement-award.png"
+    ],
+    "sha256": "25e981b32e5b72f234bf92d7ba6aceb83940230e7ea5aee9daaecaf23c74d682",
+    "bytes": 9938,
+    "dimensions": [
+      225,
+      225
+    ],
+    "role": "source-file",
+    "label": "lifetime-achievement-award-source-labelled",
+    "classification_basis": "original filename only",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "lifetime achievement award source labelled",
+    "identity_basis": "original export filename; not authenticated",
+    "visual_review_status": "not visually inspected",
+    "historical_identity_status": "unverified",
+    "recovery_source": "ROLLOS WORLD.zip",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-30db0372ac2c5b0d",
+    "path": "media/rollo-library/photographs/recovered-unverified/rollo-source-labelled-image-1--30db0372ac.jpg",
+    "original_paths": [
+      "media/_site/assets/img/rollo1Untitled.jpg"
+    ],
+    "sha256": "30db0372ac2c5b0dc1be05d5f9840fb592d424460f2dbb816ac2d971924da6e4",
+    "bytes": 14116,
+    "dimensions": [
+      224,
+      225
+    ],
+    "role": "source-file",
+    "label": "rollo-source-labelled-image-1",
+    "classification_basis": "original filename only",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "rollo source labelled image 1",
+    "identity_basis": "original export filename; not authenticated",
+    "visual_review_status": "not visually inspected",
+    "historical_identity_status": "unverified",
+    "recovery_source": "ROLLOS WORLD.zip",
+    "integrity_status": "image decoded and verified"
+  },
+  {
+    "asset_id": "RW-15c55ee59c42e5f3",
+    "path": "media/rollo-library/website-resources/recovered-graphics/future-skyline-feedback--15c55ee59c.svg",
+    "original_paths": [
+      "media/_site/assets/img/future-skyline-feedback.svg"
+    ],
+    "sha256": "15c55ee59c42e5f3bc22be57cada64aa086cff682042464a3f41ee18be06ee4f",
+    "bytes": 1634,
+    "dimensions": null,
+    "role": "source-file",
+    "label": "future-skyline-feedback",
+    "classification_basis": "original filename only",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "future skyline feedback",
+    "identity_basis": "original export filename; not authenticated",
+    "visual_review_status": "not visually inspected",
+    "historical_identity_status": "unverified",
+    "recovery_source": "ROLLOS WORLD.zip",
+    "integrity_status": "valid SVG XML"
+  },
+  {
+    "asset_id": "RW-58eccde6d55fb2eb",
+    "path": "media/rollo-library/website-resources/recovered-graphics/collab-co-create--58eccde6d5.svg",
+    "original_paths": [
+      "media/_site/assets/img/collab-co-create.svg"
+    ],
+    "sha256": "58eccde6d55fb2ebb11fe0e1d4317a930d1bd63432fe81b4e3e39ac66cd6142e",
+    "bytes": 2100,
+    "dimensions": null,
+    "role": "source-file",
+    "label": "collab-co-create",
+    "classification_basis": "original filename only",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "collab co create",
+    "identity_basis": "original export filename; not authenticated",
+    "visual_review_status": "not visually inspected",
+    "historical_identity_status": "unverified",
+    "recovery_source": "ROLLOS WORLD.zip",
+    "integrity_status": "valid SVG XML"
+  },
+  {
+    "asset_id": "RW-7e9fc5c110f7505e",
+    "path": "media/rollo-library/website-resources/recovered-graphics/hero-collage--7e9fc5c110.svg",
+    "original_paths": [
+      "media/_site/assets/img/hero-collage.svg"
+    ],
+    "sha256": "7e9fc5c110f7505e875a0266f47a2d8ba32ff6e6c36142091e00b4fbebd861e2",
+    "bytes": 2221,
+    "dimensions": null,
+    "role": "source-file",
+    "label": "hero-collage",
+    "classification_basis": "original filename only",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "hero collage",
+    "identity_basis": "original export filename; not authenticated",
+    "visual_review_status": "not visually inspected",
+    "historical_identity_status": "unverified",
+    "recovery_source": "ROLLOS WORLD.zip",
+    "integrity_status": "valid SVG XML"
+  },
+  {
+    "asset_id": "RW-9c9b0e796796abc9",
+    "path": "media/rollo-library/photographs/recovered-unverified/rollo-source-labelled-image-2--9c9b0e7967.jpg",
+    "original_paths": [
+      "media/_site/assets/img/rollo-rollo-Untitled.jpg"
+    ],
+    "sha256": "9c9b0e796796abc9a156a62fd2cd0b38354c95fa7c4382a191fcdde1655de910",
+    "bytes": 11415,
+    "dimensions": [
+      229,
+      221
+    ],
+    "role": "source-file",
+    "label": "rollo-source-labelled-image-2",
+    "classification_basis": "original filename only",
+    "review_required": true,
+    "rights_status": "unverified",
+    "existing_alt_text": [],
+    "referenced_pages": [],
+    "retrieval_title": "rollo source labelled image 2",
+    "identity_basis": "original export filename; not authenticated",
+    "visual_review_status": "not visually inspected",
+    "historical_identity_status": "unverified",
+    "recovery_source": "ROLLOS WORLD.zip",
+    "integrity_status": "image decoded and verified"
+  }
+]

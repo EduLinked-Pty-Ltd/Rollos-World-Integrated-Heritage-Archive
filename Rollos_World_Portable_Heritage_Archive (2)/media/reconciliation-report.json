@@ -1,0 +1,821 @@
+{
+  "sources": [
+    "ROLLOS WORLD.zip",
+    "rollorollasonc-pages-export.zip",
+    "Rollos_World_Managed_Media_Enriched.zip"
+  ],
+  "added": 12,
+  "total": 189,
+  "invalid_images": [
+    {
+      "asset_id": "RW-0019dfc4b32d63c1",
+      "path": "media/rollo-library/photographs/unidentified/archival-photo-1555946767340--0019dfc4b3.jpg",
+      "original_paths": [
+        "media/website_pages/rollo-archive/rollo/1555946767340.jpg",
+        "media/website_pages/rollo-archive/rollos-world/1555946767340.jpg",
+        "media/website_pages/rollo-archive/submit-a-tribute/1555946767340.jpg",
+        "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/1555946767340.jpg",
+        "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/thank-you-page/1555946767340.jpg",
+        "media/website_pages/rollo-archive/timeline/1555946767340.jpg"
+      ],
+      "bytes": 9,
+      "status": "invalid image: cannot identify image file <_io.BytesIO object at 0x7f5dbd1e88b0>"
+    },
+    {
+      "asset_id": "RW-ef18126a2fab21c3",
+      "path": "media/rollo-library/press/tonedeaf/rollo-tonedeaf--ef18126a2f.jpg",
+      "original_paths": [
+        "media/website_pages/rollo-archive/rollo/rollo-tonedeaf.jpg",
+        "media/website_pages/rollo-archive/submit-a-tribute/rollo-tonedeaf.jpg",
+        "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/rollo-tonedeaf.jpg",
+        "media/website_pages/rollo-archive/submit-a-tribute/thank-you-page/thank-you-page/rollo-tonedeaf.jpg",
+        "media/website_pages/rollo-archive/timeline/rollo-tonedeaf.jpg"
+      ],
+      "bytes": 308,
+      "status": "invalid image: cannot identify image file <_io.BytesIO object at 0x7f5dbd1e88b0>"
+    }
+  ],
+  "reported_local_urls": [
+    {
+      "url": "/media/_site/assets/img/rollo.jpg",
+      "target": "/media/rollo-library/photographs/recovered-unverified/rollo-source-labelled-photo--ee6517b458.jpg",
+      "status": "exact path recovered",
+      "same_basename_candidates": [
+        "media/rollo-library/photographs/recovered-unverified/rollo-source-labelled-photo--ee6517b458.jpg"
+      ]
+    },
+    {
+      "url": "/media/_site/assets/img/1Untitled.jpg",
+      "target": "/media/rollo-library/photographs/recovered-unverified/unidentified-archival-image-1--25a872649c.jpg",
+      "status": "exact path recovered",
+      "same_basename_candidates": [
+        "media/rollo-library/photographs/recovered-unverified/unidentified-archival-image-1--25a872649c.jpg"
+      ]
+    },
+    {
+      "url": "/media/_site/assets/img/unnamed-2021-02-23T102936.399.jpg",
+      "target": "/media/rollo-library/photographs/recovered-unverified/archival-image-filename-2021-02-23--6e4eeb9956.jpg",
+      "status": "exact path recovered",
+      "same_basename_candidates": [
+        "media/rollo-library/photographs/recovered-unverified/archival-image-filename-2021-02-23--6e4eeb9956.jpg"
+      ]
+    },
+    {
+      "url": "/media/_site/assets/img/Untitled.jpg",
+      "target": "/media/rollo-library/photographs/recovered-unverified/unidentified-archival-image--ebf9c26200.jpg",
+      "status": "exact path recovered",
+      "same_basename_candidates": [
+        "media/rollo-library/photographs/recovered-unverified/unidentified-archival-image--ebf9c26200.jpg"
+      ]
+    },
+    {
+      "url": "/media/_site/assets/img/rollo-park.png",
+      "target": "/media/rollo-library/photographs/recovered-unverified/rollo-park-source-labelled-image--a0f22e7377.png",
+      "status": "exact path recovered",
+      "same_basename_candidates": [
+        "media/rollo-library/photographs/recovered-unverified/rollo-park-source-labelled-image--a0f22e7377.png"
+      ]
+    },
+    {
+      "url": "/media/_site/assets/img/ATEISHA-IMAGE.jpg",
+      "target": "/media/rollo-library/photographs/recovered-unverified/ateisha-source-labelled-image--24b87d409a.jpg",
+      "status": "exact path recovered",
+      "same_basename_candidates": [
+        "media/rollo-library/photographs/recovered-unverified/ateisha-source-labelled-image--24b87d409a.jpg"
+      ]
+    },
+    {
+      "url": "/media/_site/assets/img/lifetime-acheivement-award.png",
+      "target": "/media/rollo-library/photographs/recovered-unverified/lifetime-achievement-award-source-labelled--25e981b32e.png",
+      "status": "exact path recovered",
+      "same_basename_candidates": [
+        "media/rollo-library/photographs/recovered-unverified/lifetime-achievement-award-source-labelled--25e981b32e.png"
+      ]
+    },
+    {
+      "url": "/media/_site/assets/img/rollo1Untitled.jpg",
+      "target": "/media/rollo-library/photographs/recovered-unverified/rollo-source-labelled-image-1--30db0372ac.jpg",
+      "status": "exact path recovered",
+      "same_basename_candidates": [
+        "media/rollo-library/photographs/recovered-unverified/rollo-source-labelled-image-1--30db0372ac.jpg"
+      ]
+    },
+    {
+      "url": "/media/_site/assets/img/rollo-rollo-Untitled.jpg",
+      "target": "/media/rollo-library/photographs/recovered-unverified/rollo-source-labelled-image-2--9c9b0e7967.jpg",
+      "status": "exact path recovered",
+      "same_basename_candidates": [
+        "media/rollo-library/photographs/recovered-unverified/rollo-source-labelled-image-2--9c9b0e7967.jpg"
+      ]
+    },
+    {
+      "url": "/media/_site/assets/img/future-skyline-feedback.svg",
+      "target": "/media/rollo-library/website-resources/recovered-graphics/future-skyline-feedback--15c55ee59c.svg",
+      "status": "exact path recovered",
+      "same_basename_candidates": [
+        "media/rollo-library/website-resources/recovered-graphics/future-skyline-feedback--15c55ee59c.svg"
+      ]
+    },
+    {
+      "url": "/media/_site/assets/img/collab-co-create.svg",
+      "target": "/media/rollo-library/website-resources/recovered-graphics/collab-co-create--58eccde6d5.svg",
+      "status": "exact path recovered",
+      "same_basename_candidates": [
+        "media/rollo-library/website-resources/recovered-graphics/collab-co-create--58eccde6d5.svg"
+      ]
+    },
+    {
+      "url": "/media/_site/assets/img/hero-collage.svg",
+      "target": "/media/rollo-library/website-resources/recovered-graphics/hero-collage--7e9fc5c110.svg",
+      "status": "exact path recovered",
+      "same_basename_candidates": [
+        "media/rollo-library/website-resources/recovered-graphics/hero-collage--7e9fc5c110.svg"
+      ]
+    },
+    {
+      "url": "/media/website_pages/rollo-archive/featured-rollo.jpg",
+      "target": null,
+      "status": "unresolved",
+      "same_basename_candidates": []
+    },
+    {
+      "url": "/media/website_pages/rollo-archive/offstage-1.jpg",
+      "target": null,
+      "status": "unresolved",
+      "same_basename_candidates": []
+    },
+    {
+      "url": "/media/website_pages/rollo-archive/offstage-2.jpg",
+      "target": null,
+      "status": "unresolved",
+      "same_basename_candidates": []
+    },
+    {
+      "url": "/media/_site/assets/img/rollo-photo.jpg",
+      "target": null,
+      "status": "unresolved",
+      "same_basename_candidates": []
+    },
+    {
+      "url": "/media/blowhard-blowin-off-cover.jpg",
+      "target": null,
+      "status": "unresolved",
+      "same_basename_candidates": []
+    },
+    {
+      "url": "/media/splurt-give-it-a-name.jpg",
+      "target": null,
+      "status": "unresolved",
+      "same_basename_candidates": []
+    },
+    {
+      "url": "/media/hornbag.jpg",
+      "target": null,
+      "status": "unresolved",
+      "same_basename_candidates": []
+    },
+    {
+      "url": "/media/burna-stone-hyacinth.jpg",
+      "target": null,
+      "status": "unresolved",
+      "same_basename_candidates": []
+    },
+    {
+      "url": "/media/splurt/one-two-punch.jpg",
+      "target": null,
+      "status": "unresolved",
+      "same_basename_candidates": []
+    }
+  ],
+  "external_placeholders": "example.com URLs in supplied report are placeholders; no substitute assets created",
+  "external_urls": "not checked in this local reconciliation",
+  "b06_execution": {
+    "executed_at": "2026-12-04T23:50:08+00:00",
+    "operation": "ROLLOS_WORLD_INTEGRATED_HERITAGE_ARCHIVE",
+    "register": "RW-REG-06",
+    "native_master_item": "01BCIIBQRQKD4GE6DZSBHKNDJMRUMAIKDK",
+    "catalogue_location": "/media/asset-catalogue.json",
+    "catalogue_delta": {
+      "added": 291,
+      "changed": 184,
+      "total_rows": 480
+    },
+    "candidate_checksums_verified": 22,
+    "candidate_checksum_mismatches": 0,
+    "uploads_performed": 0,
+    "upload_block_reason": "rights_status unverified for all 22 candidates (contract: LIVE_CHECK_AND_RIGHTS_REQUIRED); uploads deferred until rights and access authority confirmed",
+    "receipts": [
+      {
+        "asset_id": "RW-4b4dca0f54db1df8",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1985-10-19-octobanana-university-of-queensland-brisbane-queensland-australia-cde26cba48.png",
+        "native_id": null,
+        "sha256": "4b4dca0f54db1df89d01bdc0612bfbb7bb31bd57583e68474b5dd3d9601cce09",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      },
+      {
+        "asset_id": "RW-e93bcba4520e7a40",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1987-10-24-october-market-day-uq-carpark-year-unconfirmed-brisbane-queensland-australia-a78d37a6f3.png",
+        "native_id": null,
+        "sha256": "e93bcba4520e7a40fdb498e3aeffd783a6ea73eb00e2d6d7b44f4afc93fc56ed",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      },
+      {
+        "asset_id": "RW-a840c51eaf9fc63a",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1990-03-09-to-11-zed-a-stroika-paint-factory-brisbane-queensland-australia-a840c51eaf.png",
+        "native_id": null,
+        "sha256": "a840c51eaf9fc63afd8c5747919fcb56baf4140e4bccc4be47f4cb28d380e57b",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      },
+      {
+        "asset_id": "RW-68d503907f8fc73c",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1992-03-14-promised-land-captain-burke-park-brisbane-queensland-australia-d7eb066dfe.png",
+        "native_id": null,
+        "sha256": "68d503907f8fc73c053ce4d44c072b33b1393ef49c5593860962fa0bf9a9e3b2",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      },
+      {
+        "asset_id": "RW-c742d044872b4281",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1992-03-14-radiothon-market-day-captain-burke-park-brisbane-queensland-australia-a22631a8b8.png",
+        "native_id": null,
+        "sha256": "c742d044872b4281caab5ee46e2d261c66d5f847e067bc9fd7fc3d545ac52c20",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      },
+      {
+        "asset_id": "RW-cab032771886e864",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1992-10-31-octobanana-captain-burke-park-brisbane-queensland-australia-cab0327718.png",
+        "native_id": null,
+        "sha256": "cab032771886e8646ffdafab468eb5cf1e1f051a995b77f0eac211fffc4a8674",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      },
+      {
+        "asset_id": "RW-61b5c6269347a356",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1993-10-30-zedworld-albert-park-main-brisbane-queensland-australia-5b391265d4.png",
+        "native_id": null,
+        "sha256": "61b5c6269347a3566a257baababf0718b8883d474ed0fe13c794ecc8943016ce",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      },
+      {
+        "asset_id": "RW-9b36670717566f08",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1993-10-30-zedworld-albert-park-reggae-world-brisbane-queensland-australia-d6afb3f705.png",
+        "native_id": null,
+        "sha256": "9b36670717566f085ebda706a16430053caffbe5fd156bad909c75e760a8697f",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      },
+      {
+        "asset_id": "RW-1fa5a804cf7d67c2",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1993-10-30-zedworld-albert-park-the-dance-out-brisbane-queensland-australia-314a3abb55.png",
+        "native_id": null,
+        "sha256": "1fa5a804cf7d67c21e4d5b65cf1dc88d7b8f4d986554ab25031a56c7e2632654",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      },
+      {
+        "asset_id": "RW-31c7a57f7c546d23",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1994-03-19-zed-o-vision-albert-park-brisbane-queensland-australia-46bbe6a408.png",
+        "native_id": null,
+        "sha256": "31c7a57f7c546d23387188487b4111f0f89b05da57fb7446ae01522da8ce8af0",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      },
+      {
+        "asset_id": "RW-22a60932d5540416",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1995-02-18-zed-o-matique-university-of-queensland-brisbane-queensland-australia-815156e6a9.png",
+        "native_id": null,
+        "sha256": "22a60932d554041661bbd7061f65c8a7de1db784854b230cebba389ad11b70d2",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      },
+      {
+        "asset_id": "RW-67b4718fa5db4af0",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1995-04-29-zed-beat-musgrave-park-brisbane-queensland-australia-a687b36a66.png",
+        "native_id": null,
+        "sha256": "67b4718fa5db4af067a0c776b28d463a063b55c645724a643c5e6749621fc4f4",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      },
+      {
+        "asset_id": "RW-00186b47bd6ab3b3",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1995-10-28-to-29-market-day-the-roxy-brisbane-queensland-australia-be27395bbf.png",
+        "native_id": null,
+        "sha256": "00186b47bd6ab3b323ca0a3460e7de4a5db82bda26f9cb36caec2a58c45b325b",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      },
+      {
+        "asset_id": "RW-d519a97627cd809b",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1996-03-23-zed-o-mitter-musgrave-park-brisbane-queensland-australia-22ad4e4442.png",
+        "native_id": null,
+        "sha256": "d519a97627cd809bed2dc0737f81f48b1ef8332deabc0ccb609c2cc01d817683",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      },
+      {
+        "asset_id": "RW-4e0882c43477b33d",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1996-10-19-cybernana-musgrave-park-brisbane-queensland-australia-900dd562cc.png",
+        "native_id": null,
+        "sha256": "4e0882c43477b33d6a01cbfda3444ce3eb8b601c443f27300fc029d0df104506",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      },
+      {
+        "asset_id": "RW-06fbebc0804dd5dd",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1997-10-18-zed-bubble-albert-park-brisbane-queensland-australia-6211b66a01.png",
+        "native_id": null,
+        "sha256": "06fbebc0804dd5dd0e22089add4afac0e65ef4c77c5769cab0709e4ae2f71b0d",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      },
+      {
+        "asset_id": "RW-507c664ff4107ca9",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1998-10-17-zedification-albert-park-brisbane-queensland-australia-507c664ff4.png",
+        "native_id": null,
+        "sha256": "507c664ff4107ca96fda61ae995d5d3755f22c7dd4565252d0b65292a367ba90",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      },
+      {
+        "asset_id": "RW-1a7fad49aa4ae7c1",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1999-10-23-day-of-the-living-zed-albert-park-brisbane-queensland-australia-e61700d91c.png",
+        "native_id": null,
+        "sha256": "1a7fad49aa4ae7c186082139f9449f9ed924cab9da2dbe82d1c1b2ff14878e07",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      },
+      {
+        "asset_id": "RW-fc2b3b23d2363a0e",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-2000-10-07-return-of-the-living-zed-davies-park-brisbane-queensland-australia-b2361cf742.png",
+        "native_id": null,
+        "sha256": "fc2b3b23d2363a0e8e68ca75200d8ca8383df2b0ce491ff1311c20729c1d956c",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      },
+      {
+        "asset_id": "RW-cdbb7a869948a105",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-2002-10-26-bananageddon-davies-park-brisbane-queensland-australia-cdbb7a8699.png",
+        "native_id": null,
+        "sha256": "cdbb7a869948a1057f568f76ea0b04ded6343bd8ebb8b9ece1f365ddafdecf3c",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      },
+      {
+        "asset_id": "RW-478d6cd929727df4",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-2005-12-17-market-day-festival-brisbane-showgrounds-brisbane-queensland-australia-cff581fe84.png",
+        "native_id": null,
+        "sha256": "478d6cd929727df44f2cfd8a78d19654bd511ed0b11b95351c602ddabea17281",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      },
+      {
+        "asset_id": "RW-c5f247cd692809cb",
+        "native_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-2006-10-21-market-day-festival-brisbane-showgrounds-brisbane-queensland-australia-0c3bd899fa.png",
+        "native_id": null,
+        "sha256": "c5f247cd692809cb0d556bd10b5d63d8d3350ce521e30f98c564eabaf921f36f",
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "rights_status": "unverified",
+        "evidence": "is_file check on server filesystem returned false; sha256 verified exact match inside RW_Oncord_B06_Handoff.zip/Rollos_Oncord_Poster_Upload_Candidates.zip (22/22 verified, 0 mismatches); contract status LIVE_CHECK_AND_RIGHTS_REQUIRED"
+      }
+    ],
+    "unresolved": [
+      "rights confirmation for 22 poster candidates",
+      "no native /media/rollo-library/posters/ directory exists yet",
+      "page relationship column naming (page_url) requires schema verification"
+    ]
+  },
+  "b08_offline_preparation": {
+    "status": "PREPARED_NOT_DEPLOYED",
+    "sharepoint_version": "11.0",
+    "records": 480,
+    "matched": 22,
+    "creator_credits": 5,
+    "source_page_bindings": 22,
+    "artwork_uploads": 0,
+    "publication_actions": 0,
+    "receipts": [
+      {
+        "asset_id": "RW-4b4dca0f54db1df8",
+        "sha256": "4b4dca0f54db1df89d01bdc0612bfbb7bb31bd57583e68474b5dd3d9601cce09",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1985-10-19-octobanana-university-of-queensland-brisbane-queensland-australia-cde26cba48.png",
+        "source_pdf_page": "1",
+        "creator_credit": "Sally Hart",
+        "evidence": "SLQ HPT MUS 915; https://www.slq.qld.gov.au/blog/4zzz-50-years-people-powered-radio",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      },
+      {
+        "asset_id": "RW-e93bcba4520e7a40",
+        "sha256": "e93bcba4520e7a40fdb498e3aeffd783a6ea73eb00e2d6d7b44f4afc93fc56ed",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1987-10-24-october-market-day-uq-carpark-year-unconfirmed-brisbane-queensland-australia-a78d37a6f3.png",
+        "source_pdf_page": "2",
+        "creator_credit": "UNKNOWN",
+        "evidence": "No confirmed creator credit in this review",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      },
+      {
+        "asset_id": "RW-a840c51eaf9fc63a",
+        "sha256": "a840c51eaf9fc63afd8c5747919fcb56baf4140e4bccc4be47f4cb28d380e57b",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1990-03-09-to-11-zed-a-stroika-paint-factory-brisbane-queensland-australia-a840c51eaf.png",
+        "source_pdf_page": "3",
+        "creator_credit": "UNKNOWN",
+        "evidence": "No confirmed creator credit in this review",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      },
+      {
+        "asset_id": "RW-68d503907f8fc73c",
+        "sha256": "68d503907f8fc73c053ce4d44c072b33b1393ef49c5593860962fa0bf9a9e3b2",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1992-03-14-promised-land-captain-burke-park-brisbane-queensland-australia-d7eb066dfe.png",
+        "source_pdf_page": "5",
+        "creator_credit": "UNKNOWN",
+        "evidence": "No confirmed creator credit in this review",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      },
+      {
+        "asset_id": "RW-c742d044872b4281",
+        "sha256": "c742d044872b4281caab5ee46e2d261c66d5f847e067bc9fd7fc3d545ac52c20",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1992-03-14-radiothon-market-day-captain-burke-park-brisbane-queensland-australia-a22631a8b8.png",
+        "source_pdf_page": "4",
+        "creator_credit": "UNKNOWN",
+        "evidence": "No confirmed creator credit in this review",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      },
+      {
+        "asset_id": "RW-cab032771886e864",
+        "sha256": "cab032771886e8646ffdafab468eb5cf1e1f051a995b77f0eac211fffc4a8674",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1992-10-31-octobanana-captain-burke-park-brisbane-queensland-australia-cab0327718.png",
+        "source_pdf_page": "6",
+        "creator_credit": "UNKNOWN",
+        "evidence": "No confirmed creator credit in this review",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      },
+      {
+        "asset_id": "RW-61b5c6269347a356",
+        "sha256": "61b5c6269347a3566a257baababf0718b8883d474ed0fe13c794ecc8943016ce",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1993-10-30-zedworld-albert-park-main-brisbane-queensland-australia-5b391265d4.png",
+        "source_pdf_page": "7",
+        "creator_credit": "UNKNOWN",
+        "evidence": "No confirmed creator credit in this review",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      },
+      {
+        "asset_id": "RW-9b36670717566f08",
+        "sha256": "9b36670717566f085ebda706a16430053caffbe5fd156bad909c75e760a8697f",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1993-10-30-zedworld-albert-park-reggae-world-brisbane-queensland-australia-d6afb3f705.png",
+        "source_pdf_page": "8",
+        "creator_credit": "UNKNOWN",
+        "evidence": "No confirmed creator credit in this review",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      },
+      {
+        "asset_id": "RW-1fa5a804cf7d67c2",
+        "sha256": "1fa5a804cf7d67c21e4d5b65cf1dc88d7b8f4d986554ab25031a56c7e2632654",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1993-10-30-zedworld-albert-park-the-dance-out-brisbane-queensland-australia-314a3abb55.png",
+        "source_pdf_page": "9",
+        "creator_credit": "Chris Long / Straight No Chaser",
+        "evidence": "Printed illustration credit at bottom",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      },
+      {
+        "asset_id": "RW-31c7a57f7c546d23",
+        "sha256": "31c7a57f7c546d23387188487b4111f0f89b05da57fb7446ae01522da8ce8af0",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1994-03-19-zed-o-vision-albert-park-brisbane-queensland-australia-46bbe6a408.png",
+        "source_pdf_page": "10",
+        "creator_credit": "UNKNOWN",
+        "evidence": "No confirmed creator credit in this review",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      },
+      {
+        "asset_id": "RW-22a60932d5540416",
+        "sha256": "22a60932d554041661bbd7061f65c8a7de1db784854b230cebba389ad11b70d2",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1995-02-18-zed-o-matique-university-of-queensland-brisbane-queensland-australia-815156e6a9.png",
+        "source_pdf_page": "11",
+        "creator_credit": "UNKNOWN",
+        "evidence": "No confirmed creator credit in this review",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      },
+      {
+        "asset_id": "RW-67b4718fa5db4af0",
+        "sha256": "67b4718fa5db4af067a0c776b28d463a063b55c645724a643c5e6749621fc4f4",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1995-04-29-zed-beat-musgrave-park-brisbane-queensland-australia-a687b36a66.png",
+        "source_pdf_page": "12",
+        "creator_credit": "UNKNOWN",
+        "evidence": "No confirmed creator credit in this review",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      },
+      {
+        "asset_id": "RW-00186b47bd6ab3b3",
+        "sha256": "00186b47bd6ab3b323ca0a3460e7de4a5db82bda26f9cb36caec2a58c45b325b",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1995-10-28-to-29-market-day-the-roxy-brisbane-queensland-australia-be27395bbf.png",
+        "source_pdf_page": "13",
+        "creator_credit": "UNKNOWN",
+        "evidence": "No confirmed creator credit in this review",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      },
+      {
+        "asset_id": "RW-d519a97627cd809b",
+        "sha256": "d519a97627cd809bed2dc0737f81f48b1ef8332deabc0ccb609c2cc01d817683",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1996-03-23-zed-o-mitter-musgrave-park-brisbane-queensland-australia-22ad4e4442.png",
+        "source_pdf_page": "14",
+        "creator_credit": "UNKNOWN",
+        "evidence": "No confirmed creator credit in this review",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      },
+      {
+        "asset_id": "RW-4e0882c43477b33d",
+        "sha256": "4e0882c43477b33d6a01cbfda3444ce3eb8b601c443f27300fc029d0df104506",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1996-10-19-cybernana-musgrave-park-brisbane-queensland-australia-900dd562cc.png",
+        "source_pdf_page": "15",
+        "creator_credit": "Eccentric Arts",
+        "evidence": "Printed art and design credit",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      },
+      {
+        "asset_id": "RW-06fbebc0804dd5dd",
+        "sha256": "06fbebc0804dd5dd0e22089add4afac0e65ef4c77c5769cab0709e4ae2f71b0d",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1997-10-18-zed-bubble-albert-park-brisbane-queensland-australia-6211b66a01.png",
+        "source_pdf_page": "16",
+        "creator_credit": "UNKNOWN",
+        "evidence": "No confirmed creator credit in this review",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      },
+      {
+        "asset_id": "RW-507c664ff4107ca9",
+        "sha256": "507c664ff4107ca96fda61ae995d5d3755f22c7dd4565252d0b65292a367ba90",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1998-10-17-zedification-albert-park-brisbane-queensland-australia-507c664ff4.png",
+        "source_pdf_page": "17",
+        "creator_credit": "Brett Williams (art); Will @ Eccentric Arts (design)",
+        "evidence": "Printed artwork/design credits",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      },
+      {
+        "asset_id": "RW-1a7fad49aa4ae7c1",
+        "sha256": "1a7fad49aa4ae7c186082139f9449f9ed924cab9da2dbe82d1c1b2ff14878e07",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-1999-10-23-day-of-the-living-zed-albert-park-brisbane-queensland-australia-e61700d91c.png",
+        "source_pdf_page": "18",
+        "creator_credit": "Eccentric Arts",
+        "evidence": "Printed art and design credit",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      },
+      {
+        "asset_id": "RW-fc2b3b23d2363a0e",
+        "sha256": "fc2b3b23d2363a0e8e68ca75200d8ca8383df2b0ce491ff1311c20729c1d956c",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-2000-10-07-return-of-the-living-zed-davies-park-brisbane-queensland-australia-b2361cf742.png",
+        "source_pdf_page": "19",
+        "creator_credit": "UNKNOWN",
+        "evidence": "No confirmed creator credit in this review",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      },
+      {
+        "asset_id": "RW-cdbb7a869948a105",
+        "sha256": "cdbb7a869948a1057f568f76ea0b04ded6343bd8ebb8b9ece1f365ddafdecf3c",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-2002-10-26-bananageddon-davies-park-brisbane-queensland-australia-cdbb7a8699.png",
+        "source_pdf_page": "20",
+        "creator_credit": "UNKNOWN",
+        "evidence": "No confirmed creator credit in this review",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      },
+      {
+        "asset_id": "RW-478d6cd929727df4",
+        "sha256": "478d6cd929727df44f2cfd8a78d19654bd511ed0b11b95351c602ddabea17281",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-2005-12-17-market-day-festival-brisbane-showgrounds-brisbane-queensland-australia-cff581fe84.png",
+        "source_pdf_page": "21",
+        "creator_credit": "UNKNOWN",
+        "evidence": "No confirmed creator credit in this review",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      },
+      {
+        "asset_id": "RW-c5f247cd692809cb",
+        "sha256": "c5f247cd692809cb0d556bd10b5d63d8d3350ce521e30f98c564eabaf921f36f",
+        "proposed_path": "/media/rollo-library/posters/4zzz-market-day/4zzz-radio-market-day-poster-2006-10-21-market-day-festival-brisbane-showgrounds-brisbane-queensland-australia-0c3bd899fa.png",
+        "source_pdf_page": "22",
+        "creator_credit": "UNKNOWN",
+        "evidence": "No confirmed creator credit in this review",
+        "copyright_owner": "UNKNOWN",
+        "archival_upload_authority": "UNVERIFIED",
+        "public_display_authority": "UNVERIFIED",
+        "source_document_id": "RW-3798c25a10426c32",
+        "native_id": null,
+        "actual_native_path": null,
+        "observed_at": "2026-12-04T23:50:08+00:00",
+        "native_status": "ABSENT_NOT_UPLOADED_AWAITING_RIGHTS_CONFIRMATION",
+        "verification": "OFFLINE_MATCH_VERIFIED"
+      }
+    ]
+  }
+}

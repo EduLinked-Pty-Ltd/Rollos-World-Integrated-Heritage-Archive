@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title>Co-create workshop – punk edition</title>
+  <desc>Collaborators sketching loud ideas under ultraviolet light with cut-and-paste shapes.</desc>
+  <defs>
+    <linearGradient id="collabBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#010005" />
+      <stop offset="50%" stop-color="#110033" />
+      <stop offset="100%" stop-color="#34005e" />
+    </linearGradient>
+    <pattern id="collabGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 0 H20" stroke="#39ff14" stroke-width="1" opacity="0.25" />
+      <path d="M0 10 H20" stroke="#ff006e" stroke-width="1" opacity="0.25" />
+      <path d="M0 0 V20" stroke="#39ff14" stroke-width="1" opacity="0.25" />
+      <path d="M10 0 V20" stroke="#ff006e" stroke-width="1" opacity="0.25" />
+    </pattern>
+  </defs>
+  <rect width="640" height="480" fill="url(#collabBg)" />
+  <rect width="640" height="480" fill="url(#collabGrid)" opacity="0.4" />
+  <g>
+    <ellipse cx="200" cy="170" rx="110" ry="90" fill="#ff0099" opacity="0.8" />
+    <ellipse cx="330" cy="240" rx="130" ry="100" fill="#00f5ff" opacity="0.8" />
+    <ellipse cx="450" cy="170" rx="110" ry="90" fill="#a0ff00" opacity="0.8" />
+  </g>
+  <g fill="none" stroke="#000" stroke-width="8" stroke-linejoin="bevel" opacity="0.7">
+    <path d="M190 120 l-70 60 40 90 100 -50z" />
+    <path d="M320 190 l-60 110 120 60 80 -120z" />
+    <path d="M420 110 l-40 100 120 70 70 -120z" />
+  </g>
+  <g fill="none" stroke="#ffef0a" stroke-width="6" stroke-linecap="round">
+    <path d="M160 330 c60 -90 140 20 220 -50" />
+    <path d="M120 260 c40 -40 120 0 170 -60" />
+    <path d="M360 320 c50 -80 120 10 170 -40" />
+  </g>
+  <g fill="#010005">
+    <circle cx="170" cy="180" r="16" />
+    <circle cx="220" cy="220" r="16" />
+    <circle cx="280" cy="260" r="16" />
+    <circle cx="380" cy="200" r="16" />
+    <circle cx="430" cy="250" r="16" />
+    <circle cx="500" cy="180" r="16" />
+  </g>
+</svg>

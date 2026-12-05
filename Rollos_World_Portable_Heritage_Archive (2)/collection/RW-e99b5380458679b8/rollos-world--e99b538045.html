@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Rollo’s World — Map of Places</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Map of places connected to Brentyn 'Rollo' Rollason: venues, parks, labels and memorial sites." />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"/>
+  <style>
+    :root{
+      --bg:#061018; --panel:#07121b; --muted:#9fb8d6; --accent:#ff267f;
+      --card-bg: linear-gradient(180deg,#0b0f13,#121217);
+    }
+    html,body{height:100%;margin:0;background:var(--bg);color:#eaf2ff;font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial}
+    .container{max-width:1200px;margin:18px auto;padding:18px}
+    header.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+    h1{margin:0;color:var(--accent);transform:rotate(-1.5deg) skewX(-3deg);padding:6px 12px;border-radius:8px;background:rgba(0,0,0,0.25);display:inline-block}
+    .lead{margin:8px 0 0 0;color:#cfe8ff;max-width:780px;font-size:0.98rem}
+    .layout{display:flex;gap:16px;margin-top:16px;align-items:flex-start}
+    .map-col{flex:1;min-width:300px;display:flex;flex-direction:column;gap:12px}
+    .sidebar{width:360px;flex:0 0 360px}
+    .map-toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+    .map-toolbar select,.map-toolbar button{padding:8px 12px;border-radius:8px;border:0;background:#0b1220;color:#eaf2ff;font-weight:700;cursor:pointer}
+    #rollo-map{height:480px;border-radius:12px;border:1px solid rgba(255,255,255,0.06);box-shadow:0 12px 30px rgba(0,0,0,0.5);width:100%;overflow:hidden}
+    .map-compact #rollo-map{height:320px}
+    .tabs{display:flex;gap:8px;margin-bottom:10px}
+    .tab{padding:8px 10px;border-radius:8px;background:#0b1220;color:#cfe8ff;cursor:pointer;font-weight:700}
+    .tab.active{background:linear-gradient(135deg,#ff267f,#ff6a00);color:#07101b}
+    .places-list{display:grid;gap:12px;max-height:60vh;overflow:auto;padding-right:6px}
+    .place-card{background:var(--card-bg);border-radius:10px;padding:10px;display:flex;gap:10px;align-items:flex-start;border:1px solid rgba(255,255,255,0.04);box-shadow:0 8px 22px rgba(0,0,0,0.45)}
+    .place-thumb{width:86px;height:66px;border-radius:6px;background:#04101a;display:flex;align-items:center;justify-content:center;overflow:hidden;flex:0 0 86px}
+    .place-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+    .place-meta{flex:1;min-width:0}
+    .place-meta h4{margin:0;color:#ffd27a;font-size:0.98rem}
+    .place-meta p{margin:6px 0 0 0;color:#dfeaf6;font-size:0.92rem;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .place-actions{display:flex;gap:8px;margin-top:8px;align-items:center;flex-wrap:wrap}
+    .btn{padding:8px 10px;border-radius:8px;border:0;cursor:pointer;font-weight:700}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:#cfe8ff}
+    .btn-primary{background:linear-gradient(135deg,#ff267f,#ff6a00);color:#07101b}
+    .info{background:linear-gradient(180deg,#07101a,#0c1116);padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.03);margin-top:12px;color:#9fb8d6}
+    footer{margin-top:18px;color:#9fb8d6;font-size:0.9rem;text-align:center}
+    .modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:9999;align-items:center;justify-content:center}
+    .modal .card{background:var(--panel);padding:16px;border-radius:10px;max-width:860px;width:100%;box-shadow:0 20px 60px rgba(0,0,0,0.6)}
+    .modal input,.modal textarea{width:100%;padding:8px;border-radius:6px;border:1px solid rgba(255,255,255,0.06);background:#07101a;color:#eaf2ff;margin-top:8px}
+    .modal .row{display:flex;gap:8px;flex-wrap:wrap}
+    .modal .row > *{flex:1 1 200px}
+    .popup-img{max-width:260px;border-radius:6px;display:block;margin-top:8px}
+    .toast{position:fixed;right:18px;bottom:18px;background:#0b1220;border:1px solid rgba(255,255,255,0.06);color:#bff0cf;padding:10px 14px;border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,0.6);display:none;z-index:10000}
+    .press-item{background:var(--card-bg);border-radius:8px;padding:10px;border:1px solid rgba(255,255,255,0.04);display:flex;gap:10px;align-items:center}
+    .press-thumb{width:80px;height:60px;border-radius:6px;overflow:hidden;background:#04101a;flex:0 0 80px}
+    .press-thumb img{width:100%;height:100%;object-fit:cover}
+    @media (max-width:980px){.layout{flex-direction:column}.sidebar{width:100%}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="top">
+      <div>
+        <h1>Rollo’s World</h1>
+        <p class="lead">Places Rollo played, promoted, loved and that now remember him. Volunteers: just enter Title + Address.</p>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:8px">
+        <div class="map-toolbar">
+          <label class="small" for="basemap">Base</label>
+          <select id="basemap" aria-label="Choose base map">
+            <option value="osm">OSM Standard</option>
+            <option value="sat">Satellite (Esri)</option>
+          </select>
+          <button id="btn-add" title="Add a place">Add place</button>
+          <button id="btn-compact" title="Toggle compact map" class="btn-ghost">Compact Map</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="layout">
+      <div class="map-col" id="map-area" role="region" aria-label="Map area">
+        <div id="rollo-map" aria-label="Rollo world map"></div>
+      </div>
+
+      <aside class="sidebar" role="complementary" aria-label="Places & Press">
+        <div class="tabs" role="tablist">
+          <button class="tab active" id="tab-places" role="tab" aria-selected="true">Places</button>
+          <button class="tab" id="tab-press" role="tab">Press</button>
+        </div>
+
+        <div id="tab-places-panel">
+          <div class="places-list" id="places-list"></div>
+          <div style="margin-top:12px">
+            <h4 style="margin:0;color:#ffd27a;font-size:0.95rem">Search / Filter</h4>
+            <input id="search" placeholder="Search place or year" style="width:100%;padding:8px;margin-top:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:#07101a;color:#cfe8ff">
+          </div>
+        </div>
+
+        <div id="tab-press-panel" style="display:none;">
+          <div id="press-list" style="display:grid;gap:10px;max-height:60vh;overflow:auto"></div>
+        </div>
+      </aside>
+    </div>
+
+    <footer style="margin-top:18px;color:#9fb8d6;font-size:0.9rem;text-align:center">Make edits here — created for the Rollo tribute site.</footer>
+  </div>
+
+  <!-- Add Place modal -->
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="card" role="document">
+      <h3 style="margin:0;color:#ffd27a">Add a place</h3>
+      <form id="add-form" style="margin-top:12px">
+        <label style="font-weight:700;margin-top:6px">Title *</label>
+        <input id="title" placeholder="Place title (e.g. Rollo Park)" required>
+        <label style="font-weight:700;margin-top:6px">Address *</label>
+        <input id="address" placeholder="Street, suburb, state (or simply 'Brisbane, Australia')" required>
+        <div style="margin-top:8px">
+          <button type="button" id="advanced-toggle" class="btn-ghost" style="padding:6px 10px">Advanced: paste lat,lng</button>
+        </div>
+        <div id="advanced-row" style="display:none;margin-top:8px">
+          <label style="font-weight:700;margin-top:6px">Lat,Lng (optional)</label>
+          <input id="latlng" placeholder="Or paste lat,lng (example: -27.4918,153.0463)">
+        </div>
+        <label style="font-weight:700;margin-top:6px">Image URL (optional)</label>
+        <input id="image" placeholder="https://...jpg">
+        <label style="font-weight:700;margin-top:6px">External link (optional)</label>
+        <input id="link" placeholder="https://...">
+        <label style="font-weight:700;margin-top:6px">Short description (optional)</label>
+        <textarea id="desc" placeholder="A short sentence about this place"></textarea>
+
+        <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:10px">
+          <button type="button" class="btn-ghost" id="cancel">Cancel</button>
+          <button type="submit" class="btn-primary">Geocode & Add</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Add Photo modal -->
+  <div id="photo-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="card" role="document">
+      <h3 style="margin:0;color:#ffd27a">Add Photo to Place</h3>
+      <form id="photo-form" style="margin-top:12px">
+        <input id="photo-url" placeholder="Public image URL (paste Oncord media link here)" required>
+        <input id="photo-credit" placeholder="Photographer / credit (e.g. Tracie Tee)">
+        <div style="font-size:0.9rem;color:#cfe8ff;margin-top:8px">If you don’t have a URL: upload the image to your Oncord Media Manager and paste the public file URL here.</div>
+        <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:10px">
+          <button type="button" class="btn-ghost" id="photo-cancel">Cancel</button>
+          <button type="submit" class="btn-primary">Attach Photo</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Place added ✔</div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+
+  <script>
+  (function(){
+    /* Map + basemaps (no Stamen/Toner) */
+    const map = L.map('rollo-map',{scrollWheelZoom:true});
+    const base = {
+      osm: L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap contributors'}),
+      sat: L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{attribution:'Esri'})
+    };
+    base.osm.addTo(map);
+
+    const cluster = L.markerClusterGroup();
+    map.addLayer(cluster);
+
+    /* Starter places */
+    const places = [
+      { title:"Rollo Park (Norman Park)", lat:-27.4918, lng:153.0463, img:"https://hawthornenews.com.au/wp-content/uploads/2022/09/rollo-park-tribute.jpg", link:"https://hawthornenews.com.au/norman-parks-rollo-park-tribute-to-a-music-legend/", desc:"Community memorial park named in Rollo's honour.", year:2022 },
+      { title:"The Zoo (Fortitude Valley)", lat:-27.4682, lng:153.0329, img:"", link:"https://thezoo.com.au/", desc:"Legendary live music venue.", year:1990 },
+      { title:"Ric's Bar (Fortitude Valley)", lat:-27.4707, lng:153.0355, img:"", link:"https://ricsbar.com.au/", desc:"Historic pub & Blowhard gig location.", year:1990 },
+      { title:"Mary Street Warehouse (historic)", lat:-27.4690, lng:153.0240, img:"", link:"https://brisbanepunkarchive.com/venues/mary-street-warehouse", desc:"Warehouse venue remembered in local punk history.", year:1990 },
+      { title:"Splurt Records (label area)", lat:-27.4698, lng:153.0251, img:"", link:"", desc:"Splurt Records — Rollo's DIY label.", year:1992 },
+      { title:"The Tivoli (tribute events)", lat:-27.4609, lng:153.0284, img:"", link:"https://thetivoli.com.au/", desc:"Venue for major tribute events.", year:2021 },
+      { title:"4ZZZ Community Radio", lat:-27.4693, lng:153.0308, img:"https://4zzz.org.au/wp-content/uploads/brizpunk-archive.jpg", link:"https://4zzz.org.au/", desc:"Community radio station", year:1990 }
+    ];
+
+    /* Press */
+    const pressLinks = [
+      { title:"Blowhard’s Brentyn 'Rollo' Rollason Has Died — Scenestr", url:"https://scenestr.com.au/music/blowhard-s-brentyn-rollo-rollason-has-died", thumb:"https://scenestr.com.au/images/stories/music/B/Blowhard/Rollo-2017-credit-Tracie-Tee.jpg", year:2019, excerpt:"Reflective obituary about Rollo’s life onstage and his role in Brisbane’s indie scene." },
+      { title:"Frontman of Revered Brisbane Band Blowhard Passes Away — Oztix / TheMusic", url:"https://www.oztix.com.au/news/archive/2019/04/23/frontman-of-revered-brisbane-band-blowhard-brentyn-rollo-rollason-passes-away-themusic/", thumb:"https://www.oztix.com.au/assets/images/og_image.png", year:2019, excerpt:"Tribute with quotes from peers and context about Blowhard’s live legacy." },
+      { title:"Norman Park’s Rollo Park: Tribute to a Music Legend — Hawthorne News", url:"https://hawthornenews.com.au/norman-parks-rollo-park-tribute-to-a-music-legend/", thumb:"https://hawthornenews.com.au/wp-content/uploads/2022/09/rollo-park-tribute.jpg", year:2022, excerpt:"Community piece about the naming of Rollo Park and tribute events." },
+      { title:"Tributes Pour In For Blowhard Frontman — Brisbane Times", url:"https://www.brisbanetimes.com.au/national/queensland/tributes-pour-in-for-blowhard-frontman-20190422-p51g5k.html", thumb:"https://www.brisbanetimes.com.au/content/dam/images/3/o/0/5/q/image.related.thumbnail.320x214.gpgh4y.png/1555946767340.jpg", year:2019, excerpt:"Local mainstream coverage with quotes from the community." }
+    ];
+
+    /* Helpers */
+    function escapeHtml(s){ return (s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]); }
+    function popupHtml(p){ const t='<strong style="color:#ffd27a">'+escapeHtml(p.title)+'</strong>'; const d=p.desc?'<div style="color:#dfeaf6;margin-top:6px">'+escapeHtml(p.desc)+'</div>':''; const img=p.img?('<img src="'+p.img+'" class="popup-img" alt="'+escapeHtml(p.title)+'">') : ''; const link=p.link?('<div style="margin-top:8px"><a href="'+p.link+'" target="_blank" rel="noopener noreferrer" style="color:#ffd27a;font-weight:700">More →</a></div>') : ''; return '<div style="min-width:220px">'+t+d+img+link+'</div>'; }
+    function addPlaceToMap(p){ const m=L.marker([p.lat,p.lng]); m.bindPopup(popupHtml(p)); cluster.addLayer(m); p._marker=m; }
+
+    /* Initial */
+    places.forEach(addPlaceToMap);
+    if(cluster.getLayers().length) map.fitBounds(cluster.getBounds().pad(0.15));
+
+    /* Basemap */
+    document.getElementById('basemap').addEventListener('change', function(){ const v=this.value; Object.values(base).forEach(b=>{ if(map.hasLayer(b)) map.removeLayer(b); }); base[v].addTo(map); });
+
+    /* Sidebar / Places */
+    const placesListEl = document.getElementById('places-list');
+    function renderPlaces(filterText){
+      placesListEl.innerHTML=''; const filter=(filterText||'').toLowerCase();
+      places.forEach((p,idx)=>{ const text=(p.title+' '+(p.desc||'')+' '+(p.year||'')).toLowerCase(); if(filter && !text.includes(filter)) return;
+        const card=document.createElement('article'); card.className='place-card';
+        const thumb=document.createElement('div'); thumb.className='place-thumb';
+        if(p.img){ const im=document.createElement('img'); im.src=p.img; im.alt=p.title; thumb.appendChild(im); } else { thumb.innerHTML='<svg width="86" height="66" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 86 66"><rect width="86" height="66" fill="#04101a"/><text x="50%" y="50%" fill="#7c98b6" font-size="10" font-family="Arial" text-anchor="middle" dominant-baseline="middle">No image</text></svg>'; }
+        const meta=document.createElement('div'); meta.className='place-meta';
+        const h=document.createElement('h4'); h.textContent=p.title + (p.year ? (' • ' + p.year) : '');
+        const pdesc=document.createElement('p'); pdesc.textContent=p.desc || '';
+        meta.appendChild(h); meta.appendChild(pdesc);
+        const actions=document.createElement('div'); actions.className='place-actions';
+        const showBtn=document.createElement('button'); showBtn.className='btn btn-primary'; showBtn.textContent='Show on map';
+        showBtn.addEventListener('click', ()=>{ if(p._marker){ map.panTo(p._marker.getLatLng(),{animate:true}); p._marker.openPopup(); } });
+        const photoBtn=document.createElement('button'); photoBtn.className='btn btn-ghost'; photoBtn.textContent='Add photo';
+        photoBtn.addEventListener('click', ()=>{ openPhotoModal(idx); });
+        actions.appendChild(showBtn); actions.appendChild(photoBtn);
+        meta.appendChild(actions); card.appendChild(thumb); card.appendChild(meta); placesListEl.appendChild(card);
+      });
+    }
+    renderPlaces();
+    document.getElementById('search').addEventListener('input', function(){ renderPlaces(this.value); });
+
+    /* Tabs */
+    const tabPlacesBtn=document.getElementById('tab-places'); const tabPressBtn=document.getElementById('tab-press');
+    const panelPlaces=document.getElementById('tab-places-panel'); const panelPress=document.getElementById('tab-press-panel');
+    tabPlacesBtn.addEventListener('click', ()=>{ tabPlacesBtn.classList.add('active'); tabPressBtn.classList.remove('active'); panelPlaces.style.display='block'; panelPress.style.display='none'; });
+    tabPressBtn.addEventListener('click', ()=>{ tabPressBtn.classList.add('active'); tabPlacesBtn.classList.remove('active'); panelPlaces.style.display='none'; panelPress.style.display='block'; renderPress(); });
+
+    function renderPress(){ const pressListEl=document.getElementById('press-list'); pressListEl.innerHTML=''; pressLinks.forEach(p=>{ const item=document.createElement('div'); item.className='press-item'; const th=document.createElement('div'); th.className='press-thumb'; if(p.thumb){ const im=document.createElement('img'); im.src=p.thumb; im.alt=p.title; th.appendChild(im);} else { th.innerHTML='<div style="width:80px;height:60px;background:#04101a"></div>';} const meta=document.createElement('div'); meta.style.flex='1'; const a=document.createElement('a'); a.href=p.url; a.target='_blank'; a.rel='noopener noreferrer'; a.style.color='#ffd27a'; a.style.fontWeight='800'; a.textContent=p.title; const ex=document.createElement('div'); ex.style.color='#cfe8ff'; ex.style.marginTop='6px'; ex.style.fontSize='0.9rem'; ex.textContent=p.excerpt; meta.appendChild(a); meta.appendChild(ex); item.appendChild(th); item.appendChild(meta); pressListEl.appendChild(item); }); }
+
+    /* Compact toggle */
+    const compactBtn=document.getElementById('btn-compact'); compactBtn.addEventListener('click', function(){ document.getElementById('map-area').classList.toggle('map-compact'); setTimeout(()=>map.invalidateSize(),220); compactBtn.textContent=document.getElementById('map-area').classList.contains('map-compact') ? 'Expand Map' : 'Compact Map'; });
+
+    /* Modals & Advanced toggle */
+    const modal=document.getElementById('modal'); document.getElementById('btn-add').addEventListener('click', ()=>{ modal.style.display='flex'; modal.setAttribute('aria-hidden','false'); document.getElementById('advanced-row').style.display='none'; });
+    document.getElementById('cancel').addEventListener('click', ()=>{ modal.style.display='none'; modal.setAttribute('aria-hidden','true'); });
+    document.getElementById('advanced-toggle').addEventListener('click', ()=>{ const r=document.getElementById('advanced-row'); r.style.display = r.style.display === 'block' ? 'none' : 'block'; });
+
+    async function geocode(q){ if(!q) return null; try{ await new Promise(r=>setTimeout(r,450)); const url='https://nominatim.openstreetmap.org/search?format=json&limit=1&q='+encodeURIComponent(q); const res=await fetch(url,{headers:{'Accept':'application/json'}}); if(!res.ok) return null; const data=await res.json(); if(!data||!data.length) return null; return {lat:parseFloat(data[0].lat), lng:parseFloat(data[0].lon), display_name:data[0].display_name}; }catch(e){console.warn(e);return null} }
+
+    document.getElementById('add-form').addEventListener('submit', async function(e){ e.preventDefault(); const title=document.getElementById('title').value.trim(); const address=document.getElementById('address').value.trim(); const latlng=document.getElementById('latlng').value.trim(); const img=document.getElementById('image').value.trim(); const link=document.getElementById('link').value.trim(); const desc=document.getElementById('desc').value.trim(); if(!title||!address){ alert('Please provide both a title and an address.'); return; } let lat=null,lng=null; if(latlng){ const parts=latlng.split(',').map(s=>s.trim()); if(parts.length===2 && !isNaN(parts[0]) && !isNaN(parts[1])){ lat=parseFloat(parts[0]); lng=parseFloat(parts[1]); } else { alert('Invalid lat,lng format. Use -27.4918,153.0463'); return; } } else { const g=await geocode(address); if(!g){ alert('Address not found - try more detail or use Advanced lat,lng.'); return; } lat=g.lat; lng=g.lng; } const p={ title, lat, lng, img, link, desc, year:new Date().getFullYear() }; places.push(p); addPlaceToMap(p); renderPlaces(); modal.style.display='none'; modal.setAttribute('aria-hidden','true'); this.reset(); setTimeout(()=>{ map.invalidateSize(); map.panTo([lat,lng],{animate:true}); },200); showToast('Place added — thank you!'); });
+
+    /* Add photo */
+    let photoTargetIndex=null; const photoModal=document.getElementById('photo-modal'); const photoForm=document.getElementById('photo-form'); document.getElementById('photo-cancel').addEventListener('click', ()=>{ photoModal.style.display='none'; photoModal.setAttribute('aria-hidden','true'); photoForm.reset(); });
+    function openPhotoModal(placeIndex){ photoTargetIndex=placeIndex; photoModal.style.display='flex'; photoModal.setAttribute('aria-hidden','false'); }
+    photoForm.addEventListener('submit', function(e){ e.preventDefault(); const url=document.getElementById('photo-url').value.trim(); const credit=document.getElementById('photo-credit').value.trim(); if(!url){ alert('Please paste the image URL (public).'); return; } if(photoTargetIndex===null){ alert('No place selected'); return; } const p=places[photoTargetIndex]; p.img=url; p.photoCredit=credit; if(p._marker){ p._marker.bindPopup(popupHtml(p)); } renderPlaces(document.getElementById('search').value||''); photoModal.style.display='none'; photoModal.setAttribute('aria-hidden','true'); photoForm.reset(); showToast('Photo attached — thank you!'); });
+
+    /* Export button removed — admin export intentionally hidden */
+
+    /* Toast */
+    const toast=document.getElementById('toast'); function showToast(msg='Saved'){ toast.textContent=msg; toast.style.display='block'; setTimeout(()=>toast.style.display='none',3000); }
+
+    /* Close modals on Escape */
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ if(modal.style.display==='flex'){ modal.style.display='none'; modal.setAttribute('aria-hidden','true'); } if(photoModal.style.display==='flex'){ photoModal.style.display='none'; photoModal.setAttribute('aria-hidden','true'); } }});
+
+    console.log('Rollo map ready. Export removed, volunteer text hidden.');
+    window.renderPlaces = renderPlaces; window.renderPress = renderPress;
+  })();
+  </script>
+</body>
+</html>

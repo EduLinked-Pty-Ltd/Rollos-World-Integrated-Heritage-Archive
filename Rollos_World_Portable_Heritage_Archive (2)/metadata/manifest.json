@@ -1,0 +1,11 @@
+{
+  "status": "PREPARED_NOT_DEPLOYED",
+  "files": {
+    "media/asset-catalogue.json": "0cf16246db00e6d251e5e90857fa3f5789dd67a07e67032ea96019c3ec4181c3",
+    "media/reconciliation-report.json": "6c4520b36692752f0f40c0a3ad6028f2f0125ff6148f686b632dc57293df78c9",
+    "evidence/RW_REG06_poster_attribution_delta.csv": "fff71c9f2bceabbb8e965f7c8fad221c1cb904fb78e1b25198917b9075d71a64",
+    "evidence/original/asset-catalogue.json": "3bb2787685219ac70cbb9cd246cfcb673304a5732fcd8c47da9f7eaddb14bc6e",
+    "evidence/original/reconciliation-report.json": "c12994eeca030baf991c58310ad18aebc1eba971b9b49bfb3768702c2a7bfe3d",
+    "README.txt": "996071dfa3dbaaf0d706eb501f0752b2e5f0754f503c6aecfc6cf34071837477"
+  }
+}

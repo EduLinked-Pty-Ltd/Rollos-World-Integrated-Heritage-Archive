@@ -1,0 +1,68 @@
+[
+  {
+    "pack_id": "RW-PACK-BRISBANE",
+    "title": "Brisbane City heritage evidence",
+    "jurisdiction": "Brisbane City",
+    "level": "local",
+    "file": "brisbane-city.html",
+    "opportunities": [
+      "RW-FUND-BCC-CS-2026"
+    ],
+    "significance": "Market Day posters document community radio promotion and visual design across venues and decades. The 2005 4ZZZ programme guide records Rollo’s role within a wider community broadcasting schedule.",
+    "activity": "An accessible exhibition about community broadcasting, poster art and independent music, with a preservation and oral history component.",
+    "beneficiaries": "Potential beneficiaries include Brisbane music and radio communities, artists, local audiences and people who need accessible interpretation.",
+    "register_id": "RW-REG-10",
+    "asset_ids": [
+      "RW-4b4dca0f54db1df8",
+      "RW-e93bcba4520e7a40",
+      "RW-a840c51eaf9fc63a",
+      "RW-68d503907f8fc73c",
+      "RW-c742d044872b4281",
+      "RW-cab032771886e864",
+      "RW-61b5c6269347a356",
+      "RW-9b36670717566f08",
+      "RW-1fa5a804cf7d67c2",
+      "RW-31c7a57f7c546d23",
+      "RW-22a60932d5540416",
+      "RW-67b4718fa5db4af0",
+      "RW-00186b47bd6ab3b3",
+      "RW-d519a97627cd809b",
+      "RW-4e0882c43477b33d",
+      "RW-06fbebc0804dd5dd",
+      "RW-507c664ff4107ca9",
+      "RW-1a7fad49aa4ae7c1",
+      "RW-fc2b3b23d2363a0e",
+      "RW-cdbb7a869948a105",
+      "RW-478d6cd929727df4",
+      "RW-c5f247cd692809cb",
+      "RW-056ce6a25d1193d1"
+    ],
+    "applicant": null,
+    "custodian": "Teish the Bird Publications",
+    "delivery_partner": null,
+    "preservation_needs": "Resolve rights and credits, preserve master files and document source occurrences. Prepare accessible descriptions and transcripts for selected exhibit material.",
+    "evidence_scope": "Private working evidence. Local association is not an eligibility assessment."
+  },
+  {
+    "pack_id": "RW-PACK-IPSWICH",
+    "title": "Ipswich City heritage evidence",
+    "jurisdiction": "Ipswich City",
+    "level": "local and regional",
+    "file": "ipswich-city.html",
+    "opportunities": [
+      "RW-FUND-ICC-RADF-2027"
+    ],
+    "significance": "The packaged Ipswich and Bremer music-scene document provides regional context. Ipswich-specific performances by Rollo remain an open research question.",
+    "activity": "An accessible local music history listening session or exhibit co-developed with Ipswich contributors.",
+    "beneficiaries": "Potential beneficiaries include Ipswich artists, audiences and local history groups. Local demand and delivery capacity need confirmation.",
+    "register_id": "RW-REG-10",
+    "asset_ids": [
+      "RW-8e6b176171c9ccec"
+    ],
+    "applicant": null,
+    "custodian": "Teish the Bird Publications",
+    "delivery_partner": null,
+    "preservation_needs": "Resolve rights and credits, preserve master files and document source occurrences. Prepare accessible descriptions and transcripts for selected exhibit material.",
+    "evidence_scope": "Private working evidence. Local association is not an eligibility assessment."
+  }
+]

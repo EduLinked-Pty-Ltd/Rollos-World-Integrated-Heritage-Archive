@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title>Future skyline feedback – punk edition</title>
+  <desc>Pulsing skyline with feedback loops and neon sound grids.</desc>
+  <defs>
+    <linearGradient id="skylineBg" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#04000a" />
+      <stop offset="50%" stop-color="#19003a" />
+      <stop offset="100%" stop-color="#300056" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#skylineBg)" />
+  <g stroke="#00f0ff" stroke-width="4" opacity="0.5">
+    <path d="M80 120 H560" />
+    <path d="M80 180 H560" />
+    <path d="M80 240 H560" />
+    <path d="M80 300 H560" />
+    <path d="M80 360 H560" />
+  </g>
+  <g fill="#ff0099" opacity="0.85">
+    <rect x="100" y="220" width="60" height="160" />
+    <rect x="170" y="180" width="70" height="200" />
+    <rect x="250" y="200" width="80" height="180" />
+    <rect x="340" y="150" width="80" height="230" />
+    <rect x="430" y="220" width="70" height="160" />
+    <rect x="510" y="190" width="60" height="190" />
+  </g>
+  <g stroke="#39ff14" stroke-width="8" stroke-dasharray="16 12">
+    <path d="M80 380 L560 380" />
+    <path d="M80 340 L560 340" />
+  </g>
+  <g stroke="#ffef0a" stroke-width="6" stroke-linecap="round">
+    <line x1="120" y1="120" x2="90" y2="70" />
+    <line x1="300" y1="100" x2="270" y2="60" />
+    <line x1="480" y1="120" x2="520" y2="70" />
+  </g>
+  <g fill="none" stroke="#00f0ff" stroke-width="8">
+    <path d="M80 260 Q200 140 320 260 T560 260" />
+  </g>
+</svg>

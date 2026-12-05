@@ -1,0 +1,57 @@
+asset_id,document_id,page_label,basis,status,content_match_score
+RW-65ede60a940b6ceb,RW-056ce6a25d1193d1,33,Rendered original PDF page 33; original damaged bytes retained; exact original crop not asserted,RECOVERED_PAGE_NEW_REPRESENTATION,
+RW-c53d391b4b8abf1c,RW-056ce6a25d1193d1,15,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99761
+RW-ca9a51ae7f2ba920,RW-056ce6a25d1193d1,17,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99221
+RW-00464252a927345e,RW-056ce6a25d1193d1,23,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99676
+RW-86b7ef1f4f7ffb84,RW-056ce6a25d1193d1,18,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99387
+RW-4349a69daeeb8f34,RW-056ce6a25d1193d1,6,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99645
+RW-dd5bbb9679f2dcfc,RW-056ce6a25d1193d1,13,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99447
+RW-118314308fd0d3ba,RW-056ce6a25d1193d1,32,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99136
+RW-fae77d28d2654706,RW-056ce6a25d1193d1,7,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99644
+RW-bb08a057e2df9b7a,RW-056ce6a25d1193d1,14,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99639
+RW-a9af07113101c181,RW-056ce6a25d1193d1,16,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99126
+RW-28f4f9fc8757880c,RW-056ce6a25d1193d1,20,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99138
+RW-96570aac9d7ea6c2,RW-056ce6a25d1193d1,36,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99708
+RW-6f85a374cbc62e86,RW-056ce6a25d1193d1,5,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99821
+RW-2c9d115d570c64c2,RW-056ce6a25d1193d1,27,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99758
+RW-89903b6799ddead9,RW-056ce6a25d1193d1,22,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99585
+RW-a1ca834c5f38edf6,RW-056ce6a25d1193d1,26,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99404
+RW-ca0b292cccff00cf,RW-056ce6a25d1193d1,3,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.9923
+RW-a5c1befa1ecab159,RW-056ce6a25d1193d1,12,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99799
+RW-0c679ce6a2081184,RW-056ce6a25d1193d1,35,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99788
+RW-3efce080194263b2,RW-056ce6a25d1193d1,30,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99607
+RW-e3cff1ad481bad38,RW-056ce6a25d1193d1,25,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99857
+RW-a6c8a8173a931abc,RW-056ce6a25d1193d1,1,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99603
+RW-bbf243cc859f6a3b,RW-056ce6a25d1193d1,11,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99378
+RW-6ae9b4406394b999,RW-056ce6a25d1193d1,10,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.98934
+RW-dbc7ab8c88c02f43,RW-056ce6a25d1193d1,28,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99266
+RW-1253eed5d0c80ad0,RW-056ce6a25d1193d1,8,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99858
+RW-8bd2a9142912a1eb,RW-056ce6a25d1193d1,29,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99072
+RW-1030d8db30726f05,RW-056ce6a25d1193d1,34,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.98945
+RW-e376d7501e806fa6,RW-056ce6a25d1193d1,21,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.98848
+RW-f59f4114b5e74182,RW-056ce6a25d1193d1,19,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99282
+RW-a9fd9f6158f81c28,RW-056ce6a25d1193d1,24,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99693
+RW-57bcc94b14f11a00,RW-056ce6a25d1193d1,2,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99602
+RW-123279f0564b1c62,RW-056ce6a25d1193d1,31,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99724
+RW-a635499c4236b217,RW-056ce6a25d1193d1,4,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.98846
+RW-3cebdc29aa94b3ee,RW-056ce6a25d1193d1,9,claimed PDF page rendered and compared; full-page correlation or multiscale crop matching,CONTENT_MATCH_HIGH_CONFIDENCE,0.99148
+RW-12c387714064800c,RW-056ce6a25d1193d1,35,Side-by-side visual inspection of original PDF page and extracted crop,VISUALLY_CONFIRMED_PAGE_CROP,0.64063
+RW-95703e6dae917fc3,RW-056ce6a25d1193d1,12,Side-by-side visual inspection of original PDF page and extracted crop,VISUALLY_CONFIRMED_PAGE_CROP,0.81991
+RW-970eacbb7499ea86,RW-056ce6a25d1193d1,27,Side-by-side visual inspection of original PDF page and extracted crop,VISUALLY_CONFIRMED_PAGE_CROP,0.76784
+RW-a08886c5005d8724,RW-056ce6a25d1193d1,11,Side-by-side visual inspection of original PDF page and extracted crop,VISUALLY_CONFIRMED_PAGE_CROP,0.74039
+RW-e5250bd7139d2d7e,RW-056ce6a25d1193d1,13,Side-by-side visual inspection of original PDF page and extracted crop,VISUALLY_CONFIRMED_PAGE_CROP,0.79198
+RW-277ce20b184ebd35,RW-056ce6a25d1193d1,25,Side-by-side visual inspection of original PDF page and extracted crop,VISUALLY_CONFIRMED_PAGE_CROP,0.48924
+RW-b9c6c3d371057d2c,RW-056ce6a25d1193d1,11,Side-by-side visual inspection of original PDF page and extracted crop,VISUALLY_CONFIRMED_PAGE_CROP,0.7751
+RW-5877aef79962cf60,RW-056ce6a25d1193d1,24,Side-by-side visual inspection of original PDF page and extracted crop,VISUALLY_CONFIRMED_PAGE_CROP,0.76814
+RW-78c078625ac4ae95,RW-056ce6a25d1193d1,25,Side-by-side visual inspection of original PDF page and extracted crop,VISUALLY_CONFIRMED_PAGE_CROP,0.80077
+RW-05b6a747505e37f7,RW-056ce6a25d1193d1,13,Side-by-side visual inspection of original PDF page and extracted crop,VISUALLY_CONFIRMED_PAGE_CROP,0.85211
+RW-6baa8b3510ee7082,RW-056ce6a25d1193d1,27,Side-by-side visual inspection of original PDF page and extracted crop,VISUALLY_CONFIRMED_PAGE_CROP,0.76127
+RW-d157222deb003caf,RW-056ce6a25d1193d1,12,Side-by-side visual inspection of original PDF page and extracted crop,VISUALLY_CONFIRMED_PAGE_CROP,0.68392
+RW-3da38f5538f3607a,RW-056ce6a25d1193d1,25,Side-by-side visual inspection of original PDF page and extracted crop,VISUALLY_CONFIRMED_PAGE_CROP,0.43383
+RW-834222b24cf2ff24,RW-056ce6a25d1193d1,23,Side-by-side visual inspection of original PDF page and extracted crop,VISUALLY_CONFIRMED_PAGE_CROP,0.76948
+RW-0e6c6291d3fe12f0,RW-056ce6a25d1193d1,27,Side-by-side visual inspection of original PDF page and extracted crop,VISUALLY_CONFIRMED_PAGE_CROP,0.76511
+RW-0c9d0f1cc98d2fe6,RW-056ce6a25d1193d1,13,Side-by-side visual inspection of original PDF page and extracted crop,VISUALLY_CONFIRMED_PAGE_CROP,0.84513
+RW-f894fec74466077b,RW-056ce6a25d1193d1,12,Side-by-side visual inspection of original PDF page and extracted crop,VISUALLY_CONFIRMED_PAGE_CROP,0.77513
+RW-d3441cb0386fe018,RW-056ce6a25d1193d1,15,Side-by-side visual inspection of original PDF page and extracted crop,VISUALLY_CONFIRMED_PAGE_CROP,0.79358
+RW-c39440b4f1be761e,RW-056ce6a25d1193d1,15,Side-by-side visual inspection of original PDF page and extracted crop,VISUALLY_CONFIRMED_PAGE_CROP,0.86236
+RW-b2076f99a03d5c7e,RW-056ce6a25d1193d1,35,Side-by-side visual inspection of original PDF page and extracted crop,VISUALLY_CONFIRMED_PAGE_CROP,0.5442

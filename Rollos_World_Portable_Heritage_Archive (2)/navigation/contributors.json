@@ -1,0 +1,323 @@
+[
+  {
+    "name": "4ZZZ",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "organisation",
+    "contributor_id": "RW-CONTRIBUTOR-ce9a92545bf83c42",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Ace",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-a467da82da540f56",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Andrew Dove",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-f84841412d888f6a",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Andy Kwala",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-4c41691ef2e3b5fb",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Angus Ross",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-fa679bb81db475d3",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Bad Ronald",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "band",
+    "contributor_id": "RW-CONTRIBUTOR-89aa531bc2f5c27c",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Ben Lockens",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-99d410e2df672bbe",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Blowhard",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "band",
+    "contributor_id": "RW-CONTRIBUTOR-2a677bbd546ad121",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Brett Williams",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-567cf9ee82bdedb5",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Brett Williams (art)",
+    "credited_assets": [
+      "RW-507c664ff4107ca9"
+    ],
+    "status": "retained_credit",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-d53eda1e677f4031",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Chris Long / Straight No Chaser",
+    "credited_assets": [
+      "RW-1fa5a804cf7d67c2"
+    ],
+    "status": "retained_credit",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-1a3923dc8e805a25",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Eccentric Arts",
+    "credited_assets": [
+      "RW-4e0882c43477b33d",
+      "RW-1a7fad49aa4ae7c1"
+    ],
+    "status": "retained_credit",
+    "entity_type": "organisation",
+    "contributor_id": "RW-CONTRIBUTOR-792a72bba24db07b",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Fred Band",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "band",
+    "contributor_id": "RW-CONTRIBUTOR-9669681051d5ebab",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Geoff Chaplin",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-f74f2b47fecd078c",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Glen Andrews",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-fc1b094f86eb22f7",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Glen Damro",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-a0787d782dc81201",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Ian Davies",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-64f81aaabc57c7e2",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "John Willsteed",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-fab76cec6450773f",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Kara Cook",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-ec8b0732de1c9b03",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Leroy Bath",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-7f1c8df1b6117771",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Mike Mungas",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-d2fa2c6192bfe713",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Paul O’Brien",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-103fcc0504bfd89f",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Phil Parker",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-e308f450c5482810",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Phill Wilson (chucknee)",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-ab88dc19f6d6d801",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Ponsonby Press",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "organisation",
+    "contributor_id": "RW-CONTRIBUTOR-9d79b0eb2a3ce092",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Robert Lee",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-446b5f73f7d9d15b",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Rollo",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "person",
+    "contributor_id": "RW-CONTRIBUTOR-ac9688031c1bdc1e",
+    "source": "evidence/RW_attribution_receipt.docx",
+    "aliases": [
+      "Brentyn Rollason"
+    ]
+  },
+  {
+    "name": "Sally Hart",
+    "credited_assets": [
+      "RW-4b4dca0f54db1df8"
+    ],
+    "status": "retained_credit",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-f4bf277f2e03b123",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Scott Melville",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-e35539c5b45dae6f",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Scott Philips",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-3980b6a1eb96b4ed",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Splurt Records",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "organisation",
+    "contributor_id": "RW-CONTRIBUTOR-3c1a251d622c702f",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Tracie Tee",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-b92f02165274608e",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Tyler Jenke",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-0dc5b6f9167f65ee",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Victor",
+    "credited_assets": [],
+    "status": "research_lead",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-6c00e6ff6ea6bcc6",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Will @ Eccentric Arts (design)",
+    "credited_assets": [
+      "RW-507c664ff4107ca9"
+    ],
+    "status": "retained_credit",
+    "entity_type": "unclassified contributor",
+    "contributor_id": "RW-CONTRIBUTOR-d84ff116e79ac5b8",
+    "source": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "name": "Rollo’s World",
+    "contributor_id": "RW-CONTRIBUTOR-040169d58fc0ae01",
+    "entity_type": "organisation or project identity",
+    "status": "archive_role_confirmed",
+    "role": "Independent cultural identity",
+    "source": "evidence/RW_attribution_receipt.docx",
+    "credited_assets": []
+  },
+  {
+    "name": "Teish the Bird Publications",
+    "contributor_id": "RW-CONTRIBUTOR-ccc3816cad8eda6c",
+    "entity_type": "organisation or project identity",
+    "status": "archive_role_confirmed",
+    "role": "Publisher and archival custodian",
+    "source": "evidence/RW_attribution_receipt.docx",
+    "credited_assets": []
+  },
+  {
+    "name": "EduLinked",
+    "contributor_id": "RW-CONTRIBUTOR-2798cac8171936f0",
+    "entity_type": "organisation or project identity",
+    "status": "archive_role_confirmed",
+    "role": "Website designer",
+    "source": "evidence/RW_attribution_receipt.docx",
+    "credited_assets": []
+  }
+]

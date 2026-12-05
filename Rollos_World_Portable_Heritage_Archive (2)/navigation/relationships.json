@@ -1,0 +1,1456 @@
+[
+  {
+    "source": "RW-4b4dca0f54db1df8",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 1,
+    "evidence": "SLQ HPT MUS 915; https://www.slq.qld.gov.au/blog/4zzz-50-years-people-powered-radio"
+  },
+  {
+    "source": "RW-4b4dca0f54db1df8",
+    "target": "RW-CONTRIBUTOR-f4bf277f2e03b123",
+    "type": "credited_creator",
+    "evidence": "SLQ HPT MUS 915; https://www.slq.qld.gov.au/blog/4zzz-50-years-people-powered-radio",
+    "retained_target_label": "Sally Hart"
+  },
+  {
+    "source": "RW-e93bcba4520e7a40",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 2,
+    "evidence": "No confirmed creator credit in this review"
+  },
+  {
+    "source": "RW-a840c51eaf9fc63a",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 3,
+    "evidence": "No confirmed creator credit in this review"
+  },
+  {
+    "source": "RW-68d503907f8fc73c",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 5,
+    "evidence": "No confirmed creator credit in this review"
+  },
+  {
+    "source": "RW-c742d044872b4281",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 4,
+    "evidence": "No confirmed creator credit in this review"
+  },
+  {
+    "source": "RW-cab032771886e864",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 6,
+    "evidence": "No confirmed creator credit in this review"
+  },
+  {
+    "source": "RW-9b36670717566f08",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 8,
+    "evidence": "No confirmed creator credit in this review"
+  },
+  {
+    "source": "RW-1fa5a804cf7d67c2",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 9,
+    "evidence": "Printed illustration credit at bottom"
+  },
+  {
+    "source": "RW-1fa5a804cf7d67c2",
+    "target": "RW-CONTRIBUTOR-1a3923dc8e805a25",
+    "type": "credited_creator",
+    "evidence": "Printed illustration credit at bottom",
+    "retained_target_label": "Chris Long / Straight No Chaser"
+  },
+  {
+    "source": "RW-61b5c6269347a356",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 7,
+    "evidence": "No confirmed creator credit in this review"
+  },
+  {
+    "source": "RW-31c7a57f7c546d23",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 10,
+    "evidence": "No confirmed creator credit in this review"
+  },
+  {
+    "source": "RW-22a60932d5540416",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 11,
+    "evidence": "No confirmed creator credit in this review"
+  },
+  {
+    "source": "RW-67b4718fa5db4af0",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 12,
+    "evidence": "No confirmed creator credit in this review"
+  },
+  {
+    "source": "RW-00186b47bd6ab3b3",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 13,
+    "evidence": "No confirmed creator credit in this review"
+  },
+  {
+    "source": "RW-d519a97627cd809b",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 14,
+    "evidence": "No confirmed creator credit in this review"
+  },
+  {
+    "source": "RW-4e0882c43477b33d",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 15,
+    "evidence": "Printed art and design credit"
+  },
+  {
+    "source": "RW-4e0882c43477b33d",
+    "target": "RW-CONTRIBUTOR-792a72bba24db07b",
+    "type": "credited_creator",
+    "evidence": "Printed art and design credit",
+    "retained_target_label": "Eccentric Arts"
+  },
+  {
+    "source": "RW-06fbebc0804dd5dd",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 16,
+    "evidence": "No confirmed creator credit in this review"
+  },
+  {
+    "source": "RW-507c664ff4107ca9",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 17,
+    "evidence": "Printed artwork/design credits"
+  },
+  {
+    "source": "RW-507c664ff4107ca9",
+    "target": "RW-CONTRIBUTOR-d53eda1e677f4031",
+    "type": "credited_creator",
+    "evidence": "Printed artwork/design credits",
+    "retained_target_label": "Brett Williams (art)"
+  },
+  {
+    "source": "RW-507c664ff4107ca9",
+    "target": "RW-CONTRIBUTOR-d84ff116e79ac5b8",
+    "type": "credited_creator",
+    "evidence": "Printed artwork/design credits",
+    "retained_target_label": "Will @ Eccentric Arts (design)"
+  },
+  {
+    "source": "RW-1a7fad49aa4ae7c1",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 18,
+    "evidence": "Printed art and design credit"
+  },
+  {
+    "source": "RW-1a7fad49aa4ae7c1",
+    "target": "RW-CONTRIBUTOR-792a72bba24db07b",
+    "type": "credited_creator",
+    "evidence": "Printed art and design credit",
+    "retained_target_label": "Eccentric Arts"
+  },
+  {
+    "source": "RW-fc2b3b23d2363a0e",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 19,
+    "evidence": "No confirmed creator credit in this review"
+  },
+  {
+    "source": "RW-cdbb7a869948a105",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 20,
+    "evidence": "No confirmed creator credit in this review"
+  },
+  {
+    "source": "RW-478d6cd929727df4",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 21,
+    "evidence": "No confirmed creator credit in this review"
+  },
+  {
+    "source": "RW-c5f247cd692809cb",
+    "target": "RW-3798c25a10426c32",
+    "type": "source_pdf_page",
+    "page": 22,
+    "evidence": "No confirmed creator credit in this review"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-65ede60a940b6ceb",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "33",
+      "basis": "Rendered original PDF page 33; original damaged bytes retained; exact original crop not asserted",
+      "status": "RECOVERED_PAGE_NEW_REPRESENTATION",
+      "content_match_score": ""
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-65ede60a940b6ceb",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "33"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-c53d391b4b8abf1c",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "15",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99761"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-c53d391b4b8abf1c",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "15"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-ca9a51ae7f2ba920",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "17",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99221"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-ca9a51ae7f2ba920",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "17"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-00464252a927345e",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "23",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99676"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-00464252a927345e",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "23"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-86b7ef1f4f7ffb84",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "18",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99387"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-86b7ef1f4f7ffb84",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "18"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-4349a69daeeb8f34",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "6",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99645"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-4349a69daeeb8f34",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "6"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-dd5bbb9679f2dcfc",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "13",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99447"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-dd5bbb9679f2dcfc",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "13"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-118314308fd0d3ba",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "32",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99136"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-118314308fd0d3ba",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "32"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-fae77d28d2654706",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "7",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99644"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-fae77d28d2654706",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "7"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-bb08a057e2df9b7a",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "14",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99639"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-bb08a057e2df9b7a",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "14"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-a9af07113101c181",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "16",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99126"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-a9af07113101c181",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "16"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-28f4f9fc8757880c",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "20",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99138"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-28f4f9fc8757880c",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "20"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-96570aac9d7ea6c2",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "36",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99708"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-96570aac9d7ea6c2",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "36"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-6f85a374cbc62e86",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "5",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99821"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-6f85a374cbc62e86",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "5"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-2c9d115d570c64c2",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "27",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99758"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-2c9d115d570c64c2",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "27"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-89903b6799ddead9",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "22",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99585"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-89903b6799ddead9",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "22"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-a1ca834c5f38edf6",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "26",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99404"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-a1ca834c5f38edf6",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "26"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-ca0b292cccff00cf",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "3",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.9923"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-ca0b292cccff00cf",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "3"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-a5c1befa1ecab159",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "12",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99799"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-a5c1befa1ecab159",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "12"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-0c679ce6a2081184",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "35",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99788"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-0c679ce6a2081184",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "35"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-3efce080194263b2",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "30",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99607"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-3efce080194263b2",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "30"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-e3cff1ad481bad38",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "25",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99857"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-e3cff1ad481bad38",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "25"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-a6c8a8173a931abc",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "1",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99603"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-a6c8a8173a931abc",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "1"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-bbf243cc859f6a3b",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "11",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99378"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-bbf243cc859f6a3b",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "11"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-6ae9b4406394b999",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "10",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.98934"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-6ae9b4406394b999",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "10"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-dbc7ab8c88c02f43",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "28",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99266"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-dbc7ab8c88c02f43",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "28"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-1253eed5d0c80ad0",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "8",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99858"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-1253eed5d0c80ad0",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "8"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-8bd2a9142912a1eb",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "29",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99072"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-8bd2a9142912a1eb",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "29"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-1030d8db30726f05",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "34",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.98945"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-1030d8db30726f05",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "34"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-e376d7501e806fa6",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "21",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.98848"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-e376d7501e806fa6",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "21"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-f59f4114b5e74182",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "19",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99282"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-f59f4114b5e74182",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "19"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-a9fd9f6158f81c28",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "24",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99693"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-a9fd9f6158f81c28",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "24"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-57bcc94b14f11a00",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "2",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99602"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-57bcc94b14f11a00",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "2"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-123279f0564b1c62",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "31",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99724"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-123279f0564b1c62",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "31"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-a635499c4236b217",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "4",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.98846"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-a635499c4236b217",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "4"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-3cebdc29aa94b3ee",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "9",
+      "basis": "claimed PDF page rendered and compared; full-page correlation or multiscale crop matching",
+      "status": "CONTENT_MATCH_HIGH_CONFIDENCE",
+      "content_match_score": "0.99148"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-3cebdc29aa94b3ee",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "9"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-12c387714064800c",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "35",
+      "basis": "Side-by-side visual inspection of original PDF page and extracted crop",
+      "status": "VISUALLY_CONFIRMED_PAGE_CROP",
+      "content_match_score": "0.64063"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-12c387714064800c",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "35"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-95703e6dae917fc3",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "12",
+      "basis": "Side-by-side visual inspection of original PDF page and extracted crop",
+      "status": "VISUALLY_CONFIRMED_PAGE_CROP",
+      "content_match_score": "0.81991"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-95703e6dae917fc3",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "12"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-970eacbb7499ea86",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "27",
+      "basis": "Side-by-side visual inspection of original PDF page and extracted crop",
+      "status": "VISUALLY_CONFIRMED_PAGE_CROP",
+      "content_match_score": "0.76784"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-970eacbb7499ea86",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "27"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-a08886c5005d8724",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "11",
+      "basis": "Side-by-side visual inspection of original PDF page and extracted crop",
+      "status": "VISUALLY_CONFIRMED_PAGE_CROP",
+      "content_match_score": "0.74039"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-a08886c5005d8724",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "11"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-e5250bd7139d2d7e",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "13",
+      "basis": "Side-by-side visual inspection of original PDF page and extracted crop",
+      "status": "VISUALLY_CONFIRMED_PAGE_CROP",
+      "content_match_score": "0.79198"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-e5250bd7139d2d7e",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "13"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-277ce20b184ebd35",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "25",
+      "basis": "Side-by-side visual inspection of original PDF page and extracted crop",
+      "status": "VISUALLY_CONFIRMED_PAGE_CROP",
+      "content_match_score": "0.48924"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-277ce20b184ebd35",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "25"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-b9c6c3d371057d2c",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "11",
+      "basis": "Side-by-side visual inspection of original PDF page and extracted crop",
+      "status": "VISUALLY_CONFIRMED_PAGE_CROP",
+      "content_match_score": "0.7751"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-b9c6c3d371057d2c",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "11"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-5877aef79962cf60",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "24",
+      "basis": "Side-by-side visual inspection of original PDF page and extracted crop",
+      "status": "VISUALLY_CONFIRMED_PAGE_CROP",
+      "content_match_score": "0.76814"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-5877aef79962cf60",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "24"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-78c078625ac4ae95",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "25",
+      "basis": "Side-by-side visual inspection of original PDF page and extracted crop",
+      "status": "VISUALLY_CONFIRMED_PAGE_CROP",
+      "content_match_score": "0.80077"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-78c078625ac4ae95",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "25"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-05b6a747505e37f7",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "13",
+      "basis": "Side-by-side visual inspection of original PDF page and extracted crop",
+      "status": "VISUALLY_CONFIRMED_PAGE_CROP",
+      "content_match_score": "0.85211"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-05b6a747505e37f7",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "13"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-6baa8b3510ee7082",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "27",
+      "basis": "Side-by-side visual inspection of original PDF page and extracted crop",
+      "status": "VISUALLY_CONFIRMED_PAGE_CROP",
+      "content_match_score": "0.76127"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-6baa8b3510ee7082",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "27"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-d157222deb003caf",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "12",
+      "basis": "Side-by-side visual inspection of original PDF page and extracted crop",
+      "status": "VISUALLY_CONFIRMED_PAGE_CROP",
+      "content_match_score": "0.68392"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-d157222deb003caf",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "12"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-3da38f5538f3607a",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "25",
+      "basis": "Side-by-side visual inspection of original PDF page and extracted crop",
+      "status": "VISUALLY_CONFIRMED_PAGE_CROP",
+      "content_match_score": "0.43383"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-3da38f5538f3607a",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "25"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-834222b24cf2ff24",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "23",
+      "basis": "Side-by-side visual inspection of original PDF page and extracted crop",
+      "status": "VISUALLY_CONFIRMED_PAGE_CROP",
+      "content_match_score": "0.76948"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-834222b24cf2ff24",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "23"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-0e6c6291d3fe12f0",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "27",
+      "basis": "Side-by-side visual inspection of original PDF page and extracted crop",
+      "status": "VISUALLY_CONFIRMED_PAGE_CROP",
+      "content_match_score": "0.76511"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-0e6c6291d3fe12f0",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "27"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-0c9d0f1cc98d2fe6",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "13",
+      "basis": "Side-by-side visual inspection of original PDF page and extracted crop",
+      "status": "VISUALLY_CONFIRMED_PAGE_CROP",
+      "content_match_score": "0.84513"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-0c9d0f1cc98d2fe6",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "13"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-f894fec74466077b",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "12",
+      "basis": "Side-by-side visual inspection of original PDF page and extracted crop",
+      "status": "VISUALLY_CONFIRMED_PAGE_CROP",
+      "content_match_score": "0.77513"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-f894fec74466077b",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "12"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-d3441cb0386fe018",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "15",
+      "basis": "Side-by-side visual inspection of original PDF page and extracted crop",
+      "status": "VISUALLY_CONFIRMED_PAGE_CROP",
+      "content_match_score": "0.79358"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-d3441cb0386fe018",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "15"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-c39440b4f1be761e",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "15",
+      "basis": "Side-by-side visual inspection of original PDF page and extracted crop",
+      "status": "VISUALLY_CONFIRMED_PAGE_CROP",
+      "content_match_score": "0.86236"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-c39440b4f1be761e",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "15"
+  },
+  {
+    "type": "retained_document_relationship",
+    "record": {
+      "asset_id": "RW-b2076f99a03d5c7e",
+      "document_id": "RW-056ce6a25d1193d1",
+      "page_label": "35",
+      "basis": "Side-by-side visual inspection of original PDF page and extracted crop",
+      "status": "VISUALLY_CONFIRMED_PAGE_CROP",
+      "content_match_score": "0.5442"
+    },
+    "source_file": "collection/RW-c0817a4501cf319b/document-relationships.csv",
+    "source": "RW-b2076f99a03d5c7e",
+    "target": "RW-056ce6a25d1193d1",
+    "page": "35"
+  },
+  {
+    "source": "RW-bbf5d41d488c55a7",
+    "target": "RW-65ede60a940b6ceb",
+    "type": "recovered_page_representation_of",
+    "evidence": "Recovery receipt. Exact original crop is unconfirmed.",
+    "source_document_id": "RW-056ce6a25d1193d1",
+    "page": 33
+  },
+  {
+    "source": "RW-4b4dca0f54db1df8",
+    "target": "RW-PLACE-a0069d8789d8ccbe",
+    "type": "depicts_or_advertises_event_at",
+    "evidence": "RW-3798c25a10426c32",
+    "status": "ARCHIVE_LABEL_CANDIDATE"
+  },
+  {
+    "source": "RW-4b4dca0f54db1df8",
+    "target": "RW-EVENT-58a021e6393dbff4",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "1"
+  },
+  {
+    "source": "RW-e93bcba4520e7a40",
+    "target": "RW-EVENT-a148bc7671d51651",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "2"
+  },
+  {
+    "source": "RW-a840c51eaf9fc63a",
+    "target": "RW-PLACE-96e7e7e2a823356f",
+    "type": "depicts_or_advertises_event_at",
+    "evidence": "RW-3798c25a10426c32",
+    "status": "ARCHIVE_LABEL_CANDIDATE"
+  },
+  {
+    "source": "RW-a840c51eaf9fc63a",
+    "target": "RW-EVENT-a1c06ea2748c9380",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "3"
+  },
+  {
+    "source": "RW-68d503907f8fc73c",
+    "target": "RW-PLACE-c24d61742529639a",
+    "type": "depicts_or_advertises_event_at",
+    "evidence": "RW-3798c25a10426c32",
+    "status": "ARCHIVE_LABEL_CANDIDATE"
+  },
+  {
+    "source": "RW-68d503907f8fc73c",
+    "target": "RW-EVENT-ff476bf836397dfc",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "5"
+  },
+  {
+    "source": "RW-c742d044872b4281",
+    "target": "RW-PLACE-c24d61742529639a",
+    "type": "depicts_or_advertises_event_at",
+    "evidence": "RW-3798c25a10426c32",
+    "status": "ARCHIVE_LABEL_CANDIDATE"
+  },
+  {
+    "source": "RW-c742d044872b4281",
+    "target": "RW-EVENT-33ad0806dcc47b3e",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "4"
+  },
+  {
+    "source": "RW-cab032771886e864",
+    "target": "RW-PLACE-c24d61742529639a",
+    "type": "depicts_or_advertises_event_at",
+    "evidence": "RW-3798c25a10426c32",
+    "status": "ARCHIVE_LABEL_CANDIDATE"
+  },
+  {
+    "source": "RW-cab032771886e864",
+    "target": "RW-EVENT-d556623c9b782e08",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "6"
+  },
+  {
+    "source": "RW-61b5c6269347a356",
+    "target": "RW-PLACE-61bd90052f40b2a0",
+    "type": "depicts_or_advertises_event_at",
+    "evidence": "RW-3798c25a10426c32",
+    "status": "ARCHIVE_LABEL_CANDIDATE"
+  },
+  {
+    "source": "RW-61b5c6269347a356",
+    "target": "RW-EVENT-e243b88892f2ff41",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "7"
+  },
+  {
+    "source": "RW-9b36670717566f08",
+    "target": "RW-PLACE-61bd90052f40b2a0",
+    "type": "depicts_or_advertises_event_at",
+    "evidence": "RW-3798c25a10426c32",
+    "status": "ARCHIVE_LABEL_CANDIDATE"
+  },
+  {
+    "source": "RW-9b36670717566f08",
+    "target": "RW-EVENT-0901c376c9941518",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "8"
+  },
+  {
+    "source": "RW-1fa5a804cf7d67c2",
+    "target": "RW-PLACE-61bd90052f40b2a0",
+    "type": "depicts_or_advertises_event_at",
+    "evidence": "RW-3798c25a10426c32",
+    "status": "ARCHIVE_LABEL_CANDIDATE"
+  },
+  {
+    "source": "RW-1fa5a804cf7d67c2",
+    "target": "RW-EVENT-6a23260ef42ddcb6",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "9"
+  },
+  {
+    "source": "RW-31c7a57f7c546d23",
+    "target": "RW-PLACE-61bd90052f40b2a0",
+    "type": "depicts_or_advertises_event_at",
+    "evidence": "RW-3798c25a10426c32",
+    "status": "ARCHIVE_LABEL_CANDIDATE"
+  },
+  {
+    "source": "RW-31c7a57f7c546d23",
+    "target": "RW-EVENT-60e1eb683c279918",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "10"
+  },
+  {
+    "source": "RW-22a60932d5540416",
+    "target": "RW-PLACE-a0069d8789d8ccbe",
+    "type": "depicts_or_advertises_event_at",
+    "evidence": "RW-3798c25a10426c32",
+    "status": "ARCHIVE_LABEL_CANDIDATE"
+  },
+  {
+    "source": "RW-22a60932d5540416",
+    "target": "RW-EVENT-9e3072e63c5c37b4",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "11"
+  },
+  {
+    "source": "RW-67b4718fa5db4af0",
+    "target": "RW-PLACE-da13bb1ea5dedbde",
+    "type": "depicts_or_advertises_event_at",
+    "evidence": "RW-3798c25a10426c32",
+    "status": "VENUE_COUNCIL_SOURCE_CONFIRMED"
+  },
+  {
+    "source": "RW-67b4718fa5db4af0",
+    "target": "RW-EVENT-0f07b32dbbe0d51f",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "12"
+  },
+  {
+    "source": "RW-00186b47bd6ab3b3",
+    "target": "RW-PLACE-9248162c01f5e1ef",
+    "type": "depicts_or_advertises_event_at",
+    "evidence": "RW-3798c25a10426c32",
+    "status": "ARCHIVE_LABEL_CANDIDATE"
+  },
+  {
+    "source": "RW-00186b47bd6ab3b3",
+    "target": "RW-EVENT-f61c4533382a976e",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "13"
+  },
+  {
+    "source": "RW-d519a97627cd809b",
+    "target": "RW-PLACE-da13bb1ea5dedbde",
+    "type": "depicts_or_advertises_event_at",
+    "evidence": "RW-3798c25a10426c32",
+    "status": "VENUE_COUNCIL_SOURCE_CONFIRMED"
+  },
+  {
+    "source": "RW-d519a97627cd809b",
+    "target": "RW-EVENT-9acee96bdde34d76",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "14"
+  },
+  {
+    "source": "RW-4e0882c43477b33d",
+    "target": "RW-PLACE-da13bb1ea5dedbde",
+    "type": "depicts_or_advertises_event_at",
+    "evidence": "RW-3798c25a10426c32",
+    "status": "VENUE_COUNCIL_SOURCE_CONFIRMED"
+  },
+  {
+    "source": "RW-4e0882c43477b33d",
+    "target": "RW-EVENT-70d7c6c8eb4d2f76",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "15"
+  },
+  {
+    "source": "RW-06fbebc0804dd5dd",
+    "target": "RW-PLACE-61bd90052f40b2a0",
+    "type": "depicts_or_advertises_event_at",
+    "evidence": "RW-3798c25a10426c32",
+    "status": "ARCHIVE_LABEL_CANDIDATE"
+  },
+  {
+    "source": "RW-06fbebc0804dd5dd",
+    "target": "RW-EVENT-13996f998af8c65a",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "16"
+  },
+  {
+    "source": "RW-507c664ff4107ca9",
+    "target": "RW-PLACE-61bd90052f40b2a0",
+    "type": "depicts_or_advertises_event_at",
+    "evidence": "RW-3798c25a10426c32",
+    "status": "ARCHIVE_LABEL_CANDIDATE"
+  },
+  {
+    "source": "RW-507c664ff4107ca9",
+    "target": "RW-EVENT-dd56575940b1ff64",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "17"
+  },
+  {
+    "source": "RW-1a7fad49aa4ae7c1",
+    "target": "RW-PLACE-61bd90052f40b2a0",
+    "type": "depicts_or_advertises_event_at",
+    "evidence": "RW-3798c25a10426c32",
+    "status": "ARCHIVE_LABEL_CANDIDATE"
+  },
+  {
+    "source": "RW-1a7fad49aa4ae7c1",
+    "target": "RW-EVENT-e6e3198108c770dd",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "18"
+  },
+  {
+    "source": "RW-fc2b3b23d2363a0e",
+    "target": "RW-PLACE-59b46b04cf8e91f7",
+    "type": "depicts_or_advertises_event_at",
+    "evidence": "RW-3798c25a10426c32",
+    "status": "VENUE_COUNCIL_SOURCE_CONFIRMED"
+  },
+  {
+    "source": "RW-fc2b3b23d2363a0e",
+    "target": "RW-EVENT-84d638232d60cd34",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "19"
+  },
+  {
+    "source": "RW-cdbb7a869948a105",
+    "target": "RW-PLACE-59b46b04cf8e91f7",
+    "type": "depicts_or_advertises_event_at",
+    "evidence": "RW-3798c25a10426c32",
+    "status": "VENUE_COUNCIL_SOURCE_CONFIRMED"
+  },
+  {
+    "source": "RW-cdbb7a869948a105",
+    "target": "RW-EVENT-b545a2a3bcf27e01",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "20"
+  },
+  {
+    "source": "RW-478d6cd929727df4",
+    "target": "RW-PLACE-9d7964aa0a127e20",
+    "type": "depicts_or_advertises_event_at",
+    "evidence": "RW-3798c25a10426c32",
+    "status": "ARCHIVE_LABEL_CANDIDATE"
+  },
+  {
+    "source": "RW-478d6cd929727df4",
+    "target": "RW-EVENT-b9d1412df906b1a3",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "21"
+  },
+  {
+    "source": "RW-c5f247cd692809cb",
+    "target": "RW-PLACE-9d7964aa0a127e20",
+    "type": "depicts_or_advertises_event_at",
+    "evidence": "RW-3798c25a10426c32",
+    "status": "ARCHIVE_LABEL_CANDIDATE"
+  },
+  {
+    "source": "RW-c5f247cd692809cb",
+    "target": "RW-EVENT-a57ef6c8f586fcb3",
+    "type": "advertises",
+    "evidence": "RW-3798c25a10426c32",
+    "page": "22"
+  },
+  {
+    "source": "RW-8e6b176171c9ccec",
+    "target": "RW-PLACE-f0edb2487152eacc",
+    "type": "document_subject_region",
+    "evidence": "RW-8e6b176171c9ccec",
+    "status": "DOCUMENT_TITLE_CANDIDATE"
+  },
+  {
+    "source": "RT-007",
+    "target": "RW-056ce6a25d1193d1",
+    "type": "supported_by_source_page",
+    "page": 16
+  },
+  {
+    "source": "RT-008",
+    "target": "RW-056ce6a25d1193d1",
+    "type": "supported_by_source_page",
+    "page": 18
+  },
+  {
+    "source": "RW-WORK-f4d91fd107eb5323",
+    "target": "RW-CONTRIBUTOR-89aa531bc2f5c27c",
+    "type": "credited_act_in_retained_discography",
+    "evidence": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "source": "RW-WORK-6fe3d8f5af5cb467",
+    "target": "RW-CONTRIBUTOR-89aa531bc2f5c27c",
+    "type": "credited_act_in_retained_discography",
+    "evidence": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "source": "RW-WORK-cf329eca0b39e325",
+    "target": "RW-CONTRIBUTOR-89aa531bc2f5c27c",
+    "type": "credited_act_in_retained_discography",
+    "evidence": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "source": "RW-WORK-bed7026d534f5032",
+    "target": "RW-CONTRIBUTOR-2a677bbd546ad121",
+    "type": "credited_act_in_retained_discography",
+    "evidence": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "source": "RW-WORK-d9a50e1f29144577",
+    "target": "RW-CONTRIBUTOR-2a677bbd546ad121",
+    "type": "credited_act_in_retained_discography",
+    "evidence": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "source": "RW-WORK-cbb7da72ca105403",
+    "target": "RW-CONTRIBUTOR-2a677bbd546ad121",
+    "type": "credited_act_in_retained_discography",
+    "evidence": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "source": "RW-WORK-2627f25cd205095a",
+    "target": "RW-CONTRIBUTOR-2a677bbd546ad121",
+    "type": "credited_act_in_retained_discography",
+    "evidence": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "source": "RW-WORK-75894569c6d72d7f",
+    "target": "RW-CONTRIBUTOR-9669681051d5ebab",
+    "type": "credited_act_in_retained_discography",
+    "evidence": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "source": "RW-WORK-cc741ca56c8d2761",
+    "target": "RW-CONTRIBUTOR-2a677bbd546ad121",
+    "type": "credited_act_in_retained_discography",
+    "evidence": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "source": "RW-WORK-64ead242b59fcf29",
+    "target": "RW-CONTRIBUTOR-2a677bbd546ad121",
+    "type": "credited_act_in_retained_discography",
+    "evidence": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "source": "RW-WORK-67676414758cfe88",
+    "target": "RW-CONTRIBUTOR-2a677bbd546ad121",
+    "type": "credited_act_in_retained_discography",
+    "evidence": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "source": "RW-WORK-1a7adeeffe27b9b1",
+    "target": "RW-CONTRIBUTOR-2a677bbd546ad121",
+    "type": "credited_act_in_retained_discography",
+    "evidence": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "source": "RW-WORK-a62985c7c786c80e",
+    "target": "RW-CONTRIBUTOR-2a677bbd546ad121",
+    "type": "credited_act_in_retained_discography",
+    "evidence": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "source": "RW-WORK-90f2d820af4b4de8",
+    "target": "RW-CONTRIBUTOR-2a677bbd546ad121",
+    "type": "credited_act_in_retained_discography",
+    "evidence": "evidence/RW_attribution_receipt.docx"
+  },
+  {
+    "source": "RW-WORK-979c85429e8758ca",
+    "target": "RW-CONTRIBUTOR-2a677bbd546ad121",
+    "type": "credited_act_in_retained_discography",
+    "evidence": "evidence/RW_attribution_receipt.docx"
+  }
+]

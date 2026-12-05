@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Rollo — Media Archive</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Audio, video and press archive for Brentyn 'Rollo' Rollason. Simple public-facing archive: press, radio, Bandcamp and links." />
+  <style>
+    :root{
+      --bg:#060a10; --panel:#07121b; --muted:#9fb8d6; --accent:#ff267f;
+      --card-bg: linear-gradient(180deg,#0b0f13,#121217);
+      --text:#eaf2ff;
+    }
+    html,body{height:100%;margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial}
+    .wrap{max-width:1100px;margin:24px auto;padding:20px}
+    h1,h2{margin:0}
+    h2{color:var(--accent);transform:rotate(-1.5deg) skewX(-4deg);display:inline-block;padding:6px 12px;border-radius:6px}
+    p.lead{color:#cfe8ff;margin-top:10px;max-width:82ch}
+    /* Master */
+    .master{display:flex;gap:14px;align-items:center;margin-top:18px;flex-wrap:wrap}
+    .master .badge{flex:0 0 96px;height:96px;border-radius:8px;background:#04101a;display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:800}
+    .master .meta{flex:1;min-width:220px}
+    .master audio{flex:0 0 360px;width:100%;background:#07101a;border-radius:8px}
+    /* list */
+    #media-list{margin-top:18px;display:grid;gap:12px}
+    .media-item{background:var(--card-bg);padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);display:flex;gap:12px;align-items:flex-start}
+    .thumb{width:120px;height:80px;border-radius:8px;overflow:hidden;flex:0 0 120px;background:#04101a;display:flex;align-items:center;justify-content:center}
+    .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+    .mi-body{flex:1}
+    .mi-body strong{color:#ffd27a;display:block}
+    .mi-body small{color:var(--muted);display:block;margin-top:6px}
+    .mi-body p{color:#dfeaf6;margin:8px 0 10px 0;line-height:1.4}
+    .actions{display:flex;gap:8px;align-items:center}
+    .btn{padding:8px 12px;border-radius:8px;border:0;cursor:pointer;font-weight:800}
+    .btn-primary{background:linear-gradient(135deg,#ff267f,#ff6a00);color:#07101b}
+    .label{margin-left:auto;color:var(--muted);font-weight:700}
+    /* modal */
+    .modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.92);z-index:9999;align-items:center;justify-content:center;padding:18px}
+    .modal .inner{max-width:1100px;width:100%;height:86vh;border-radius:8px;overflow:auto;background:#000}
+    .modal .close{position:absolute;right:18px;top:18px;background:transparent;border:0;color:#fff;font-size:28px;cursor:pointer}
+    /* responsive */
+    @media (max-width:920px){
+      .media-item{flex-direction:column}
+      .thumb{width:100%;height:220px;flex:0 0 auto}
+      .actions{justify-content:flex-start}
+      .master audio{flex:1}
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap" role="main">
+    <h2 id="rollo-media-title">Audio &amp; Video Archive</h2>
+    <p class="lead">A simple, public-facing archive of press, radio and music links connected to Brentyn “Rollo” Rollason. Click <strong>Play / Open</strong> to listen or view — audio plays in the master player; other links open in a modal.</p>
+
+    <div class="master" aria-labelledby="rollo-media-title">
+      <div class="badge" aria-hidden="true">MEDIA</div>
+      <div class="meta">
+        <h3 id="master-title" style="margin:0;color:#ffd27a">Select a clip</h3>
+        <p id="master-meta" style="margin:6px 0 0 0;color:#cfe8ff">Audio items will play here; other links open in a modal.</p>
+      </div>
+      <audio id="master-audio" controls preload="none" aria-label="Main audio player">
+        Your browser does not support the audio element.
+      </audio>
+    </div>
+
+    <div id="media-list" aria-live="polite">
+      <!-- Scenestr -->
+      <article class="media-item" data-type="link" data-src="https://scenestr.com.au/music/blowhard-s-brentyn-rollo-rollason-has-died" data-title="Scenestr — Blowhard’s Brentyn 'Rollo' Rollason Has Died" data-credit="Scenestr, 2019">
+        <div class="thumb"><img loading="lazy" src="https://scenestr.com.au/images/stories/music/B/Blowhard/Rollo-2017-credit-Tracie-Tee.jpg" alt="Rollo portrait (Scenestr)"></div>
+        <div class="mi-body">
+          <strong>Scenestr — Rollo obituary</strong>
+          <small>Scenestr — April 2019</small>
+          <p>Reflective obituary covering his impact on Brisbane’s alternative scene.</p>
+          <div class="actions">
+            <button class="btn btn-primary play-btn" type="button">Open article</button>
+            <span class="label">Press</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Oztix / TheMusic -->
+      <article class="media-item" data-type="link" data-src="https://www.oztix.com.au/news/archive/2019/04/23/frontman-of-revered-brisbane-band-blowhard-brentyn-rollo-rollason-passes-away-themusic/" data-title="Oztix / TheMusic — Obituary" data-credit="Oztix / TheMusic, 2019">
+        <div class="thumb"><img loading="lazy" src="https://www.oztix.com.au/assets/images/og_image.png" alt="Oztix thumbnail"></div>
+        <div class="mi-body">
+          <strong>Oztix / TheMusic — Obituary</strong>
+          <small>April 2019</small>
+          <p>National music press coverage summarising Rollo’s life and community responses.</p>
+          <div class="actions">
+            <button class="btn btn-primary play-btn" type="button">Open article</button>
+            <span class="label">Press</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Hawthorne News -->
+      <article class="media-item" data-type="link" data-src="https://hawthornenews.com.au/norman-parks-rollo-park-tribute-to-a-music-legend/" data-title="Hawthorne News — Rollo Park Tribute" data-credit="Hawthorne News, 2022">
+        <div class="thumb"><img loading="lazy" src="https://hawthornenews.com.au/wp-content/uploads/2022/09/rollo-park-tribute.jpg" alt="Rollo Park tribute image"></div>
+        <div class="mi-body">
+          <strong>Hawthorne News — Rollo Park Tribute</strong>
+          <small>2022</small>
+          <p>Community piece about the park dedication and tribute events.</p>
+          <div class="actions">
+            <button class="btn btn-primary play-btn" type="button">Open article</button>
+            <span class="label">Press</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Brisbane Times -->
+      <article class="media-item" data-type="link" data-src="https://www.brisbanetimes.com.au/national/queensland/tributes-pour-in-for-blowhard-frontman-20190422-p51g5k.html" data-title="Brisbane Times — Tributes Pour In" data-credit="Brisbane Times, 2019">
+        <div class="thumb"><img loading="lazy" src="https://www.brisbanetimes.com.au/content/dam/images/3/o/0/5/q/image.related.thumbnail.320x214.gpgh4y.png/1555946767340.jpg" alt="Brisbane Times thumbnail"></div>
+        <div class="mi-body">
+          <strong>Brisbane Times — Tributes Pour In</strong>
+          <small>April 2019</small>
+          <p>Mainstream coverage with civic and community responses.</p>
+          <div class="actions">
+            <button class="btn btn-primary play-btn" type="button">Open article</button>
+            <span class="label">Press</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4ZZZ -->
+      <article class="media-item" data-type="link" data-src="https://4zzz.org.au/program/briz-punk-archives" data-title="4ZZZ — Briz Punk Archives" data-credit="4ZZZ">
+        <div class="thumb"><img loading="lazy" src="https://4zzz.org.au/wp-content/uploads/brizpunk-archive.jpg" alt="4ZZZ Briz Punk Archives"></div>
+        <div class="mi-body">
+          <strong>4ZZZ — Briz Punk Archives</strong>
+          <small>Community radio</small>
+          <p>Radio content and tributes — opens the program page for listening.</p>
+          <div class="actions">
+            <button class="btn btn-primary play-btn" type="button">Open program</button>
+            <span class="label">Audio</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Bandcamp Blowin' Off -->
+      <article class="media-item" data-type="link" data-src="https://rollo-blowhard.bandcamp.com/album/blowin-off" data-title="Blowin’ Off (1993) — Bandcamp" data-credit="Splurt Records / Bandcamp">
+        <div class="thumb"><img loading="lazy" src="https://scenestr.com.au/images/stories/music/B/Blowhard/Rollo-2017-credit-Tracie-Tee.jpg" alt="Blowin' Off / Rollo portrait"></div>
+        <div class="mi-body">
+          <strong>Blowin’ Off (1993) — Bandcamp</strong>
+          <small>Debut full-length</small>
+          <p>Listen / buy the album on Bandcamp.</p>
+          <div class="actions">
+            <button class="btn btn-primary play-btn" type="button">Open Bandcamp</button>
+            <span class="label">Album</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Bandcamp Hornbag -->
+      <article class="media-item" data-type="link" data-src="https://rollo-blowhard.bandcamp.com/album/hornbag" data-title="Hornbag (1996) — Bandcamp" data-credit="Splurt Records / Bandcamp">
+        <div class="thumb"><img loading="lazy" src="https://scenestr.com.au/images/stories/music/B/Blowhard/Rollo-2017-credit-Tracie-Tee.jpg" alt="Hornbag / Rollo portrait"></div>
+        <div class="mi-body">
+          <strong>Hornbag (1996) — Bandcamp</strong>
+          <small>International era / Splurt activity</small>
+          <div class="actions">
+            <button class="btn btn-primary play-btn" type="button">Open Bandcamp</button>
+            <span class="label">Album</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Valve — Blow Fast -->
+      <article class="media-item" data-type="link" data-src="https://consumevalve.bandcamp.com/album/blow-fast-the-last-blow" data-title="Blow Fast…The Last Blow! — Valve Records (2021)" data-credit="Valve Records">
+        <div class="thumb"><img loading="lazy" src="https://example.com/media/blow-fast-cover.jpg" alt="Blow Fast cover"></div>
+        <div class="mi-body">
+          <strong>Blow Fast…The Last Blow! — Valve Records</strong>
+          <small>Retrospective release (posthumous)</small>
+          <div class="actions">
+            <button class="btn btn-primary play-btn" type="button">Open Bandcamp</button>
+            <span class="label">Album</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Wall of Sound -->
+      <article class="media-item" data-type="link" data-src="https://www.wallofsoundau.com/new-music/brisbane-punk-rock-icon-brentyn-rollo-rollason-passed-away-last-night" data-title="Wall of Sound — Obituary" data-credit="Wall of Sound, 2019">
+        <div class="thumb"><img loading="lazy" src="https://www.wallofsoundau.com/wp-content/uploads/2019/04/rollo-thumb.jpg" alt="Wall of Sound thumbnail"></div>
+        <div class="mi-body">
+          <strong>Wall of Sound — Obituary</strong>
+          <small>April 2019</small>
+          <div class="actions">
+            <button class="btn btn-primary play-btn" type="button">Open article</button>
+            <span class="label">Press</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Tone Deaf -->
+      <article class="media-item" data-type="link" data-src="https://tonedeaf.thebrag.com/brisbane-music-icon-brentyn-rollason-passes/" data-title="Tone Deaf — Tribute" data-credit="Tone Deaf, 2019">
+        <div class="thumb"><img loading="lazy" src="https://images-r2-1.thebrag.com/td/uploads/2019/04/rollo-768x435.jpg" alt="Tone Deaf image"></div>
+        <div class="mi-body">
+          <strong>Tone Deaf — Tribute</strong>
+          <small>April 2019</small>
+          <div class="actions">
+            <button class="btn btn-primary play-btn" type="button">Open article</button>
+            <span class="label">Press</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Facebook -->
+      <article class="media-item" data-type="link" data-src="https://www.facebook.com/rollo.blowhard/" data-title="Rollo — Facebook" data-credit="Facebook">
+        <div class="thumb" aria-hidden="true" style="display:flex;align-items:center;justify-content:center;color:var(--muted)">
+          <svg width="60" height="60" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="fill:var(--muted)"><path d="M22 12.07C22 6.486 17.523 2 12 2S2 6.486 2 12.07C2 17.103 5.657 21.177 10.438 22v-7.02H7.898v-2.91h2.54V9.797c0-2.507 1.492-3.89 3.777-3.89 1.094 0 2.238.196 2.238.196v2.46h-1.26c-1.243 0-1.63.772-1.63 1.562v1.875h2.773l-.443 2.91h-2.33V22C18.343 21.177 22 17.103 22 12.07z"/></svg>
+        </div>
+        <div class="mi-body">
+          <strong>Rollo — Facebook</strong>
+          <small>Official page — community posts & photos</small>
+          <div class="actions">
+            <button class="btn btn-primary play-btn" type="button">Open Facebook</button>
+            <span class="label">Profile</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- embed modal -->
+    <div id="media-modal" class="modal" aria-hidden="true" role="dialog" aria-label="Media viewer">
+      <button id="media-modal-close" class="close" aria-label="Close media viewer">✕</button>
+      <div id="media-modal-inner" class="inner" role="document"></div>
+    </div>
+
+  </main>
+
+  <script>
+  (function(){
+    const masterAudio = document.getElementById('master-audio');
+    const masterTitle = document.getElementById('master-title');
+    const masterMeta = document.getElementById('master-meta');
+    const list = document.getElementById('media-list');
+    const modal = document.getElementById('media-modal');
+    const modalInner = document.getElementById('media-modal-inner');
+    const modalClose = document.getElementById('media-modal-close');
+
+    function openModal(url){
+      // Use an iframe for embeds/articles/bandcamp; allow fallback to new tab
+      modalInner.innerHTML = '<iframe src="'+url+'" style="width:100%;height:100%;border:0;border-radius:6px;" loading="lazy" title="Embedded media"></iframe>';
+      modal.style.display = 'flex';
+      modal.setAttribute('aria-hidden','false');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeModal(){ modal.style.display='none'; modal.setAttribute('aria-hidden','true'); modalInner.innerHTML=''; document.body.style.overflow=''; }
+
+    modalClose.addEventListener('click', closeModal);
+    modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+    // Play/Open handling
+    list.addEventListener('click', function(e){
+      const btn = e.target.closest('.play-btn');
+      if(!btn) return;
+      const item = btn.closest('.media-item');
+      if(!item) return;
+      const type = item.dataset.type;
+      const src = item.dataset.src;
+      const title = item.dataset.title || '';
+      const credit = item.dataset.credit || '';
+      if(type === 'audio'){
+        // direct audio file -> master player
+        masterAudio.src = src;
+        masterTitle.textContent = title || 'Clip';
+        masterMeta.textContent = credit || '';
+        masterAudio.play().catch(()=>{});
+        return;
+      }
+      // link / embed -> open in modal (Bandcamp / press / radio)
+      try {
+        openModal(src);
+      } catch(err) {
+        window.open(src,'_blank');
+      }
+    });
+
+    // Clicking thumbnails triggers Play/Open
+    list.addEventListener('click', function(e){
+      const img = e.target.closest('img');
+      if(!img) return;
+      const item = img.closest('.media-item');
+      if(item){
+        const pb = item.querySelector('.play-btn');
+        if(pb) pb.click();
+      }
+    });
+
+    // Ensure accessibility label on audio
+    masterAudio.setAttribute('aria-label','Main audio player');
+
+  })();
+  </script>
+</body>
+</html>

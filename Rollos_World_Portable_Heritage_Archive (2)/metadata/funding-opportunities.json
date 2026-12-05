@@ -1,0 +1,62 @@
+[
+  {
+    "id": "RW-FUND-BCC-CS-2026",
+    "title": "Creative Sparks Grants Program",
+    "jurisdiction": "Brisbane City",
+    "level": "local",
+    "round": "2026–27",
+    "deadline": "2026-11-09T15:00:00+10:00",
+    "status": "Closed",
+    "eligibility": "Eligible Brisbane professional artists, creative workers or eligible not-for-profits. Brisbane address and ABN or eligible auspice requirements apply. Funded work requires a new accessible public creative outcome in Brisbane.",
+    "url": "https://www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/Community-support-and-safety/documents/creative-grants-applicant-guide-2026-27.pdf",
+    "guidelines": "https://pre-www.brisbane.qld.gov.au/content/dam/brisbanecitycouncil/corpwebsite/Community-support-and-safety/documents/creative-sparks-grant-program-guidelines-2026-27.pdf",
+    "checked_on": "2026-12-05",
+    "register_id": "RW-REG-10",
+    "applicant_eligibility": "Not assessed"
+  },
+  {
+    "id": "RW-FUND-ICC-RADF-2027",
+    "title": "Regional Arts Development Fund, Major Projects",
+    "jurisdiction": "Ipswich City",
+    "level": "local and regional",
+    "round": "Early 2027",
+    "deadline": null,
+    "status": "Dates to be confirmed",
+    "eligibility": "Next-round rules pending. The March–June 2026 guidance required Major Projects to directly benefit the Ipswich arts and cultural community. Review current criteria when released.",
+    "url": "https://www.ipswich.qld.gov.au/Services/Funding-and-Support",
+    "guidelines": "https://www.ipswich.qld.gov.au/files/assets/public/v/3/services/funding-and-support/documents/radf-2026_guidelines_march_to_june.pdf",
+    "checked_on": "2026-12-05",
+    "register_id": "RW-REG-10",
+    "applicant_eligibility": "Not assessed"
+  },
+  {
+    "id": "RW-FUND-QAPF-R4",
+    "title": "Queensland Arts Project Fund",
+    "jurisdiction": "Queensland",
+    "level": "state",
+    "round": "Round 4",
+    "deadline": "2027-03-08",
+    "status": "Scheduled opening 22 January 2027",
+    "eligibility": "Queensland-based individuals, arts companies, groups and organisations. Development or presentation of new creative work. Confirm round-specific guidance and activity dates.",
+    "url": "https://www.arts.qld.gov.au/funding-opportunities",
+    "guidelines": "https://www.arts.qld.gov.au/funding-opportunities/funding/queensland-arts-project-fund",
+    "checked_on": "2026-12-05",
+    "register_id": "RW-REG-10",
+    "applicant_eligibility": "Not assessed"
+  },
+  {
+    "id": "RW-FUND-NLA-CHG-2027",
+    "title": "Community Heritage Grants",
+    "jurisdiction": "Australia",
+    "level": "federal and national",
+    "round": "2027",
+    "deadline": null,
+    "status": "Expected to open in early March 2027",
+    "eligibility": "The program is open to eligible incorporated non-profit organisations, government agencies and university groups caring for Australian movable cultural heritage. Confirm the 2027 criteria and significance stage.",
+    "url": "https://www.library.gov.au/services/grants/community-heritage-grants",
+    "guidelines": "https://www.library.gov.au/services/grants/community-heritage-grants",
+    "checked_on": "2026-12-05",
+    "register_id": "RW-REG-10",
+    "applicant_eligibility": "Not assessed"
+  }
+]

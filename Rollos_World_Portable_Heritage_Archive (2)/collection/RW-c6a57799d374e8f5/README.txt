@@ -1,0 +1,2 @@
+Source: July–December-2005-4ZZZ-programme-guide.pdf
+Full pages preserve native scan pixel dimensions. Individual visuals are crops of flattened scans, not original separate photographs. Names use publication date and source page; photo subjects are based on printed captions or article context, not facial identification. Small decorative marks and sponsor logos are retained in full pages, not individually cropped.
