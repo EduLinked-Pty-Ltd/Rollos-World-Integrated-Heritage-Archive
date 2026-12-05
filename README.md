@@ -95,6 +95,16 @@ Existing Rollo’s World work is organised around ten cumulative registers. They
 
 **Repository status:** This README establishes the public introduction. The registers and source materials are not claimed to be uploaded merely because they are listed here. Later additions SHALL reuse existing verified records, stable identifiers and source provenance rather than recreate parallel registers.
 
+## Image source and recovery links
+
+These RW-REG-06 source checks were made on 5 December 2026.
+
+| Archive asset | Source and recovery status |
+| --- | --- |
+| `RW-ef18126a2fab21c3` · Tone Deaf photograph | The stored JPG contains a hosting error. The [publisher’s 768 × 435 JPEG](https://images-r2-1.thebrag.com/td/uploads/2019/04/rollo-768x435.jpg) opens and is linked by the [original Tone Deaf article](https://tonedeaf.thebrag.com/brentyn-rollo-rollason-passed-away/). |
+| `RW-65ede60a940b6ceb` · *4ZZZ Radio Times*, page 33 | The damaged PNG has a separately identified [recovered page, `RW-bbf5d41d488c55a7`](Rollos_World_Portable_Heritage_Archive%20%282%29/collection/RW-bbf5d41d488c55a7/4zzz_radiotimes_2005-08_p033_recovered_from_pdf.png), rendered from the [source PDF, page 33](https://radicaltimes.info/PDF/RTaugust2005.pdf#page=33). Exact equivalence to the original crop is unverified. |
+| `RW-0019dfc4b32d63c1` · Brisbane Times thumbnail | The [recorded thumbnail URL](https://www.brisbanetimes.com.au/content/dam/images/3/o/0/5/q/image.related.thumbnail.320x214.gpgh4y.png/1555946767340.jpg) served a blank 10 × 10 PNG. The [recorded article](https://www.brisbanetimes.com.au/national/queensland/tributes-pour-in-for-blowhard-frontman-20190422-p51g5k.html) returned HTTP 404. The original photograph remains unresolved. |
+
 ## Research foundations and applied metadata sovereignty
 
 Rollo’s World is a real-world cultural heritage implementation of [Metadata Sovereignty AI Research](https://github.com/EduLinked-Systems/metadata-sovereignty-ai-research), through Margins and Voices. The research informs authorship preservation, provenance, consent, accessible participation and responsible AI. The archive SHALL preserve and enhance Rollason family authorship and narrative sovereignty. Ateisha Rollason, Teish the Bird Publications, retains archival authority; original creators retain their respective rights. Research linkage SHALL NOT transfer ownership, publication rights or operational authority. Technical conformance and human impact remain subject to evidence and review.
