@@ -109,6 +109,8 @@ Original music, recordings, artwork, photographs, posters, publications and pers
 
 ## Research, citation and recognition
 
+**Related Wikidata record:** [Q139667177](https://www.wikidata.org/wiki/Q139667177). This external reference is supplied by the archive project; its entity identity and relationship SHALL be verified before asserting machine-readable equivalence or authorship relationships.
+
 This archive is intended to support cultural heritage research, music history, community-led archiving, accessible digital humanities and the study of narrative sovereignty.
 
 **Archive-level credit:** Ateisha Rollason, *Rollo’s World — Integrated Heritage Archive*, Teish the Bird Publications.
