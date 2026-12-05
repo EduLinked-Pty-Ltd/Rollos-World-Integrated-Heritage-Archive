@@ -6,6 +6,16 @@
 
 **Rollo’s World is Ateisha Rollason’s heritage archive, under Teish the Bird Publications.** It is developed through **Margins and Voices**, with technical and accessibility support from **EduLinked**. EduLinked hosts this GitHub repository as an infrastructure partner; repository hosting does not imply ownership of the archive.
 
+## Beta website and upcoming release
+
+**Beta website:** [www.rollorollason.com.au](https://www.rollorollason.com.au)
+
+**Upcoming release:** Rollo’s World Integrated Heritage Archive — V1.0
+
+**Scheduled release date:** Saturday, 30 January 2027 (Australia)
+
+The release SHALL preserve and enhance Rollason family authorship, creative heritage and narrative sovereignty under the archival leadership of Ateisha Rollason, Teish the Bird Publications. Publication SHALL respect original creators’ rights and family authority over representation.
+
 ## About the archive
 
 Rollo’s World brings together the creative history, music, artwork, photographs, publications, personal memories and cultural contributions associated with Rollo and his creative community.
