@@ -32,7 +32,7 @@ Rollo’s World is an applied cultural heritage initiative within **Margins and 
 
 Margins and Voices addresses systemic barriers that prevent people and communities from preserving, communicating and receiving recognition for their knowledge, experiences and creative contributions.
 
-Digital literacy, disability, technological complexity and unequal access to institutional resources should not determine whose stories are preserved or whose contributions are recognised.
+Digital literacy, disability, technological complexity and unequal access to institutional resources SHALL not determine whose stories are preserved or whose contributions are recognised.
 
 The project separates **human authority** from **technical operation**. People can contribute knowledge, correct the historical record and guide how they are represented without needing to learn GitHub or archival software.
 
@@ -83,7 +83,7 @@ Existing Rollo’s World work is organised around ten cumulative registers. They
 | RW-REG-09 | Website and archive integration |
 | RW-REG-10 | Preservation initiatives |
 
-**Repository status:** This README establishes the public introduction. The registers and source materials are not claimed to be uploaded merely because they are listed here. Later additions should reuse existing verified records, stable identifiers and source provenance rather than recreate parallel registers.
+**Repository status:** This README establishes the public introduction. The registers and source materials are not claimed to be uploaded merely because they are listed here. Later additions SHALL reuse existing verified records, stable identifiers and source provenance rather than recreate parallel registers.
 
 ## Human-led AI and narrative sovereignty
 
@@ -95,7 +95,7 @@ Where AI helps identify relationships, reconstruct timelines or describe artefac
 
 The project supports responsible open access to **authorised** archival metadata, research documentation and technical resources.
 
-Original music, recordings, artwork, photographs, posters, publications and personal materials may have different owners, permissions and restrictions. **A public repository is not a blanket open-content licence.** No rights over third-party works are granted by this README. Materials requiring permission, privacy review or cultural consultation should remain unpublished until cleared.
+Original music, recordings, artwork, photographs, posters, publications and personal materials may have different owners, permissions and restrictions. **A public repository is not a blanket open-content licence.** No rights over third-party works are granted by this README. Materials requiring permission, privacy review or cultural consultation SHALL remain unpublished until cleared.
 
 ## Research, citation and recognition
 
@@ -109,7 +109,7 @@ For a specific original work, also credit its creator and follow the applicable 
 
 Accessibility is foundational. The project aims to support clear language, accessible navigation, meaningful alternative formats and participation that does not depend on technical expertise.
 
-People should be able to review descriptions, provide corrections and make representation decisions through accessible, non-GitHub pathways supported by the project team.
+People SHALL be able to review descriptions, provide corrections and make representation decisions through accessible, non-GitHub pathways supported by the project team.
 
 ## A living archive
 
