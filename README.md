@@ -95,6 +95,10 @@ Existing Rollo’s World work is organised around ten cumulative registers. They
 
 **Repository status:** This README establishes the public introduction. The registers and source materials are not claimed to be uploaded merely because they are listed here. Later additions SHALL reuse existing verified records, stable identifiers and source provenance rather than recreate parallel registers.
 
+## Research foundations and applied metadata sovereignty
+
+Rollo’s World is a real-world cultural heritage implementation of [Metadata Sovereignty AI Research](https://github.com/EduLinked-Systems/metadata-sovereignty-ai-research), through Margins and Voices. The research informs authorship preservation, provenance, consent, accessible participation and responsible AI. The archive SHALL preserve and enhance Rollason family authorship and narrative sovereignty. Ateisha Rollason, Teish the Bird Publications, retains archival authority; original creators retain their respective rights. Research linkage SHALL NOT transfer ownership, publication rights or operational authority. Technical conformance and human impact remain subject to evidence and review.
+
 ## Human-led AI and narrative sovereignty
 
 AI is an enabling technology, not a substitute for human knowledge, creative identity, lived experience or rights decisions.
