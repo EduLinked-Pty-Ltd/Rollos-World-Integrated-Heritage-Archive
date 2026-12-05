@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite the archive and separately credit original creators and applicable rights holders."
+title: "Rollo’s World — Integrated Heritage Archive"
+authors:
+  - family-names: Rollason
+    given-names: Ateisha
+repository-code: "https://github.com/EduLinked-Pty-Ltd/Rollos-World-Integrated-Heritage-Archive"
+url: "https://www.rollorollason.com.au"
+abstract: "Family-led heritage archive under Teish the Bird Publications, supported through Margins and Voices. Public access does not grant blanket reuse rights."
+references:
+  - type: software
+    title: "Metadata Sovereignty AI Research Repository"
+    authors:
+      - name: "Metadata Sovereignty Alliance (EduLinked Pty Ltd)"
+    repository-code: "https://github.com/EduLinked-Systems/metadata-sovereignty-ai-research"
