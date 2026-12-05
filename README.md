@@ -121,6 +121,12 @@ The project supports responsible open access to **authorised** archival metadata
 
 Original music, recordings, artwork, photographs, posters, publications and personal materials may have different owners, permissions and restrictions. **A public repository is not a blanket open-content licence.** No rights over third-party works are granted by this README. Materials requiring permission, privacy review or cultural consultation SHALL remain unpublished until cleared.
 
+
+
+### Progressive attribution and responsible publication
+
+This living archive welcomes additional credits, corrections and historical context. Missing creator attribution or uncertain dates and context are research gaps, not automatic publication prohibitions. Where publication is otherwise lawful and authorised, label uncertainty transparently and improve attribution progressively. Under RW-REG-06 and RW-SHALL-100–110, assess copyright and lawful basis, privacy, family consent and disclosure authority separately from attribution completeness. Unknown permission is not permission; neither is missing attribution proof of a restriction. Apply proportionate item-level review rather than blanket containment. Invite contributors and rights holders to contact the project through its existing accessible non-GitHub correction pathways; record corrections, evidence and decisions in the existing registers. Preserve original creator credit, family authority and applicable moral rights. No item-level clearance or new licence is granted by this policy.
+
 ## Research, citation and recognition
 
 **Related Wikidata record:** [Q139667177](https://www.wikidata.org/wiki/Q139667177). This external reference is supplied by the archive project; its entity identity and relationship SHALL be verified before asserting machine-readable equivalence or authorship relationships.
