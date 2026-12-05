@@ -12,9 +12,9 @@ The archive preserves both creative works and the human stories, relationships a
 
 ## Archival authorship and recognition
 
-**Ateisha (Teisha) — archival knowledge contributor and co-curator (proposed attribution)**
+**Ateisha Rollason (Teisha) — archival knowledge contributor and co-curator**
 
-Teisha’s knowledge, memories, contextual understanding and contributions inform the preservation, interpretation and reconnection of the creative history represented in this archive. Her intellectual contributions deserve recognition independently of her ability to operate digital technologies. The precise public credit and its scope remain subject to confirmation against contributor evidence and her preferences; technical activity must not be falsely attributed to her.
+Ateisha Rollason’s knowledge, memories, contextual understanding and contributions inform the preservation, interpretation and reconnection of the creative history represented in this archive. Her intellectual contributions deserve recognition independently of her ability to operate digital technologies. The scope of formal authorship for particular publications or releases must reflect the underlying contributions and evidence; technical activity must not be falsely attributed to her.
 
 **Rollo and associated creative contributors — original creative authorship**
 
@@ -101,7 +101,7 @@ This archive is intended to support cultural heritage research, music history, c
 
 Future citation metadata should credit the individuals responsible for the specific archival research, curation or authored resources being cited. Original creators should be credited for their works. A repository commit author or technical administrator should not automatically be presented as the intellectual author of historical material.
 
-Public contributor names, affiliations and roles should be accurately confirmed before inclusion in formal citation records.
+Ateisha Rollason is identified here by her full name. Formal citation records for particular releases should reflect documented contributions and accurately confirmed affiliations and roles.
 
 ## Accessibility and participation
 
