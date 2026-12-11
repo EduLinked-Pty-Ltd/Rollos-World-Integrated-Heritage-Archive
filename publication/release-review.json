@@ -1,0 +1,23 @@
+{
+  "work": "Rollo’s World — Integrated Heritage Archive",
+  "repository": "https://github.com/EduLinked-Pty-Ltd/Rollos-World-Integrated-Heritage-Archive",
+  "source_commit": "25caa5df560a3a2d86f89c638529a2746045d24e",
+  "state": "draft_review",
+  "release_approved": false,
+  "source_references": [
+    {
+      "label": "Archive introduction and ownership",
+      "path": "README.md"
+    },
+    {
+      "label": "Portable archive Start Here",
+      "path": "Rollos_World_Portable_Heritage_Archive (2)/START_HERE.html"
+    },
+    {
+      "label": "Portable archive manifest",
+      "path": "Rollos_World_Portable_Heritage_Archive (2)/manifest.json"
+    }
+  ],
+  "rights_scope": "Ateisha Rollason leads the archive under Teish the Bird Publications. Rollo and other creators retain credit and their applicable rights. EduLinked provides infrastructure and accessibility support. The archive has item-specific permissions.",
+  "release_conditions": "Obtain archive-owner and creator clearance for the actual items in any deposit. Assemble only the approved package and record the item-level terms."
+}
