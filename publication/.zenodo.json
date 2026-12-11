@@ -1,0 +1,17 @@
+{
+  "title": "Rollo’s World — Integrated Heritage Archive",
+  "description": "Ateisha Rollason’s family-led heritage archive, under Teish the Bird Publications, preserves creative history and contextual knowledge associated with Rollo and his creative community. The archive uses accessible navigation and records attribution, provenance and rights at item level.",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Rollason, Ateisha"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/EduLinked-Pty-Ltd/Rollos-World-Integrated-Heritage-Archive",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
